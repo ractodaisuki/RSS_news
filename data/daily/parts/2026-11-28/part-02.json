@@ -2,12 +2,12 @@
   "date": "2026-11-28",
   "part": 2,
   "file": "part-02.json",
-  "sealed": false,
-  "count": 93,
+  "sealed": true,
+  "count": 95,
   "first_published": "2026-11-28T00:50:27Z",
-  "last_published": "2026-11-28T07:15:00Z",
-  "updated_at": "2026-11-28T07:26:52.392845Z",
-  "updated_label": "2026/11/28 16:26",
+  "last_published": "2026-11-27T23:06:16Z",
+  "updated_at": "2026-11-28T17:28:14.596074Z",
+  "updated_label": "2026/11/29 02:28",
   "items": [
     {
       "title": "『アークナイツ：エンドフィールド』新オペレーター「ケーちゃん」の次世代“お腹まわり”グラフィックが脚光浴びる。濡れ感・透け感・肉感、マニアック技術力炸裂",
@@ -1179,6 +1179,31 @@
       "tags": [
         "ガジェット",
         "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【GitHub日報】初登場ゼロが8日連続、spec-kitが再ランクイン — 2026-11-28",
+      "link": "https://qiita.com/Git_Dayori/items/fbd342d5ad92c7552e29?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-27T22:32:35Z",
+      "published_label": "2026/11/28 07:32",
+      "summary": "GitHub Trending から、日本の開発者に役立ちそうなリポジトリを毎日ピックアップしてお届けします。 🆕 初登場（First Timers） 今日初めてトレンド入りしたリポジトリ。 （該当なし） 🔁 常連（Repeat Performers） 過去にもトレ...",
+      "tags": [
+        "テクノロジー",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
+      "link": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-27T23:06:16Z",
+      "published_label": "2026/11/28 08:06",
+      "summary": "はじめに 職場の Copilot Chat ユーザーが、仕事の途中に「利用上限に達した。今までと同じ使い方ができるのかな」とちょっとザワつき始めた2026年11月。 この利用上限通知の背景にあるのが、フェアユース（fair use）と言われる制限です。 本記事で扱うのは、...",
+      "tags": [
+        "プログラミング"
       ],
       "importance": 3
     }
