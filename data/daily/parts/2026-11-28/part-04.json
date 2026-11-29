@@ -3,11 +3,11 @@
   "part": 4,
   "file": "part-04.json",
   "sealed": false,
-  "count": 54,
+  "count": 56,
   "first_published": "2026-11-28T12:30:00Z",
-  "last_published": "2026-11-28T13:28:32Z",
-  "updated_at": "2026-11-29T06:58:35.217854Z",
-  "updated_label": "2026/11/29 15:58",
+  "last_published": "2026-11-28T14:06:20Z",
+  "updated_at": "2026-11-29T17:37:59.556680Z",
+  "updated_label": "2026/11/30 02:37",
   "items": [
     {
       "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
@@ -696,6 +696,33 @@
         "ゲーム",
         "アニメ",
         "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「送り仮名を無視する言語」のために Language Server を作った話 ― 日本語プログラミング言語 Mind の VS Code 拡張",
+      "link": "https://qiita.com/shin3tky/items/d542a5a340ddd8ee06fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-28T13:44:35Z",
+      "published_label": "2026/11/28 22:44",
+      "summary": "はじめに 日本語プログラミング言語 Mind の開発元であるスクリプツ・ラボさんから、Mind 9 のリリース発表のビデオチャットの案内をいただきました。Mind の作者の killy さんとは、以前同じ会社で働いていたことがあります。久しぶりにお話ししたいと思っているう...",
+      "tags": [
+        "プログラミング",
+        "新作ゲーム",
+        "テクノロジー",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ABC486のPython解答（A～E）",
+      "link": "https://qiita.com/hyouri/items/b42213e5c48f817cbccd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-28T14:06:20Z",
+      "published_label": "2026/11/28 23:06",
+      "summary": "AtCoder Beginner Contest 486の解答等の速報的まとめ A問題 辞書において置換する A d = {\"A\":\"Alpha\",\"B\":\"Bravo\", \"C\":\"Charlie\"} n = int(input()) s = input...",
+      "tags": [
+        "プログラミング"
       ],
       "importance": 3
     }
