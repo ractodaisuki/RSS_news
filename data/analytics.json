@@ -1,93 +1,95 @@
 {
-  "generated_at": "2026-11-28T23:33:23.258840Z",
-  "generated_label": "2026/11/29 08:33",
+  "generated_at": "2026-11-29T06:58:37.043747Z",
+  "generated_label": "2026/11/29 15:58",
   "total_articles": 300,
   "tag_counts": {
+    "アウトドア": 47,
     "車中泊": 43,
-    "アウトドア": 41,
-    "テクノロジー": 40,
+    "テクノロジー": 39,
     "RVパーク": 38,
-    "生活・社会": 33,
-    "SNS・ネット": 31,
-    "話題": 29,
-    "その他": 27,
-    "アニメ": 27,
-    "グルメ": 27,
-    "エンタメ": 23,
-    "読書": 21,
-    "Web更新": 19,
+    "生活・社会": 35,
+    "SNS・ネット": 28,
+    "エンタメ": 27,
+    "アニメ": 26,
+    "話題": 26,
+    "グルメ": 23,
+    "Web更新": 21,
+    "国際": 21,
+    "その他": 20,
+    "読書": 20,
+    "グラビア": 18,
     "ゲーム": 18,
-    "国際": 18,
-    "グラビア": 17,
     "リリース": 17,
-    "科学・研究": 17,
     "メディア": 16,
     "キャンピングカー": 14,
+    "科学・研究": 14,
     "ポータブル電源": 12,
-    "政治": 12,
-    "災害": 11,
+    "スポーツ": 11,
+    "事件・事故": 11,
+    "アプリ": 10,
+    "プログラミング": 10,
+    "旅行": 10,
+    "災害": 10,
     "防災・避難": 10,
-    "AI": 9,
-    "アプリ": 9,
-    "スポーツ": 9,
-    "プログラミング": 8,
-    "事件・事故": 8,
-    "旅行": 8,
-    "金融": 8,
+    "政治": 9,
+    "経済": 9,
+    "AI": 8,
     "ガジェット": 7,
     "防災": 7,
-    "経済": 6,
     "ゲームハード": 5,
+    "健康": 5,
     "医療・薬": 5,
-    "健康": 4,
-    "規制・法律": 4,
+    "車中泊DIY": 4,
+    "金融": 4,
+    "ビジネス": 3,
     "新作ゲーム": 3,
     "自動車": 3,
-    "車中泊DIY": 3,
+    "規制・法律": 3,
     "軽バン・ミニバン": 3,
     "Web開発": 2,
-    "セキュリティ": 2,
-    "ビジネス": 2,
     "個人開発": 2,
     "イベント": 1,
-    "広報誌": 1
+    "セキュリティ": 1,
+    "作家の読書道": 1,
+    "広報誌": 1,
+    "愛でる": 1,
+    "文芸": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 47,
+    "alfalfalfa.com": 49,
     "はてなブックマーク": 37,
+    "Web監視": 21,
     "Gizmodo Japan": 20,
     "ライフハッカー・ジャパン": 20,
-    "Web監視": 19,
+    "映画.com": 18,
     "Qiita": 12,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "映画.com": 12,
-    "電ファミニコゲーマー": 11,
+    "BE-PAL": 11,
     "ポッカキット": 10,
-    "BE-PAL": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
+    "電ファミニコゲーマー": 9,
     "AUTOMATON": 8,
     "Gigazine": 8,
-    "Togetter": 8,
-    "PC Watch": 6,
-    "デイリーポータルZ": 6,
-    "Lmaga.jp": 5,
+    "Togetter": 5,
+    "WIRED Japan": 5,
+    "デイリーポータルZ": 5,
     "Impress Watch": 4,
-    "WIRED Japan": 4,
+    "ケータイ Watch": 4,
+    "Lmaga.jp": 3,
     "オモコロ": 3,
-    "ケータイ Watch": 3,
     "J-CASTトレンド": 2,
     "SOTOBIRA キャンピングカー": 2,
-    "ITmedia NEWS": 1,
-    "NHK NEWS WEB": 1
+    "NHK NEWS WEB": 1,
+    "PC Watch": 1
   },
   "importance_counts": {
-    "1": 8,
-    "2": 86,
-    "3": 162,
+    "1": 6,
+    "2": 75,
+    "3": 176,
     "4": 31,
-    "5": 13
+    "5": 12
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -144,21 +146,21 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-11-26": 1,
-    "2026-11-28": 184,
-    "2026-11-29": 53
+    "2026-11-28": 97,
+    "2026-11-29": 140
   },
   "top_tags": [
+    {
+      "tag": "アウトドア",
+      "count": 47
+    },
     {
       "tag": "車中泊",
       "count": 43
     },
     {
-      "tag": "アウトドア",
-      "count": 41
-    },
-    {
       "tag": "テクノロジー",
-      "count": 40
+      "count": 39
     },
     {
       "tag": "RVパーク",
@@ -166,29 +168,33 @@
     },
     {
       "tag": "生活・社会",
-      "count": 33
+      "count": 35
     },
     {
       "tag": "SNS・ネット",
-      "count": 31
+      "count": 28
     },
     {
-      "tag": "話題",
-      "count": 29
+      "tag": "エンタメ",
+      "count": 27
     },
     {
       "tag": "アニメ",
-      "count": 27
+      "count": 26
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 47
+      "count": 49
     },
     {
       "source": "はてなブックマーク",
       "count": 37
+    },
+    {
+      "source": "Web監視",
+      "count": 21
     },
     {
       "source": "Gizmodo Japan",
@@ -199,8 +205,8 @@
       "count": 20
     },
     {
-      "source": "Web監視",
-      "count": 19
+      "source": "映画.com",
+      "count": 18
     },
     {
       "source": "Qiita",
@@ -209,123 +215,125 @@
     {
       "source": "SOTOBIRA RVパーク",
       "count": 12
-    },
-    {
-      "source": "SOTOBIRA 車中泊",
-      "count": 12
     }
   ],
   "recent_high_importance": [
     {
-      "title": "化学者が消えるタトゥーを考案",
-      "link": "https://gigazine.net/news/20261129-invisivle-tatoo-inks/",
-      "source": "Gigazine",
-      "published_label": "2026/11/29 08:00",
-      "importance": 5,
-      "tags": [
-        "医療・薬",
-        "テクノロジー"
-      ]
-    },
-    {
-      "title": "Google「Gemini Canvas」、Webアプリやクイズを作成できる4つの活用法を紹介",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159288.html",
-      "source": "ケータイ Watch",
-      "published_label": "2026/11/29 07:00",
+      "title": "【悲報】日本企業、消費税減税前に駆け込み値上げ連発する模様WWWWWWWWWW",
+      "link": "https://alfalfalfa.com/articles/11135870.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/11/29 15:00",
       "importance": 4,
       "tags": [
-        "AI",
-        "Web開発",
-        "アプリ",
-        "テクノロジー"
-      ]
-    },
-    {
-      "title": "Codexの余計な通信データが削減に。受信量は80％減、会話スレッドは7.48MB→930KB",
-      "link": "https://www.gizmodo.jp/article/2611-codex-reduces-network-traffic/",
-      "source": "Gizmodo Japan",
-      "published_label": "2026/11/29 07:00",
-      "importance": 4,
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "井ノ原快彦、白髪姿で冷徹なダークヒーローに 検察サスペンス「地検のS」ドラマ化決定 2027年1月放送",
-      "link": "https://eiga.com/news/20261129/2/",
-      "source": "映画.com",
-      "published_label": "2026/11/29 06:00",
-      "importance": 5,
-      "tags": [
-        "エンタメ",
-        "読書"
-      ]
-    },
-    {
-      "title": "「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる",
-      "link": "https://togetter.com/li/2776191",
-      "source": "はてなブックマーク",
-      "published_label": "2026/11/29 03:11",
-      "importance": 4,
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "「155センチで41キロ以下は普通に痩せすぎなのでちゃんと飯食ってくれよな」病弱漫画家・島袋全優先生の言葉が説得力ありすぎる…脂肪と筋力は最後に頼れる体力そのもの",
-      "link": "https://togetter.com/li/2776229",
-      "source": "はてなブックマーク",
-      "published_label": "2026/11/29 02:48",
-      "importance": 4,
-      "tags": [
-        "医療・薬",
-        "健康",
-        "読書"
-      ]
-    },
-    {
-      "title": "『めっちゃカメレオン』ハイパーゲーム大会用のステージが後日一般公開へ。「すごい素敵なステージだった」と称賛の声",
-      "link": "https://news.denfaminicogamer.jp/news/261128n",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/11/29 00:36",
-      "importance": 4,
-      "tags": [
-        "ゲーム",
-        "スポーツ",
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "ドカ食いダイスキ！ もちづきさん・第26話 | ヤングアニマルWeb",
-      "link": "https://younganimal.com/episodes/05424c309e2c9",
-      "source": "はてなブックマーク",
-      "published_label": "2026/11/29 00:23",
-      "importance": 4,
-      "tags": [
-        "読書",
+        "経済",
+        "政治",
         "規制・法律",
-        "SNS・ネット",
         "グルメ"
       ]
     },
     {
-      "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
-      "link": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "source": "Qiita",
-      "published_label": "2026/11/28 23:54",
+      "title": "Appleがチリの国家経済検察庁から最大12.7兆円超の罰金とApp Storeの全面的な見直しを迫られる可能性",
+      "link": "https://gigazine.net/news/20261129-apple-faces-80-million-fine-app-store-chile/",
+      "source": "Gigazine",
+      "published_label": "2026/11/29 15:00",
       "importance": 4,
       "tags": [
-        "AI"
+        "アプリ",
+        "経済",
+        "ガジェット",
+        "テクノロジー"
       ]
     },
     {
-      "title": "【動画追加】「Nape Pro」はDJもできます。DJ機材専門店・OTAIRECORDに売り込んできた【設定ファイル公開】",
-      "link": "https://www.gizmodo.jp/article/nape-pro-se-dj/",
-      "source": "Gizmodo Japan",
-      "published_label": "2026/11/28 22:00",
+      "title": "伝説的女性ボクサーの壮絶な実話を映画化！シドニー・スウィーニー主演「クリスティ 自由へのゴング」27年2月26日公開決定【予告あり】",
+      "link": "https://eiga.com/news/20261129/11/",
+      "source": "映画.com",
+      "published_label": "2026/11/29 15:00",
       "importance": 5,
       "tags": [
+        "アニメ",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "「新 美味しんぼ」物語の“原点”を凝縮したSP映像公開 “新旧・山岡士郎”井上和彦＆阿座上洋平がメッセージ",
+      "link": "https://eiga.com/news/20261129/10/",
+      "source": "映画.com",
+      "published_label": "2026/11/29 14:00",
+      "importance": 5,
+      "tags": [
+        "アニメ"
+      ]
+    },
+    {
+      "title": "『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白くなってきた、戦闘は楽しい、工業は問題あり",
+      "link": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
+      "source": "AUTOMATON",
+      "published_label": "2026/11/29 12:41",
+      "importance": 4,
+      "tags": [
+        "読書",
+        "グルメ",
+        "アプリ"
+      ]
+    },
+    {
+      "title": "無料でターミナルでもデスクトップでも動くRust製の音楽プレイヤー「spotatui」、YouTubeやローカル音源・ネットラジオを1つの再生キューに統合できSpotifyにも対応",
+      "link": "https://gigazine.net/news/20261129-spotatui/",
+      "source": "Gigazine",
+      "published_label": "2026/11/29 12:00",
+      "importance": 4,
+      "tags": [
+        "プログラミング",
+        "SNS・ネット",
+        "エンタメ",
         "テクノロジー"
+      ]
+    },
+    {
+      "title": "「テッド・ラッソ」シーズン5の製作が決定",
+      "link": "https://eiga.com/news/20261129/8/",
+      "source": "映画.com",
+      "published_label": "2026/11/29 12:00",
+      "importance": 5,
+      "tags": [
+        "国際",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "「私たちの作品を使ったらよかったんじゃない？」渋谷の商業施設のクリスマス広告に、クリエイターが類似性を指摘…さすがに偶然というには無理がある？",
+      "link": "https://togetter.com/li/2776306",
+      "source": "はてなブックマーク",
+      "published_label": "2026/11/29 10:29",
+      "importance": 4,
+      "tags": [
+        "規制・法律",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "【話題】糖尿病予備軍のおじさん、毎朝の〇〇をやめて緑茶に変えた結果25kg痩せてしまう…",
+      "link": "https://alfalfalfa.com/articles/11135714.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/11/29 10:00",
+      "importance": 4,
+      "tags": [
+        "話題",
+        "医療・薬",
+        "生活・社会"
+      ]
+    },
+    {
+      "title": "「突然大きないびきが…」ジムの女性大浴場で心肺停止AED手に女性専用エリア前で躊躇する男性店長…居合わせた看護師が繋いだ命のリレー（RCC中国放送） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/65873d6e8eb0d745e1f3598ff3114dbe920b1d62",
+      "source": "はてなブックマーク",
+      "published_label": "2026/11/29 09:18",
+      "importance": 4,
+      "tags": [
+        "国際",
+        "医療・薬",
+        "生活・社会"
       ]
     }
   ],
@@ -43817,9 +43825,9 @@
     }
   },
   "insights": [
-    "最も多いテーマは 車中泊 で、全体の約14%を占めています。",
-    "アウトドア 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 44 件で、全体の約15%です。",
+    "最も多いテーマは アウトドア で、全体の約16%を占めています。",
+    "車中泊 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 43 件で、全体の約14%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約16%を占めています。"
   ]
 }

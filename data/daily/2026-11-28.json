@@ -1,8 +1,8 @@
 {
   "date": "2026-11-28",
-  "updated_at": "2026-11-28T23:33:23.156847Z",
-  "updated_label": "2026/11/29 08:33",
-  "count": 331,
+  "updated_at": "2026-11-29T06:58:35.163418Z",
+  "updated_label": "2026/11/29 15:58",
+  "count": 335,
   "items": [
     {
       "title": "中国企業家が習近平に退任要求 無茶しやがって…",
@@ -1942,7 +1942,8 @@
       "published_label": "2026/11/28 12:04",
       "summary": "鳥羽周作シェフが伝授する、秋の幸を詰め込んだ炊き込みごはん。 ご本人が「これまで作ったなかで一番うまいかも。和食屋さんで出てきたらヤバイ」と自画自賛する一品だが、そんな生やさしいもんじゃない。 炊飯器の蓋を開けた瞬間、舞茸、しめじ、エリンギの香りが立ち上がる。 ひと口食べれば、きのこの旨味、鶏肉の脂...",
       "tags": [
-        "グルメ"
+        "グルメ",
+        "生活・社会"
       ],
       "importance": 3
     },
@@ -2212,7 +2213,7 @@
       "importance": 3
     },
     {
-      "title": "【Oracle AI Data Platform】Autonomous AI Lakehouse の表を External Catalog に登録する：日本語の合成受注データで画面ごとに追う",
+      "title": "【Oracle AI Data Platform #1】Autonomous AI Lakehouse の表を External Catalog に登録する：日本語の合成受注データで画面ごとに追う",
       "link": "https://qiita.com/engchina/items/ce25eb5c3510e6ce0031?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
       "published": "2026-11-28T04:47:28Z",
@@ -2231,9 +2232,10 @@
       "published_label": "2026/11/28 13:48",
       "summary": "アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え…",
       "tags": [
-        "テクノロジー"
+        "テクノロジー",
+        "AI"
       ],
-      "importance": 3
+      "importance": 4
     },
     {
       "title": "冬のデスクワーク、指先の冷えは「タイピング専用手袋」で解決できる",
@@ -2245,19 +2247,6 @@
       "tags": [
         "ガジェット",
         "ゲーム",
-        "テクノロジー"
-      ],
-      "importance": 3
-    },
-    {
-      "title": "『マインクラフト』で「地球丸ごと1/1スケールで再現」するマルチサーバーが出現。推定“約2ペタバイト”の巨大忠実マップ、みんなの自宅もある",
-      "link": "https://automaton-media.com/articles/newsjp/20261128-481441/",
-      "source": "AUTOMATON",
-      "published": "2026-11-28T05:00:04Z",
-      "published_label": "2026/11/28 14:00",
-      "summary": "個人開発者のThijs Simonian氏は11月17日、『マインクラフト』にて地球上のあらゆる土地を実寸大で再現する非公式プロジェクト「WorldCraft」を発表した。",
-      "tags": [
-        "個人開発",
         "テクノロジー"
       ],
       "importance": 3
@@ -2415,6 +2404,18 @@
       "importance": 2
     },
     {
+      "title": "リファクタリング再入門 - AI時代の価値考察",
+      "link": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
+      "source": "はてなブックマーク",
+      "published": "2026-11-28T05:40:29Z",
+      "published_label": "2026/11/28 14:40",
+      "summary": "JJUG CCC 2026 Fall, Room A&B 13:15 - 14:00 セッション資料",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 2
+    },
+    {
       "title": "【悲報】日本、終わる・・・大工の人手不足で家が建てられなくなってきてる模様",
       "link": "https://alfalfalfa.com/articles/11135519.html",
       "source": "alfalfalfa.com",
@@ -2427,7 +2428,7 @@
       "importance": 2
     },
     {
-      "title": "【Oracle AI Data Platform】Notebook で External Catalog の受注データを集計し、結果を Delta 表に保存する",
+      "title": "【Oracle AI Data Platform #2】Notebook で External Catalog の受注データを集計し、結果を Delta 表に保存する",
       "link": "https://qiita.com/engchina/items/39444155670c87c66ef2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
       "published": "2026-11-28T05:57:48Z",
@@ -2552,7 +2553,7 @@
       "importance": 2
     },
     {
-      "title": "【Oracle AI Data Platform】Notebook を Workflow のジョブにして毎日 7 時に実行する：手で止めたクラスタで失敗した話も",
+      "title": "【Oracle AI Data Platform #3】Notebook を Workflow のジョブにして毎日 7 時に実行する：手で止めたクラスタで失敗した話も",
       "link": "https://qiita.com/engchina/items/ab313cba6f3a979c67f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
       "published": "2026-11-28T06:36:20Z",
@@ -2723,6 +2724,21 @@
       "tags": [
         "Web更新",
         "ビジネス"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『マインクラフト』で「地球丸ごと1/1スケールで再現」するマルチサーバーが出現。推定“約2ペタバイト”の巨大忠実マップ、みんなの自宅もある - AUTOMATON",
+      "link": "https://automaton-media.com/articles/newsjp/20261128-481441/",
+      "source": "はてなブックマーク",
+      "published": "2026-11-28T07:30:47Z",
+      "published_label": "2026/11/28 16:30",
+      "summary": "『マインクラフト』で「地球丸ごと1/1スケールで再現」するマルチサーバーが出現。推定“約2ペタバイト”の巨大忠実マップ、みんなの自宅もある 個人開発者のThijs Simonian氏は11月17日、『マインクラフト』にて地球上のあらゆる土地を実寸大で再現する非公式プロジェクト「WorldCraft」を発表した。 個人開発者のThijs S...",
+      "tags": [
+        "ゲーム",
+        "個人開発",
+        "テクノロジー",
+        "アニメ"
       ],
       "importance": 3
     },
@@ -3155,6 +3171,21 @@
         "話題"
       ],
       "importance": 3
+    },
+    {
+      "title": "食品値上げ、来年1～3月相次ぐ 消費減税効果相殺する10％超も | NEWSjp",
+      "link": "https://news.jp/i/1499319615097847893",
+      "source": "はてなブックマーク",
+      "published": "2026-11-28T09:23:09Z",
+      "published_label": "2026/11/28 18:23",
+      "summary": "食品メーカーが来年1～3月の飲食料品の値上げを相次いで発表している。中東情勢緊迫の長期化を背景にした原材料価格や人件費の高騰が主な要因だ。政府は来年4月に8％から1％への飲食料品の消費税減税を予定するものの、減税効果を相殺する10％超の上昇率も目立つ。減税後に価格を上げにくくなることを見越した駆け込み値...",
+      "tags": [
+        "経済",
+        "政治",
+        "グルメ",
+        "規制・法律"
+      ],
+      "importance": 4
     },
     {
       "title": "「甘やかした責任取ってよぉ！」最新の車の装備に慣れた結果、車検中の代車の運転に怯える人のイラスト→「運転しないほうがいいのでは」というツッコミが入る",
@@ -3856,6 +3887,20 @@
       "importance": 3
     },
     {
+      "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
+      "link": "https://gigazine.net/news/20261128-clickbait-paradox/",
+      "source": "Gigazine",
+      "published": "2026-11-28T12:30:00Z",
+      "published_label": "2026/11/28 21:30",
+      "summary": "動画のサムネイルや記事の見出しに誇張した表現や誤解を招くようなフレーズを入れる「クリックベイト」は、再生数やアクセス数を増やすためにしばしば用いられます。しかし、若いSNSユーザーはクリックベイトに引きつけられなくなっており、正しい情報を発信していたとしてもクリックベイトが原因で敬遠される可能性があるという研究結果が示されました。続きを読む...",
+      "tags": [
+        "科学・研究",
+        "SNS・ネット",
+        "アプリ"
+      ],
+      "importance": 4
+    },
+    {
       "title": "PL学園、28年度生徒募集休止 高校野球強豪、定員割れと収入減 | NEWSjp",
       "link": "https://news.jp/i/1499366338912190829",
       "source": "はてなブックマーク",
@@ -3869,6 +3914,20 @@
       "importance": 3
     },
     {
+      "title": "なぜ高市早苗に親近感を抱いてしまうのか",
+      "link": "https://chigaya1971.theletter.jp/posts/7babb83a-2ca3-4c3d-b277-1c179be991ae",
+      "source": "はてなブックマーク",
+      "published": "2026-11-28T12:39:56Z",
+      "published_label": "2026/11/28 21:39",
+      "summary": "高市政権発足から一年が過ぎました。さて一応政治学者という「専門家」の僕からみれば、高市政権は完全に行き詰まっています。そもそも、ロシアによるウクライナ侵攻、中国の経済的、軍事的台頭、そしてこの両国に接近するトランプ大統領と、グローバル化が終わり、世界システムの転換期にあるなかで、日本のリーダーが...",
+      "tags": [
+        "国際",
+        "経済",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
       "title": "GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか - blog.re-taro.dev",
       "link": "https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/",
       "source": "はてなブックマーク",
@@ -3877,19 +3936,6 @@
       "summary": "はじめに GitHub Actions に workflow dependency lockfile が導入された。 .github/workflows/actions.lock に、workflow が依存する action とその commit SHA を記録しておく仕組みである。 lockfile と聞いてまず気になったのは、lockfile と w…",
       "tags": [
         "テクノロジー"
-      ],
-      "importance": 3
-    },
-    {
-      "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
-      "link": "https://gigazine.net/news/20261128-clickbait-paradox/",
-      "source": "はてなブックマーク",
-      "published": "2026-11-28T12:44:24Z",
-      "published_label": "2026/11/28 21:44",
-      "summary": "動画のサムネイルや記事の見出しに誇張した表現や誤解を招くようなフレーズを入れる「クリックベイト」は、再生数やアクセス数を増やすためにしばしば用いられます。しかし、若いSNSユーザーはクリックベイトに引きつけられなくなっており、正しい情報を発信していたとしてもクリックベイトが原因で敬遠される可能性があ...",
-      "tags": [
-        "科学・研究",
-        "SNS・ネット"
       ],
       "importance": 3
     },
@@ -4036,6 +4082,21 @@
       "summary": "欧米にて、壁穴風俗店（グローリーホール）に行った男性客が撮影したエロ動画。壁の向 … 続きを読む → The post 海外の壁穴風俗店、実はこんな美女とフ●ラ・中出しセ○クスし放題だったｗｗｗ first appeared on ポッカキット",
       "tags": [
         "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "プレミアムライトノベルの冒頭を小説編集の経験者が添削したらどうなるか",
+      "link": "https://anond.hatelabo.jp/20261128222311",
+      "source": "はてなブックマーク",
+      "published": "2026-11-28T13:28:32Z",
+      "published_label": "2026/11/28 22:28",
+      "summary": "Xのライトノベル界隈でいま「プレミアムライトノベル」が話題だ。 元々は小説を編集部に持ち込むことの是非に関する話題だったのだが、持ち込み肯定派の方が議論の相手、プロの編集者や商業デビュー済の小説家に対して、仕事のスタンスを見下したり、小説のクオリティが低いと批判したりを繰り返していた。 結果、「じゃ...",
+      "tags": [
+        "読書",
+        "ゲーム",
+        "アニメ",
+        "話題"
       ],
       "importance": 3
     },
