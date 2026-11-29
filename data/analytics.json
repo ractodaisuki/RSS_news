@@ -1,94 +1,98 @@
 {
-  "generated_at": "2026-11-29T17:38:03.254707Z",
-  "generated_label": "2026/11/30 02:38",
+  "generated_at": "2026-11-29T23:55:49.394633Z",
+  "generated_label": "2026/11/30 08:55",
   "total_articles": 300,
   "tag_counts": {
-    "アウトドア": 52,
+    "アウトドア": 50,
     "車中泊": 45,
+    "テクノロジー": 40,
     "RVパーク": 38,
-    "テクノロジー": 37,
-    "SNS・ネット": 32,
-    "エンタメ": 32,
-    "生活・社会": 28,
-    "アニメ": 26,
-    "話題": 25,
-    "国際": 22,
+    "SNS・ネット": 33,
+    "その他": 27,
+    "エンタメ": 27,
+    "生活・社会": 23,
     "読書": 22,
     "Web更新": 21,
+    "グラビア": 21,
     "グルメ": 21,
-    "グラビア": 20,
-    "ゲーム": 20,
-    "科学・研究": 20,
+    "話題": 21,
+    "アニメ": 19,
+    "アプリ": 17,
+    "ゲーム": 17,
     "リリース": 17,
-    "その他": 16,
     "メディア": 16,
+    "国際": 16,
+    "政治": 16,
+    "AI": 14,
     "キャンピングカー": 14,
-    "事件・事故": 14,
-    "アプリ": 13,
-    "スポーツ": 13,
-    "政治": 13,
+    "事件・事故": 13,
     "ポータブル電源": 12,
-    "AI": 11,
+    "科学・研究": 12,
+    "経済": 12,
     "ガジェット": 11,
-    "災害": 10,
-    "経済": 9,
+    "スポーツ": 9,
+    "災害": 9,
     "防災・避難": 9,
     "プログラミング": 8,
-    "健康": 8,
-    "旅行": 8,
+    "金融": 7,
     "防災": 7,
-    "医療・薬": 6,
-    "新作ゲーム": 5,
+    "セキュリティ": 6,
+    "健康": 5,
+    "旅行": 5,
     "車中泊DIY": 5,
+    "医療・薬": 4,
+    "規制・法律": 4,
     "軽バン・ミニバン": 4,
-    "Web開発": 3,
     "ビジネス": 3,
-    "規制・法律": 3,
-    "金融": 3,
+    "新作ゲーム": 3,
+    "Web開発": 2,
     "ゲームハード": 2,
-    "自動車": 2,
+    "個人開発": 2,
     "イベント": 1,
-    "セキュリティ": 1,
     "作家の読書道": 1,
     "広報誌": 1,
     "愛でる": 1,
-    "文芸": 1
+    "文芸": 1,
+    "自動車": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 50,
-    "はてなブックマーク": 33,
+    "alfalfalfa.com": 46,
+    "はてなブックマーク": 35,
     "Web監視": 21,
     "Gizmodo Japan": 20,
     "ライフハッカー・ジャパン": 20,
-    "映画.com": 18,
+    "映画.com": 16,
+    "Qiita": 12,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "電ファミニコゲーマー": 12,
-    "BE-PAL": 10,
+    "電ファミニコゲーマー": 11,
     "ポッカキット": 10,
-    "Gigazine": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Togetter": 9,
-    "Qiita": 8,
-    "ケータイ Watch": 8,
+    "BE-PAL": 8,
+    "Togetter": 8,
+    "Gigazine": 7,
+    "窓の杜": 7,
     "AUTOMATON": 6,
-    "WIRED Japan": 5,
-    "Lmaga.jp": 4,
+    "Lmaga.jp": 6,
+    "ケータイ Watch": 5,
     "Impress Watch": 3,
-    "オモコロ": 3,
-    "デイリーポータルZ": 3,
+    "WIRED Japan": 3,
+    "ITmedia NEWS": 2,
+    "PC Watch": 2,
     "Publickey": 2,
     "SOTOBIRA キャンピングカー": 2,
+    "オモコロ": 2,
+    "デイリーポータルZ": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1
   },
   "importance_counts": {
-    "1": 2,
-    "2": 73,
-    "3": 180,
-    "4": 28,
-    "5": 17
+    "1": 3,
+    "2": 79,
+    "3": 162,
+    "4": 37,
+    "5": 19
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -145,52 +149,51 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-11-26": 1,
-    "2026-11-28": 5,
-    "2026-11-29": 213,
-    "2026-11-30": 19
+    "2026-11-29": 150,
+    "2026-11-30": 87
   },
   "top_tags": [
     {
       "tag": "アウトドア",
-      "count": 52
+      "count": 50
     },
     {
       "tag": "車中泊",
       "count": 45
     },
     {
+      "tag": "テクノロジー",
+      "count": 40
+    },
+    {
       "tag": "RVパーク",
       "count": 38
     },
     {
-      "tag": "テクノロジー",
-      "count": 37
-    },
-    {
       "tag": "SNS・ネット",
-      "count": 32
+      "count": 33
     },
     {
       "tag": "エンタメ",
-      "count": 32
+      "count": 27
     },
     {
       "tag": "生活・社会",
-      "count": 28
+      "count": 23
     },
     {
-      "tag": "アニメ",
-      "count": 26
+      "tag": "読書",
+      "count": 22
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 50
+      "count": 46
     },
     {
       "source": "はてなブックマーク",
-      "count": 33
+      "count": 35
     },
     {
       "source": "Web監視",
@@ -206,127 +209,127 @@
     },
     {
       "source": "映画.com",
-      "count": 18
+      "count": 16
     },
     {
-      "source": "SOTOBIRA RVパーク",
+      "source": "Qiita",
       "count": 12
     },
     {
-      "source": "SOTOBIRA 車中泊",
+      "source": "SOTOBIRA RVパーク",
       "count": 12
     }
   ],
   "recent_high_importance": [
     {
-      "title": "＊イチロー氏 AIに持論「相談相手として使ったことはない」「これ、寄り添いモンスターだ…その怖さ、あるよな」",
-      "link": "https://alfalfalfa.com/articles/11135370.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/11/30 01:00",
+      "title": "「パーソナル暖房」の最新トレンド コンパクト・ハイパワー・お手入れ簡単",
+      "link": "https://www.watch.impress.co.jp/docs/topic/2159520.html",
+      "source": "Impress Watch",
+      "published_label": "2026/11/30 08:20",
       "importance": 4,
       "tags": [
-        "AI",
-        "SNS・ネット",
-        "生活・社会",
-        "エンタメ"
+        "話題"
       ]
     },
     {
-      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
-      "link": "https://www.publickey1.jp/blog/26/mcp39.html",
-      "source": "Publickey",
-      "published_label": "2026/11/30 00:08",
-      "importance": 5,
-      "tags": [
-        "アプリ",
-        "AI"
-      ]
-    },
-    {
-      "title": "[本日の一品]個人情報漏えい時代に手書きの「パスワードブック」を見直してみた",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160083.html",
-      "source": "ケータイ Watch",
-      "published_label": "2026/11/30 00:00",
+      "title": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
+      "source": "ITmedia NEWS",
+      "published_label": "2026/11/30 08:13",
       "importance": 4,
       "tags": [
         "セキュリティ"
       ]
     },
     {
-      "title": "[スタパ齋藤の「スタパトロニクスMobile」]「iPad mini（A20 Pro）」を買ったッ!!! 薄さ・軽さ・有機ELがサイコー♪",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2159280.html",
-      "source": "ケータイ Watch",
-      "published_label": "2026/11/30 00:00",
+      "title": "AI時代、子どもたちは何をどう学ぶべきなのか？",
+      "link": "https://wired.jp/article/what-should-children-learn-without-ai/",
+      "source": "WIRED Japan",
+      "published_label": "2026/11/30 08:00",
       "importance": 4,
       "tags": [
-        "グラビア"
+        "AI",
+        "テクノロジー",
+        "生活・社会"
       ]
     },
     {
-      "title": "Google初の純正トラッカータグ「Google Pixel Tag」実機レビュー",
-      "link": "https://gigazine.net/news/20261129-google-pixel-tag/",
-      "source": "Gigazine",
-      "published_label": "2026/11/29 23:59",
+      "title": "老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/",
+      "source": "ITmedia NEWS",
+      "published_label": "2026/11/30 07:47",
       "importance": 4,
       "tags": [
-        "読書",
-        "グルメ",
+        "セキュリティ"
+      ]
+    },
+    {
+      "title": "『餓狼伝説 CotW』に『鉄拳8』コラボキャラ「麗奈」が12月17日配信決定。セカンドトレーラーで戦闘や必殺技のモーションを初披露",
+      "link": "https://news.denfaminicogamer.jp/news/261130b",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/11/30 07:40",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット"
+      ]
+    },
+    {
+      "title": "【物議】自民党の第3子1000万円施策、まさかの〇〇にも支給されると分かり炎上…",
+      "link": "https://alfalfalfa.com/articles/11136079.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/11/30 07:30",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット",
+        "医療・薬",
+        "金融",
+        "政治"
+      ]
+    },
+    {
+      "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ - Qiita",
+      "link": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
+      "source": "はてなブックマーク",
+      "published_label": "2026/11/30 07:16",
+      "importance": 4,
+      "tags": [
+        "セキュリティ",
+        "テクノロジー",
+        "アプリ",
+        "事件・事故"
+      ]
+    },
+    {
+      "title": "Mac版ChatGPT、メモリ使用量が約40％減少。軽くなるのは大歓迎",
+      "link": "https://www.gizmodo.jp/article/2611-mac-chatgpt-memory-reduction/",
+      "source": "Gizmodo Japan",
+      "published_label": "2026/11/30 07:00",
+      "importance": 4,
+      "tags": [
+        "AI",
         "テクノロジー"
       ]
     },
     {
-      "title": "『ウマ娘』シンボリルドルフの純米大吟醸が発売決定。ラベルはイラスト付きで、手ぬぐい・木枡付きセットも販売予定。11月30日から12月20日まで予約受付が行われる予定",
-      "link": "https://news.denfaminicogamer.jp/news/261129h",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/11/29 23:00",
-      "importance": 4,
+      "title": "綾瀬はるか、三宅唱監督と初タッグ！山形のシングルマザー探偵に「ハート・アンド・ハート」6月公開【特報動画、コメントあり】",
+      "link": "https://eiga.com/news/20261130/2/",
+      "source": "映画.com",
+      "published_label": "2026/11/30 07:00",
+      "importance": 5,
       "tags": [
-        "新作ゲーム"
+        "エンタメ"
       ]
     },
     {
-      "title": "朝日新聞「スピーチの専門家が見た高市首相の解散表明」記事を公開停止…首相の政治団体が専門家側に１２００万円以上支出判明",
-      "link": "https://www.yomiuri.co.jp/national/20261129-GYT1T00123/",
+      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+      "link": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
       "source": "はてなブックマーク",
-      "published_label": "2026/11/29 22:20",
-      "importance": 5,
-      "tags": [
-        "政治",
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "「精子の質」が睡眠時無呼吸症候群を治療することで改善される可能性",
-      "link": "https://gigazine.net/news/20261129-treating-sleep-apnea-improve-sperm-quality/",
-      "source": "Gigazine",
-      "published_label": "2026/11/29 22:00",
-      "importance": 5,
-      "tags": [
-        "医療・薬",
-        "健康",
-        "科学・研究"
-      ]
-    },
-    {
-      "title": "『アイカツスターズ！』10周年を記念したライブツアーが開催決定！“アイドル14人の名前”を冠した全14公演を実施",
-      "link": "https://news.denfaminicogamer.jp/news/261129i",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/11/29 21:42",
+      "published_label": "2026/11/30 06:56",
       "importance": 4,
       "tags": [
-        "エンタメ",
+        "AI",
+        "テクノロジー",
         "グラビア"
-      ]
-    },
-    {
-      "title": "【速報】朝日新聞、首相に関する記事の公開停止",
-      "link": "https://www.47news.jp/15304456.html",
-      "source": "はてなブックマーク",
-      "published_label": "2026/11/29 21:17",
-      "importance": 5,
-      "tags": [
-        "政治",
-        "SNS・ネット"
       ]
     }
   ],
@@ -43820,7 +43823,7 @@
   "insights": [
     "最も多いテーマは アウトドア で、全体の約17%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 45 件で、全体の約15%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
+    "重要度4以上の記事は 56 件で、全体の約19%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約15%を占めています。"
   ]
 }

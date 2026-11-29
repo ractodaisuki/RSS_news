@@ -2,12 +2,12 @@
   "date": "2026-11-29",
   "part": 3,
   "file": "part-03.json",
-  "sealed": false,
-  "count": 78,
+  "sealed": true,
+  "count": 93,
   "first_published": "2026-11-29T09:00:00Z",
-  "last_published": "2026-11-29T14:59:00Z",
-  "updated_at": "2026-11-29T17:37:59.615740Z",
-  "updated_label": "2026/11/30 02:37",
+  "last_published": "2026-11-29T12:43:08Z",
+  "updated_at": "2026-11-29T23:55:46.070179Z",
+  "updated_label": "2026/11/30 08:55",
   "items": [
     {
       "title": "「渡り鳥とカタツムリ」27年夏に放送 会社員と絵本作家が車中泊の旅を満喫",
@@ -1022,6 +1022,202 @@
         "読書",
         "グルメ",
         "テクノロジー"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "男性殴り死なせた疑い、出頭の男を逮捕 肩ぶつかり口論か 三軒茶屋：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVCY04WRVCYUTIL007M.html",
+      "source": "はてなブックマーク",
+      "published": "2026-11-29T01:42:21Z",
+      "published_label": "2026/11/29 10:42",
+      "summary": "28日午後11時50分ごろ、東京都世田谷区太子堂4丁目の地下通路で「男性が殴られてケガをしている」と目撃者の男性から近くにいた警察官に通報があった。 現場では男性が倒れており、意識不明の状態で病院に…",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI",
+      "link": "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-29T04:21:59Z",
+      "published_label": "2026/11/29 13:21",
+      "summary": "調査基準日：2026年11月29日 筆者表記 工程 担当 課題提示・取捨選択・内容チェック 筆者 調査・原案作成 ChatGPT GPT-6.1 Astra 事実検証（検証メモ）・一次資料照合 Claude Fable 5.2 検証反映・改稿 C...",
+      "tags": [
+        "AI",
+        "経済",
+        "金融"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "大事なメールを見逃さず、外出先から開発を進める。Dotsに任せている3つのこと",
+      "link": "https://qiita.com/Tachiuo/items/f5d04bd914791a1d2f3c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-29T06:15:22Z",
+      "published_label": "2026/11/29 15:15",
+      "summary": "はじめに 私はDots（ドッツ）に「ドット」と名前をつけて使っています。この記事でも、私のアシスタントのことを「ドット」と呼びます。 普段は、大事な連絡を受け取ったり、個人開発を進めたりする窓口として使っています。特に便利だと感じているのは、次の3つです。私の使い方の一例...",
+      "tags": [
+        "テクノロジー",
+        "個人開発"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
+      "link": "https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-29T07:48:28Z",
+      "published_label": "2026/11/29 16:48",
+      "summary": "はじめに なんとも炎上しそうなタイトルですが、私自身も学生エンジニアです。(某社でインターンもしています) そして、普通にReactもNext.jsも使います。 さて、学生エンジニアのポートフォリオやハッカソンの成果物を眺めていると、実に面白い現象が起きています。 Ne...",
+      "tags": [
+        "Web開発",
+        "テクノロジー",
+        "個人開発",
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【Teams＋Copilot】母語で話し、母語で理解する多言語会議。Azure Speechで自動言語検出と91言語の翻訳字幕も試してみた",
+      "link": "https://qiita.com/makinono/items/df210971af30c0f69c0c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-29T09:01:41Z",
+      "published_label": "2026/11/29 18:01",
+      "summary": "はじめに 多言語でコミュニケーションを取りたい場面は、仕事以外にもあるのではないでしょうか。 コミュニティ、技術の勉強会など。それぞれが話したい言語で話し、分かる言語で理解できれば、参加の機会も増えそうです。 私自身、Teamsの多言語会議を業務でも使っています。仕事で使...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "1枚も自分で書かずAIで提案書を作る方法｜田中 亨",
+      "link": "https://note.com/leal_impala1812/n/nacc7c05362a2",
+      "source": "はてなブックマーク",
+      "published": "2026-11-29T09:13:22Z",
+      "published_label": "2026/11/29 18:13",
+      "summary": "今どきの資料の作り方AIの発展によって、提案書や報告書を書く際にアナリストやコンサルタントといったスタッフ層がついに全く不要になってしまった。必要なのは、自分と同格以上のパートナーか、壁打ちに付き合ってくれるマネージャーだけだ。 やっていることは単純で、資料の中身をAIに全部喋って、そのままスライドに...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Day0 (11/29) AWS re:Invent 2026 参加レポート・現地速報",
+      "link": "https://qiita.com/yakumo_09/items/5c75166a042d81a55a7d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-29T09:33:23Z",
+      "published_label": "2026/11/29 18:33",
+      "summary": "はじめに こんにちは、やくもです。 これから羽田を出て、AWS re:Invent 2026 に現地参加してきます。 会期は 11/30〜12/4 の5日間で、会場はラスベガスです。Day0 の今回は、出発前に「何をしに行くのか」「どんな準備をしたのか」「どういう...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ないならば、作ってしまおう、デバッガー ~VS Code 拡張編~ x86 の C# を VS Code で止める",
+      "link": "https://qiita.com/takahino/items/36ca9f55bd4dc472147e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-29T09:41:58Z",
+      "published_label": "2026/11/29 18:41",
+      "summary": "x86 固定の C# を VS Code でデバッグできなかったので、拡張を作った話 はじめに この記事は 3 本の 1 本目です。 こんな人に x86（32 ビット）から外せない C# を、VS Code でデバッグしたい Only 64-bit processes...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AppleのFSKitによりカーネル拡張を利用せず安全にMicrosoft NTFSボリュームの読み書きを可能にするアプリ「TT NTFS Native」が公開。",
+      "link": "https://applech2.com/archives/20261129-tt-ntfs-native-for-mac.html",
+      "source": "はてなブックマーク",
+      "published": "2026-11-29T10:28:36Z",
+      "published_label": "2026/11/29 19:28",
+      "summary": "TT NTFS Native TT NTFS Nativeを開発＆公開したのはスイス連邦工科大学チューリッヒ校でPh.Dを取得し、現在はTechTag GmbHという会社を運営しているKarim Badawiさんで、AppleのFSKitを利用しオープンソース(GPLv2)で開発されています。 The first of its kind TT NTFS N…",
+      "tags": [
+        "アプリ",
+        "テクノロジー",
+        "生活・社会"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "【JISSEN】第3回リアルイベントに参加して",
+      "link": "https://qiita.com/polymetisoutis/items/03046c1d54a73e0fa15b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-29T10:42:19Z",
+      "published_label": "2026/11/29 19:42",
+      "summary": "はじめに セキュリティに対する意識が高まる昨今の情勢を鑑み、 JISSENのリアルイベントに今日11月29日日曜日参加してきました！ 新宿にて11:00~18:30くらいに渡って、グループワークや講義が行われました。 このイベントのガイドとなる記事は次のQiita記...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "あすけんで100点しか取れなくなった私の今年買ってよかった食べもの11選｜おぼゆ｜移動は徒歩",
+      "link": "https://note.com/oboyu/n/n544826c60a0e",
+      "source": "はてなブックマーク",
+      "published": "2026-11-29T12:14:12Z",
+      "published_label": "2026/11/29 21:14",
+      "summary": "脂質はもう摂れない。でも、たんぱく質が全然足りない。 夕食前、食事管理アプリ「あすけん」を開くと、だいたいこんな状態です。アプリを活用しながらバランスの良い食生活を心がけて早3年。今年はさらなる高みを目指し、野菜不足を解消するなど、食事内容を見直しました。 あすけんの示す基準値を頼りに食事内容をチュ...",
+      "tags": [
+        "健康",
+        "生活・社会",
+        "グルメ",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "最新SDKでビルドしたらアプリが起動しなくなった話から考える、システム保守と互換性",
+      "link": "https://qiita.com/poku_log/items/180521e18268d6b0340b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-29T12:16:06Z",
+      "published_label": "2026/11/29 21:16",
+      "summary": "1. はじめに 想定読者 長期運用されているシステムの保守・運用に携わっている方 OSやSDK、ミドルウェアのバージョンアップ対応に関わっている方 非推奨化やサポート終了に、いつ・どう対応するか悩んでいる方 先日、最新のSDKでビルドしたiPadアプリをiP...",
+      "tags": [
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "首相会見の分析記事、公開停止 朝日新聞、専門家側に政治資金",
+      "link": "https://www.47news.jp/15304630.html",
+      "source": "はてなブックマーク",
+      "published": "2026-11-29T12:18:22Z",
+      "published_label": "2026/11/29 21:18",
+      "summary": "朝日新聞社は29日、今年1月に配信した高市早苗首相の記者会見に関する記事の公開を停止したと発表した。スピーチの専門家として記事に登場する人物が代表取締役を務める企業に対し、昨年、高市氏側から政治資金の支払いがあったことが確認されたため。朝日新聞は「評価対象となる高市氏側との関係を示さないまま記事配信...",
+      "tags": [
+        "政治",
+        "経済",
+        "SNS・ネット",
+        "スポーツ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "【社説】防衛費5年で50兆円台後半で調整 国力を見ぬ無理な拡大：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVCX1Q0KVCXUSPT00FM.html",
+      "source": "はてなブックマーク",
+      "published": "2026-11-29T12:25:40Z",
+      "published_label": "2026/11/29 21:25",
+      "summary": "政府が年内に予定する安全保障関連3文書の改定で、2027年度から5年間の防衛費の総額を50兆円台後半とする方向で調整している。 与党内では、さらなる大幅増を求める意見が噴出していた。高市早苗首相は消…",
+      "tags": [
+        "政治",
+        "規制・法律"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「血縁関係の否定ぐらいで壊れるような愛では…」5歳の息子に“托卵”発覚…DNA検査で「頭が真っ白」父が再婚・養子縁組を経て語る“家族の形”とは（ABEMA TIMES） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/c3361d936dca90c6a1b7ea01937e8f0bc6f236a6",
+      "source": "はてなブックマーク",
+      "published": "2026-11-29T12:43:08Z",
+      "published_label": "2026/11/29 21:43",
+      "summary": "「血縁関係の否定ぐらいで壊れるような愛では…」5歳の息子に“托卵”発覚…DNA検査で「頭が真っ白」父が再婚・養子縁組を経て語る“家族の形”とは（ABEMA TIMES） - Yahoo!ニュース",
+      "tags": [
+        "生活・社会",
+        "医療・薬"
       ],
       "importance": 4
     }
