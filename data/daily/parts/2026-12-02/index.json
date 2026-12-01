@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "updated_at": "2026-12-01T15:39:56.937036Z",
+  "updated_label": "2026/12/02 00:39",
+  "count": 13,
+  "part_count": 1,
+  "byte_budget": 71680,
+  "parts": [
+    {
+      "part": 1,
+      "file": "part-01.json",
+      "path": "data/daily/parts/2026-12-02/part-01.json",
+      "count": 13,
+      "bytes": 9360,
+      "sealed": false,
+      "first_published": "2026-12-01T15:00:00Z",
+      "last_published": "2026-12-01T15:30:11Z",
+      "first_label": "2026/12/02 00:00",
+      "last_label": "2026/12/02 00:30"
+    }
+  ]
+}
