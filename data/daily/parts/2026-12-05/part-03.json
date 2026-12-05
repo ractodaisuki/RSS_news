@@ -2,12 +2,12 @@
   "date": "2026-12-05",
   "part": 3,
   "file": "part-03.json",
-  "sealed": false,
-  "count": 74,
+  "sealed": true,
+  "count": 94,
   "first_published": "2026-12-05T06:24:24Z",
-  "last_published": "2026-12-05T11:30:08Z",
-  "updated_at": "2026-12-05T11:44:32.160136Z",
-  "updated_label": "2026/12/05 20:44",
+  "last_published": "2026-12-05T09:21:32Z",
+  "updated_at": "2026-12-05T20:16:48.108826Z",
+  "updated_label": "2026/12/06 05:16",
   "items": [
     {
       "title": "中国人移民の料理人、NY地下鉄で激しい暴行受け死亡 12歳少年など3人逮捕",
@@ -943,6 +943,262 @@
         "旅行"
       ],
       "importance": 3
+    },
+    {
+      "title": "AI時代にヒトにしか書けない記事を書く",
+      "link": "https://qiita.com/tqnserver/items/487e06dc6d827ebae0ce?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-04T22:06:57Z",
+      "published_label": "2026/12/05 07:06",
+      "summary": "はじめに 「人が書きましたカレンダー」を見て、ヒトにしか書けないことを書いてみたいと思い、この記事を書きました。 AIに書けないもの 昨今の目まぐるしいAIの進化の中で、ここ数年はヒトにしか書けない記事とはどんなものか考えることが多いです。 そんな中でよく考えるのが次の...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "HubbleにおけるAIコンサルとは？",
+      "link": "https://qiita.com/toshiki-m/items/30a71f028b34f48c0141?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-04T22:07:46Z",
+      "published_label": "2026/12/05 07:07",
+      "summary": "この記事は Hubble Advent Calendar 2026 のシリーズ1の5日目の記事です。 こんにちは！株式会社HubbleのAI Implementation Engineer（以下AIE）のToshikiです！ 今回は、このAIEというポジションがどういうもの...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】",
+      "link": "https://qiita.com/ishi720/items/8e108332ffed2b833587?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-04T22:07:56Z",
+      "published_label": "2026/12/05 07:07",
+      "summary": "はじめに ポケモンしりとりで、一番長く続けられる最強の並びを知っていたら、ポケモンしりとりマスターになれると思いませんか？ ということで、初代ポケモン151匹で一番長く続くしりとりの並びを見つけて、ポケモンしりとりマスターを目指すことにしました。 151匹の並べ方は膨大で...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AIに作らせたモックが「2回目のデプロイ」で落ちた～モック段階で決めておくべきDB更新方法～",
+      "link": "https://qiita.com/warabi714/items/a62e87af568d1a53455b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-04T22:09:38Z",
+      "published_label": "2026/12/05 07:09",
+      "summary": "はじめに 先日副業で受けた Web システムのモックが、2回目のデプロイで落ちるという事象がありました。 今回はその原因と対応を備忘録として残しておこうと思い、執筆しました。 デプロイが落ちた際の概要は以下の通り。 ローカルでは問題なく動き、1回目のデプロイも成功していま...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "WAF導入におけるインフラ設計のポイント ― IP制御の使い分けと構成の違い",
+      "link": "https://qiita.com/h3-ikeda/items/516c334a014ade6fa452?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-04T22:09:41Z",
+      "published_label": "2026/12/05 07:09",
+      "summary": "はじめに Webシステムを不正アクセスから守る手段の一つに、WAFの導入があります。WAFの選定では性能・機能・価格などが注目されがちですが、WAFを配置するインフラ構成も、セキュリティ強度や運用負荷を左右する重要な観点です。また、意外かもしれませんが、実際のWAF運用で...",
+      "tags": [
+        "セキュリティ",
+        "話題"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "2年目SREが、1年目未経験のとき書いた「来年の私へ伝えたいこと」を読む",
+      "link": "https://qiita.com/25Such/items/123440ae18ed22ee1eb6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-04T22:10:15Z",
+      "published_label": "2026/12/05 07:10",
+      "summary": "はじめに この記事は、「Solve」を体現する！ Works Human Intelligence Advent Calendar 2026 5日目の記事です。 未知の課題に向き合い、真に「『はたらく』を楽しむ」社会を実現することをミッションに掲げる弊社で、SREと...",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "DuoとSecure Access、そしてAI Guardrailsを試してみる",
+      "link": "https://qiita.com/udagaaaa/items/92b6878d36c987335787?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-04T22:12:20Z",
+      "published_label": "2026/12/05 07:12",
+      "summary": "はじめに この記事はCisco Systems Japan Advent Calendar 2026 12/5の記事です。 https://qiita.com/advent-calendar/2026/cisco 「Duo SSO を真ん中に置いて、Entra ID のユ...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【キャラクター紹介】キシリア・ザビ - 星川レオの作品研究・紹介室",
+      "link": "https://leohoshikawa.hatenablog.com/entry/2026/12/05/060000",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T00:28:27Z",
+      "published_label": "2026/12/05 09:28",
+      "summary": "今回紹介するキャラクターは機動戦士ガンダムのキシリア・ザビ。ザビ家の紅一点、長女である彼女をご紹介。 出典作品はこちら leohoshikawa.hatenablog.com 担当声優は「小山茉美」さん。年齢24歳。身長173cm。階級は少将。 キシリアはザビ家の長女にして「ジオン公国」軍突撃機動軍司令。 計算高く、時には冷酷に振る舞...",
+      "tags": [
+        "アニメ",
+        "科学・研究",
+        "ゲーム"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "OpenWiki ─ コードベースの Wiki を AI エージェントに書かせて保守させる",
+      "link": "https://qiita.com/futomaru/items/1f193f3b2654e81da4ae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-05T01:14:53Z",
+      "published_label": "2026/12/05 10:14",
+      "summary": "はじめに こんにちは！ 今回は、LangChain が公開している OpenWiki を触ってみます！ 「AIエージェントにリポジトリを触らせているけど、毎回コードを読み直させている時間がもったいない」、AIを活用した開発ではあるあるかなと思います。そのようなシーンで活躍...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "神様の問い合わせ窓口",
+      "link": "https://anond.hatelabo.jp/20261205101751",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T01:18:48Z",
+      "published_label": "2026/12/05 10:18",
+      "summary": "2047年、人類はついに神との通信に成功した。 スイスの研究チームが、真空の量子揺らぎの中に人工的な信号を発見したのである。 信号を解析すると、一定の規則に従って情報を送受信できることが判明した。 研究チームは慎重にメッセージを作成した。 「我々は何者なのか。なぜ宇宙は存在するのか。我々は何のために生ま...",
+      "tags": [
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AI出力に追われる33歳が、ジャーナリング診断で人生を見直した話",
+      "link": "https://qiita.com/h_momo/items/7e2a7d75e7ee49edc4e9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-05T01:30:18Z",
+      "published_label": "2026/12/05 10:30",
+      "summary": "クロスマート テックアドベントカレンダー 2026 の12/5の記事です🎄 技術的な記事は会社のテックブログが控えているので、今回はポエムりたいと思います。 昨日12/4のたけさんの記事 は、「ポエムっぽい」と書いてあっても、実際AI時代人は何を求められるのか具...",
+      "tags": [
+        "医療・薬",
+        "テクノロジー"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する - Speee DEVELOPER BLOG",
+      "link": "https://tech.speee.jp/entry/collaborative-requirements-definition",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T02:46:35Z",
+      "published_label": "2026/12/05 11:46",
+      "summary": "※この記事は、2026 Speee Advent Calendar5日目の記事です。 昨日の記事はこちら こんにちは、デジタルトランスフォーメーション事業本部のエンジニアの中嶋 学です。 開発の要件定義で、「要件が決まらない」「システムとしてのあるべき姿を議論しているのに、なかなか前に進まない」と足踏みした経験はないでしょうか...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "山形大学医学部の学生が悪性脳腫瘍「膠芽腫」研究で新たな発見 治療法の開発に期待 | YTS山形テレビ",
+      "link": "https://www.yts.co.jp/news/news-247334/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T03:21:44Z",
+      "published_label": "2026/12/05 12:21",
+      "summary": "今回は、悪性脳腫瘍「膠芽腫」の再発を防ぐ治療法の開発につながる、新たな発見についてお伝えします。 「膠芽腫」とは、がんの中でも特に治療が難しいとされる病気で、5年生存率は10％程度と言われています。初期治療がうまくいったとしても再発しやすいことが大きな課題となっています。 再発の原因の一つと考えられて...",
+      "tags": [
+        "科学・研究",
+        "医療・薬",
+        "テクノロジー",
+        "生活・社会"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「私の中にも高市さんがいる」女性強調の答弁に怒りを覚えた記者が取材を重ねて気づいたこと 首相の言葉が心をかき乱した理由とは… | NEWSjp",
+      "link": "https://news.jp/i/1498599943558300523",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T03:40:05Z",
+      "published_label": "2026/12/05 12:40",
+      "summary": "女性だから朝の支度に時間がかかる―。ＳＮＳ上で波紋を広げた高市早苗首相の国会答弁に、私たちも怒りを感じた。だが、首相の同僚や研究者への取材を重ねるうちに、その怒りだけでは説明できない感情が浮かび上がった。 「私の中にも高市さんがいる」 なぜこんなにもモヤモヤするのか。自身の経験を重ね合わせながら考え...",
+      "tags": [
+        "政治",
+        "経済",
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ClaudeCodeで3Dアニメを作ってみたら地球がたこ焼きになった。",
+      "link": "https://qiita.com/tomoki-miso/items/e20d6992ca6c783a6019?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-05T04:12:58Z",
+      "published_label": "2026/12/05 13:12",
+      "summary": "この記事は、Dotlog Advent Calendar 2026 シリーズ1の1日目の記事です。 はじめに AIの3Dモデリングがすごい！みたいな話をよくみた1年だった気がします。 例に漏れず、作業の片手間で私もClaudeCodeにPython で Blender を...",
+      "tags": [
+        "アニメ",
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "断捨離できなかったもの2026 - 高等遊民前夜",
+      "link": "https://www.kosehazuki.net/entry/2026/12/05/%E6%96%AD%E6%8D%A8%E9%9B%A2%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%82%82%E3%81%AE2026",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T04:30:31Z",
+      "published_label": "2026/12/05 13:30",
+      "summary": "人様のベストバイ2026を楽しく見ているけど、「絶対要らんのに捨てられないもの」「もう何年も使ってないのに手放せないもの」とかも見たいです、その人の人間性が色濃く出そうなので — 八月 (@koseee_) 2026年12月2日 言い出しっぺなので、やります。 （引用RTで捨てられないものを教えてくれた皆さんありがとうござい...",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416",
+      "link": "https://note.com/110416/n/n4bd75dd7586b",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T05:38:50Z",
+      "published_label": "2026/12/05 14:38",
+      "summary": "某MAプラットフォームの情報流出をきっかけに、企業が自社のデータをSaaSに預けることの是非が議論されている。外部ベンダーやSaaSへの依存を見直す動きの中で再び注目を集めているのが「内製開発」だ。 2010年代後半には DXの遅れに対する危機感や新興テック企業の台頭という外圧に押されて伝統的企業の内製化が進んだ...",
+      "tags": [
+        "テクノロジー",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "岩屋毅氏、日本人の対中反発に「優越感の喪失」 国民意識巡り新聞各社に「お力添えを」",
+      "link": "https://www.sankei.com/article/20261205-GN67YBGB6JGNLOAJ5V46TA67BA/?outputType=asynd",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T06:00:34Z",
+      "published_label": "2026/12/05 15:00",
+      "summary": "自民党の岩屋毅前外相は4日、東京都内で行った講演で、中国に対する反発が広がる背景に、中国の軍事的・経済的威圧に加え、日本人の優越感の喪失があると主張した。中国の急速な経済成長を挙げ、「かつて持っていた優越感やアイデンティティーが脅かされる中で、そういう反発が根底にあるような気がする」との見方を示し...",
+      "tags": [
+        "経済",
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ＵＦＯか難破船か、作り話か…謎多き「うつろ舟」伝説の新史料相次ぎ見つかる",
+      "link": "https://www.yomiuri.co.jp/national/20261205-GYT1T00164/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T09:02:43Z",
+      "published_label": "2026/12/05 18:02",
+      "summary": "【読売新聞】 難破船か、はたまたＵＦＯ（未確認飛行物体）か――。江戸時代後期、常陸国（現在の茨城県）の海岸に円盤形の「うつろ舟」が漂着したと伝える古文書が国内各地に残る。昨年以降、新史料が相次いで見つかり、謎多き伝説に再び注目が集ま",
+      "tags": [
+        "生活・社会",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "PRレビューのダブルミートプロキシ問題",
+      "link": "https://zenn.dev/karamage/articles/9448158b5e898f",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T09:21:32Z",
+      "published_label": "2026/12/05 18:21",
+      "summary": "ワイ氏のとある１日 10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubへ貼る 15時、ワイが「ご指摘ありがとうございます、直します」と返し、その指摘をClaud...",
+      "tags": [
+        "読書",
+        "グルメ",
+        "テクノロジー",
+        "AI"
+      ],
+      "importance": 4
     }
   ]
 }
