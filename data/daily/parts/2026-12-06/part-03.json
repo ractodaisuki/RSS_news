@@ -2,12 +2,12 @@
   "date": "2026-12-06",
   "part": 3,
   "file": "part-03.json",
-  "sealed": false,
-  "count": 64,
+  "sealed": true,
+  "count": 92,
   "first_published": "2026-12-06T07:00:00Z",
-  "last_published": "2026-12-06T11:30:45Z",
-  "updated_at": "2026-12-06T11:40:52.772988Z",
-  "updated_label": "2026/12/06 20:40",
+  "last_published": "2026-12-06T12:00:00Z",
+  "updated_at": "2026-12-06T20:17:04.037236Z",
+  "updated_label": "2026/12/07 05:17",
   "items": [
     {
       "title": "欧州で計画中のデータセンターが全部完成したら、再生可能エネルギーの成果は帳消しになるレベル",
@@ -820,6 +820,369 @@
         "科学・研究"
       ],
       "importance": 2
+    },
+    {
+      "title": "FDEってEngineerだけどメインはエンジニアリングなんかじゃなかった",
+      "link": "https://qiita.com/kurogoma939/items/8cfa9467fdef22178a28?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-05T22:09:30Z",
+      "published_label": "2026/12/06 07:09",
+      "summary": "弊社は AI エージェントの導入支援を、VISIONARY FDE という名前で提供しています。FDE（Forward Deployed Engineer）は、顧客と直接組んで、自社の技術を顧客に固有の課題に合わせて組み立て、本番の導入と運用まで自分で担い、現場で学んだこと...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "祖母の短歌をAIで画像から文字起こしするシステムを作り、無料かつ1週間で2,700首をデジタルデータ化した話",
+      "link": "https://qiita.com/h53/items/84f3449a74ca8d3eb7ae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-05T22:09:31Z",
+      "published_label": "2026/12/06 07:09",
+      "summary": "本記事は 「Solve」を体現する！ Works Human Intelligence Advent Calendar 2026 の6日目の記事です。 概要（TL;DR） 祖母が約30年に渡って短歌雑誌に投稿した短歌を全てデジタルデータ化する必要が生じたよ スマホで短歌...",
+      "tags": [
+        "テクノロジー",
+        "ガジェット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "26年衆院選も電話依頼に報酬か、簗氏関係者が証言 公選法違反の可能性｜下野新聞デジタル",
+      "link": "https://www.shimotsuke.co.jp/articles/-/1472433",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T23:43:07Z",
+      "published_label": "2026/12/06 08:43",
+      "summary": "簗和生（やなかずお）前農相の陣営が2024年10月の衆院選で、スタッフに有権者へ電話をかけさせ報酬を支払っていた疑惑に関連し、複数の関係者が５日までに、下野新聞社の取材に対し、今年２月の衆院選でも同様の行為があったと証言した。公選法はこうしたケースを運動員買収として禁止しており、識者は同法に違反する可...",
+      "tags": [
+        "テクノロジー",
+        "政治",
+        "健康",
+        "ビジネス"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "インドカレー屋の店員と仲良くなったらヤバかった話｜ﾓﾁﾀﾙ",
+      "link": "https://note.com/glad_yak8616/n/n31cd59b9a39e",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T00:04:28Z",
+      "published_label": "2026/12/06 09:04",
+      "summary": "数年前、行きつけのインドカレー屋があった。 働いているのは全員インド人。 みんなカタコトだが、揃いも揃って愛嬌があり、笑顔が可愛かった。 その中でも、当時20代前半の私と一番歳が近く、一番親しみやすいインド人店員が居た。 その店員はオーダーを取りに来ると、私によくウインクをする。 しっとりしたウインクで...",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【DuckDB】推しが全国区になったので、私のユースケースを元に布教したい",
+      "link": "https://qiita.com/ryu-ki/items/97f03634e128345a23c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-06T01:16:41Z",
+      "published_label": "2026/12/06 10:16",
+      "summary": "はじめに re:Invent 2026 で、DuckDB が AWS の分析サービスの中心に置かれました。Amazon Athena のエンジンに DuckDB を選べるようになり、Amazon EMR と Amazon Redshift にも載る予定です。 私は2025...",
+      "tags": [
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ウクライナ避難民50人を受け入れて分かった。善意だけでは、人を救い続けられない。〜支援の舞台裏と、僕がもっと早く知っておきたかった10のこと〜｜Bilovodsky",
+      "link": "https://note.com/bilovodsky1986/n/n5b653fccf98e",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T02:47:42Z",
+      "published_label": "2026/12/06 11:47",
+      "summary": "ウクライナ避難民50人を受け入れて分かった。善意だけでは、人を救い続けられない。〜支援の舞台裏と、僕がもっと早く知っておきたかった10のこと〜 もし、明日あなたのところに、戦争から逃れてきた外国人の家族がやってきたら、どこまで助けることができるだろうか。 住む場所を探す。 食事を用意する。 仕事を紹介す...",
+      "tags": [
+        "国際",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵",
+      "link": "https://note.com/seasonedegg/n/n9e159a56c1df",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T04:34:05Z",
+      "published_label": "2026/12/06 13:34",
+      "summary": "Muse、使ってますか？ここ一ヶ月でめちゃくちゃ流行りましたね。 筆者はもう、生活のほぼ全てをMuseに任せています。「ほぼ」というのは謙遜で、実際わりとガチで全てです。 たとえば、こんな感じ。 毎朝、Muse自身のアバターがその日の天気に合わせて着替えてきます。これはアプリに入ってる機能だから、使ってる人はみ...",
+      "tags": [
+        "生活・社会",
+        "AI",
+        "テクノロジー",
+        "アプリ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+      "link": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T04:59:44Z",
+      "published_label": "2026/12/06 13:59",
+      "summary": "仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "e2eのexplore機能を使い、工夫してみた〜AIエージェント時代のE2E自動テストフレームワーク〜",
+      "link": "https://qiita.com/55ymzn/items/be957cc224cb50df84a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-06T06:06:20Z",
+      "published_label": "2026/12/06 15:06",
+      "summary": "はじめに 本記事は、e2e Advent Calendar 2026 の記事です。 末村さんが以下の記事で「どなたか記事書いてほしいです！」と書いていたので、しゃあなしの explore 機能を試してみました。v0.26.1 のものです。 AIエージェント時代のE...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【新作「灰色の魔女」が傑作】戦場リアリズム映画としてのボトムズ｜現代的な“膠着した戦争“を描いた｜兵器はドイツ式？｜軍事専門家が「音」を評価する理由【高橋杉雄】",
+      "link": "https://www.youtube.com/watch?v=TjraBZ43BkM",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T06:49:44Z",
+      "published_label": "2026/12/06 15:49",
+      "summary": "★チャンネル登録＆高評価よろしくお願いします★ 〈番組概要〉 ＋SESSION、今回のテーマは「ボトムズ新作を語ろう」です。ゲストに防衛研究所 上席研究官の高橋杉雄さんをお迎えしました。『装甲騎兵ボトムズ』シリーズの約15年ぶりの新作にあたる『装甲騎兵ボトムズ 灰色の魔女（ヘクセ）』が公開となりました。高橋さ...",
+      "tags": [
+        "エンタメ",
+        "科学・研究",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "yosooi｜日本列島のきょうの装い",
+      "link": "https://maps.chizutodesign.com/yosooi/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T06:59:21Z",
+      "published_label": "2026/12/06 15:59",
+      "summary": "雪化粧、雲模様、夕暮れ空。日々うつろう日本列島の装いを、上空から眺める作品です。 見え方についてAbout This View 雪は気象庁の積雪深と降雪量を、雲は気象衛星ひまわりの画像を、見ている日時に合わせて表示します。 太陽・月・星の位置と光の色は、日時と場所から計算しています。夜景は、NASAの夜間光、土地被覆...",
+      "tags": [
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Steamの売上はどう受け取る? 銀行で「入金のたびに書類が要る」と言われたので、Wiseの法人アカウントにした話",
+      "link": "https://www.yotsubagames.com/ja/blog/steam-payout-wise-business",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T07:37:35Z",
+      "published_label": "2026/12/06 16:37",
+      "summary": "つまり日本の銀行口座を登録すると、毎月、海外送金でドルが届くことになります。 この記事は、Wise(ワイズ)の法人アカウントで受け取ることに決めて、Steam に口座を登録し終えるまでの記録です。先に正直に書いておくと、まだ1円も受け取っていません(作品を発売していないので)。「受け取れました」という報告ではな...",
+      "tags": [
+        "金融",
+        "経済",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
+      "link": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-06T07:42:46Z",
+      "published_label": "2026/12/06 16:42",
+      "summary": "はじめに 最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。 調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。 で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能を...",
+      "tags": [
+        "Web開発"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "40代、最近2010年代前半のオタク作品を見て慟哭している",
+      "link": "https://anond.hatelabo.jp/20261206164212",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T07:42:54Z",
+      "published_label": "2026/12/06 16:42",
+      "summary": "最近、ふとしたきっかけで2000年代から2010年代前半のアニメを見返している。 当時は俺は20代前半から30代前半。 まだ「これから」という感覚がはっきり残っていた頃だ。 はてなの記事を見返しても、あの頃のweb系の勢いの中で新進気鋭のテック系の最先端にいた頃を思い返して胸が熱くなる時がある。 が、俺の人生の真夏...",
+      "tags": [
+        "ゲーム",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
+      "link": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-06T08:10:07Z",
+      "published_label": "2026/12/06 17:10",
+      "summary": "2026 年 11 月、CX プラットフォーム「KARTE」への不正アクセスのあと、利用企業の公表が毎日のように続きました。各社の発表の数を足すと、1 億件を超えます。では、1 社への侵入が、なぜ「1.8 億件」の数になるのでしょうか。 答えは、本体と利用企業とで、数えてい...",
+      "tags": [
+        "セキュリティ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・消去リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
+      "link": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-06T08:10:12Z",
+      "published_label": "2026/12/06 17:10",
+      "summary": "Web アプリや Chrome 拡張機能を作ると、データをブラウザのどこに保存するかを決める場面があります。保存先は 7 種あり、どれが安全なのかは、仕様を読むだけでは分かりにくいところがあります。IT連携マップ編集部は、7 種の保存先を XSS 耐性・容量・暗号化・消去リ...",
+      "tags": [
+        "テクノロジー",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "日産、エスピノーサCEOが擬装した新モデル初披露 「ニスモフェスティバル2026」に登場",
+      "link": "https://car.watch.impress.co.jp/docs/news/2162274.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T09:35:43Z",
+      "published_label": "2026/12/06 18:35",
+      "summary": "日産、エスピノーサCEOが擬装した新モデル初披露 「ニスモフェスティバル2026」に登場",
+      "tags": [
+        "自動車",
+        "グラビア",
+        "エンタメ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "韓国軍、沖縄の米軍キャンプ・ハンセンで訓練 「日米安保条約を逸脱」と批判 | 沖縄タイムス＋プラス",
+      "link": "https://www.okinawatimes.co.jp/articles/-/1981994",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T10:07:25Z",
+      "published_label": "2026/12/06 19:07",
+      "summary": "米海兵隊員（左）と格闘訓練をする韓国海兵隊員＝４月、キャンプ・ハンセン（米軍映像写真配信サイト「ＤＶＩＤＳ」から）",
+      "tags": [
+        "アウトドア",
+        "SNS・ネット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog",
+      "link": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T10:14:53Z",
+      "published_label": "2026/12/06 19:14",
+      "summary": "2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。ここでは関連する情報をまとめます。 AI企業が開示した暗号解析の進展とは何か OpenAI...",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "政治",
+        "規制・法律"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "参政党支持者vs仁藤夢乃氏訴訟控訴審判決、仁藤氏敗訴、シミュレーション判定は変更されず",
+      "link": "https://posfie.com/@Elif87995911/p/wiRxXfL",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T10:56:59Z",
+      "published_label": "2026/12/06 19:56",
+      "summary": "滝沢ガレソ @tkzwgrs 活動家・仁藤夢乃さん、参政党の街頭演説中に転ぶ ↓ 仁藤さん「参政党関係者から暴行を受けました！全治10日間のケガをしました！」 ↓ 裁判所「嘘乙。仁藤夢乃の転倒はサッカーのシミュレーションと同じ。どうみても参政党を貶める目的でわざとコケてるのでケガも捏造ね」 ↓ 仁藤夢乃さんが裁判所 ...",
+      "tags": [
+        "政治",
+        "規制・法律",
+        "SNS・ネット",
+        "スポーツ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
+      "link": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-06T11:08:12Z",
+      "published_label": "2026/12/06 20:08",
+      "summary": "はじめに こんにちは！一人アドカレ６日目のロホマン シャヒンです！ この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026の６日目です。 この記事が少し...",
+      "tags": [
+        "グラビア",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "小学生の「INMU KING」問題とインターネットの悪ノリ文化｜たろちん",
+      "link": "https://note.com/tarochin1985/n/n7a6de06c896c",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T11:31:05Z",
+      "published_label": "2026/12/06 20:31",
+      "summary": "ここ最近、小学生の間で「INMU KING」が流行っているという話題をあらゆる場所で聞くようになった。街で見かけた、うちの子どもがとうとう歌い出した、など。ついにはテレビで取り上げられたピアノ少年がこの曲を弾いたり踊ったりする映像まで放送されてしまったそうで、まんまとインターネットで拡散されていた。 この...",
+      "tags": [
+        "話題",
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "家事代行ベアーズで顧客・従業員含めて18万人超の個人情報漏洩、氏名・口座情報に加え「鍵の管理情報」も流出…富裕層や留守狙う闇バイトの標的になる可能性が高いのではと不安の声も",
+      "link": "https://togetter.com/li/2779465",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T11:39:39Z",
+      "published_label": "2026/12/06 20:39",
+      "summary": "家事代行ベアーズで顧客・従業員含めて18万人超の個人情報漏洩、氏名・口座情報に加え「鍵の管理情報」も流出…富裕層や留守狙う闇バイトの標的になる可能性が高いのではと不安の声も",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ダークウェブ上に「楽天会員情報」流出か メアドや氏名…トクリュウや詐欺に悪用の懸念",
+      "link": "https://www.sankei.com/article/20261206-ISCLIH4MKFPF7IIAT64RHPUPTE/?outputType=asynd",
+      "source": "はてなブックマーク",
+      "published": "2026-12-06T11:42:34Z",
+      "published_label": "2026/12/06 20:42",
+      "summary": "楽天証券の情報漏洩が問題視されている。年収や資産保有額などが流出したことで、別の犯罪被害を誘発する恐れがあるからだ。ダークウェブ（闇サイト群）にはメールアドレスや氏名などのさまざまな個人情報が流出しており、犯罪者グループは情報を組み合わせて犯行を計画する。パスワードなどの情報を狙った詐欺行為の増...",
+      "tags": [
+        "金融"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も",
+      "link": "https://togetter.com/li/2779472",
+      "source": "Togetter",
+      "published": "2026-12-06T11:53:38Z",
+      "published_label": "2026/12/06 20:53",
+      "summary": "企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴と怒りの声があがるが「サービス残業を防ぎ正当な残業代を払わせるための措置では」との指摘も",
+      "tags": [
+        "政治",
+        "規制・法律",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【画像】このJDグループと温泉旅行でエンカウントしたらｗｗｗｗｗｗｗｗｗｗｗｗ【Pickup06073836】",
+      "link": "https://alfalfalfa.com/articles/11138155.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-06T11:59:36Z",
+      "published_label": "2026/12/06 20:59",
+      "summary": "document.addEventListener(\"DOMContentLoaded\",function(){var ua=navigator.userAgent;if(/iPhone|iPod|Android.*Mobile|Windows Phone/i.test(ua)){var link=document.createElement(\"link\"…",
+      "tags": [
+        "旅行"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "書類整理、私が選んだのはフランス老舗文具メーカーの「紙製ファイル」でした",
+      "link": "https://www.lifehacker.jp/article/2612_businessinsider_exacompta-lqr/",
+      "source": "ライフハッカー・ジャパン",
+      "published": "2026-12-06T12:00:00Z",
+      "published_label": "2026/12/06 21:00",
+      "summary": "創業約100年のフランス老舗メーカーExacompta製プレスボード紙ファイルは、コピー用紙を最大120枚収納でき、フラップとゴム留めで書類の脱落を防ぐ。",
+      "tags": [
+        "車中泊DIY"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【食事中閲覧注意】スーパーエルニーニョ、北米で牛のふん尿の大洪水を招く危険",
+      "link": "https://www.gizmodo.jp/article/2612-super-el-nino-california-dairy-manure-flood-risk/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-06T12:00:00Z",
+      "published_label": "2026/12/06 21:00",
+      "summary": "スーパーエルニーニョの影響で北米の酪農地帯に豪雨予報が出ており、カリフォルニア州では家畜のふん尿を溜める貯留池があふれて衛生上の大惨事を引き起こす懸念が高まっている。水資源管理委員会は酪農家に洪水対策の徹底を求めている。",
+      "tags": [
+        "災害"
+      ],
+      "importance": 3
     }
   ]
 }
