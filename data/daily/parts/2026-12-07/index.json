@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T02:24:55.029135Z",
-  "updated_label": "2026/12/07 11:24",
-  "count": 139,
-  "part_count": 2,
+  "updated_at": "2026-12-07T13:05:28.485896Z",
+  "updated_label": "2026/12/07 22:05",
+  "count": 375,
+  "part_count": 4,
   "byte_budget": 71680,
   "parts": [
     {
@@ -22,13 +22,37 @@
       "part": 2,
       "file": "part-02.json",
       "path": "data/daily/parts/2026-12-07/part-02.json",
-      "count": 45,
-      "bytes": 33530,
-      "sealed": false,
+      "count": 93,
+      "bytes": 70791,
+      "sealed": true,
       "first_published": "2026-12-07T00:53:55Z",
-      "last_published": "2026-12-07T02:20:00Z",
+      "last_published": "2026-12-07T05:05:17Z",
       "first_label": "2026/12/07 09:53",
-      "last_label": "2026/12/07 11:20"
+      "last_label": "2026/12/07 14:05"
+    },
+    {
+      "part": 3,
+      "file": "part-03.json",
+      "path": "data/daily/parts/2026-12-07/part-03.json",
+      "count": 94,
+      "bytes": 71221,
+      "sealed": true,
+      "first_published": "2026-12-07T05:13:37Z",
+      "last_published": "2026-12-07T08:56:12Z",
+      "first_label": "2026/12/07 14:13",
+      "last_label": "2026/12/07 17:56"
+    },
+    {
+      "part": 4,
+      "file": "part-04.json",
+      "path": "data/daily/parts/2026-12-07/part-04.json",
+      "count": 94,
+      "bytes": 69960,
+      "sealed": false,
+      "first_published": "2026-12-07T08:58:56Z",
+      "last_published": "2026-12-07T13:00:00Z",
+      "first_label": "2026/12/07 17:58",
+      "last_label": "2026/12/07 22:00"
     }
   ]
 }
