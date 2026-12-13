@@ -2,12 +2,12 @@
   "date": "2026-12-13",
   "part": 2,
   "file": "part-02.json",
-  "sealed": false,
-  "count": 40,
+  "sealed": true,
+  "count": 90,
   "first_published": "2026-12-13T02:00:00Z",
-  "last_published": "2026-12-13T05:30:54Z",
-  "updated_at": "2026-12-13T05:54:51.437299Z",
-  "updated_label": "2026/12/13 14:54",
+  "last_published": "2026-12-13T08:00:00Z",
+  "updated_at": "2026-12-13T21:16:23.791514Z",
+  "updated_label": "2026/12/14 06:16",
   "items": [
     {
       "title": "氷河の上で乾杯!? 南米パタゴニアの世界遺産の地に広がるペリト・モレノ氷河を歩いてみた！",
@@ -521,6 +521,662 @@
         "AI"
       ],
       "importance": 4
+    },
+    {
+      "title": "テストケースの実施も、自動テストの作成もAIに ― ブラウザでの実測から自動テストのPR作成までをつなげる仕組み",
+      "link": "https://qiita.com/yuya_sk/items/1500f25d1c00a9c70fac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:03:37Z",
+      "published_label": "2026/12/13 07:03",
+      "summary": "この記事はHubble Advent Calendar 2026 シリーズ1の13日目の記事です。 はじめに こんにちは！HubbleでQAをしている@yuya_skです。主にQAの自動化まわりの仕組みづくりを担当しています。 今回は、AIにテストケースをブラウザで...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Werner Vogelsの「Tech Predictions for 2027 and beyond」を数学サイドから深掘りする",
+      "link": "https://qiita.com/whitebird_sp/items/1e458a8069b3da865a95?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:03:43Z",
+      "published_label": "2026/12/13 07:03",
+      "summary": "はじめに 2026年11月、AmazonのCTOであるWerner Vogels氏が、毎年恒例の技術予測「Tech predictions for 2027 and beyond」を公開しました。 今年の予測は5つです。 コンピューティングが生物学に回帰する あら...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "古いノートPCに、Proxmox VEを入れて学習用サーバにしてみた",
+      "link": "https://qiita.com/k2-uchiyama/items/419b8a42a4c2c81816e0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:04:32Z",
+      "published_label": "2026/12/13 07:04",
+      "summary": "本記事の想定読者 サーバ基盤エンジニアになりたてで、学習環境が欲しい人 クラウドにお金を使いたくない人 家に使っていないPCが転がってる人 はじめに 最近、家でサーバ関連の検証をやりたくなることが増えたので、学習用のサーバを作ることにしました。ただ、クラウドはお金が...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
+      "link": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:07:12Z",
+      "published_label": "2026/12/13 07:07",
+      "summary": "1. はじめに はじめまして。今年の1月に株式会社Sapeetに入社し、プロダクトマネージャー（PdM）を担当している西山です。 私のこれまでのキャリアは、Web制作会社でのディレクターを15年、その後、薬局向けの業務管理システムを提供する事業会社で開発PMを3年経験して...",
+      "tags": [
+        "テクノロジー",
+        "AI",
+        "医療・薬"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "競馬の『なんとなくそう思ってた』をAIに確かめてもらった話",
+      "link": "https://qiita.com/ikeda_takato/items/0412658c0080e606a3a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:07:22Z",
+      "published_label": "2026/12/13 07:07",
+      "summary": "競馬の『なんとなくそう思ってた』をAIに確かめてもらった話 この記事は SEIYU&TRIAL Advent Calendar 2026 の13日目の記事です。 昨日は @10long さんのそこらへんの市井エンジニアが今に思うところでした。 私が生成AIを最初に触ったの...",
+      "tags": [
+        "AI",
+        "テクノロジー"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "FDE1年生が送るAI-OCRの夢と現実 〜AIで業務を自動化する前に、やるべきことがあった〜",
+      "link": "https://qiita.com/Genta_works/items/97cdaf727c9824dd060f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:07:29Z",
+      "published_label": "2026/12/13 07:07",
+      "summary": "はじめに エンジニアとして働き始めて、今年で6年目になります。 普段はフルスタックエンジニアとして開発に携わり、現在のプロジェクトではリーダーとして活動しています。 そんな私ですが、今年は新たな挑戦として、FDE（Forward Deployed Engineer）という...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "行政事務標準文字のテストケース",
+      "link": "https://qiita.com/local_devya/items/d1289d0f791277b9c364?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:09:26Z",
+      "published_label": "2026/12/13 07:09",
+      "summary": "はじめに 公共システム Advent Calendar 2026、13日目の記事です。 ・テストケース、テスト内容を保証するものではありません。 ・あくまでもテスト観点の参考としてお読みください。 ・最低限のテストパターンです。 ・合字については省略しています。 ...",
+      "tags": [
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "蘭に名前を聞かれたときにとっさに名乗れるように練習するゲームを作った",
+      "link": "https://qiita.com/mega_yadoran/items/894f5906185750677e98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:11:44Z",
+      "published_label": "2026/12/13 07:11",
+      "summary": "はじめに この記事は、クソアプリ Advent Calendar 2026 の13日目の記事です。 突然、幼なじみに「名前は？」と聞かれて、とっさに偽名を名乗らないといけない状況になったことはありませんか？ ないですよね。私もないです。 でも、名探偵コナンでは、体...",
+      "tags": [
+        "ゲーム",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "半導体業界未経験の人間が、AIとグラボを作ろうと思ってしまった件について",
+      "link": "https://qiita.com/TomCat_PanTapioka/items/54bb30e17833ecf37f43?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:12:04Z",
+      "published_label": "2026/12/13 07:12",
+      "summary": "本記事は2026年12月11日時点での研究開発記録です。 大変長い記事になってしまっております。 掲載している描画結果や性能評価は、主に動作モデル、RTLシミュレーション、論理合成および配置配線ツールによるものです。 現時点ではFPGA実機での動作確認および半導体の試作...",
+      "tags": [
+        "テクノロジー",
+        "科学・研究",
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「焦らなくていいよ」と1か月前の自分に言いたい、新卒1年目の振り返り",
+      "link": "https://qiita.com/tsunami273/items/5d88f82c1baa55cd404c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:12:18Z",
+      "published_label": "2026/12/13 07:12",
+      "summary": "はじめに こんにちは！LITALICOで新卒1年目のエンジニアをしている @tsunami273 です。 昨年は内定者インターンとしての振り返り（記事）を書いたので、今年は新卒1年目の振り返りを書こうと思います。 ……と言いつつ、実はアドベントカレンダーに誘っていただいた...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "DuckDBで「神奈川の真ん中」問題に終止符を打つ",
+      "link": "https://qiita.com/nkmr_RL/items/3dc45261e0ee640ec2ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-13T00:30:05Z",
+      "published_label": "2026/12/13 09:30",
+      "summary": "これは MIERUNE Advent Calendar 2026 （頭のネジが外れているシリーズ2） の13日目の記事です。 先週は @nokonoko_1203 さんが頑張っていました。すごい。 はじめに さて突然ですが、神奈川県の中心にある市区町村はどこでし...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
+      "link": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T01:28:06Z",
+      "published_label": "2026/12/13 10:28",
+      "summary": "センス以外は全部自動化せよ！どうも、TAKUYA です。 僕は個人開発で Inkdrop というアプリを作っています。新しいバージョンを出すとき、新機能や改善点、バグ修正を顔出しして説明する動画を撮ることがあります。最近、この動画とユーザーマニュアル用の動画を、Claude Code と Remotion で生成するようになりました。...",
+      "tags": [
+        "アプリ",
+        "AI",
+        "テクノロジー",
+        "個人開発"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "『VIVANT』が暴いたテレビドラマ｢30年間の誤算｣､SNSで熱を帯びる｢面白いvs安っぽい｣論争に潜む\"不都合な真実\"",
+      "link": "https://toyokeizai.net/articles/-/967376?page=5",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T01:42:20Z",
+      "published_label": "2026/12/13 10:42",
+      "summary": "この構図が、いまX（旧Twitter）などで起きている論争の正体ではないか。通は「こんな安っぽいものになぜ熱狂するのか」と苦々しく思い、気に入った人は「面白いものを素直に楽しんで何が悪い」と反発する。 映画館での「優遇」も反発を招いた。公開1カ月前からのチケット先行販売や上映回数の多さには、映画ファンを中...",
+      "tags": [
+        "エンタメ",
+        "SNS・ネット",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "売り上げ激減の青春１８きっぷ、読者は「元の制度に戻して」大半…ＪＲ側「新しい旅のスタイルで利用を」",
+      "link": "https://www.yomiuri.co.jp/local/kansai/feature/crosstalk/20261212-GYTAT00021/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T03:08:15Z",
+      "published_label": "2026/12/13 12:08",
+      "summary": "【読売新聞】 １１月１５日付の「クロス×トーク」で、売り上げが激減している「青春１８きっぷ」の話題を取り上げたところ、読者から約６０通の意見、感想をいただきました。「学生時代の思い出」「貧乏旅行の相棒」と、青春１８きっぷへの愛着を語",
+      "tags": [
+        "旅行",
+        "生活・社会",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「551は普通の豚まん」という声に「普通でも騙されててもええから、普段食ってるその豚まんを教えてくれ」→切実な訴えにおすすめの肉まん集まる",
+      "link": "https://togetter.com/li/2782594",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T03:10:09Z",
+      "published_label": "2026/12/13 12:10",
+      "summary": "野良猫 @noranekoko 別に普通でも騙されててもええから、その普段食ってる豚まんを教えてくれすぎる… これでコンビニの豚まんだったら横転するけどほんとに551が普通に感じるくらい美味いならワイもそっちでいいわ… x.com/igz0/status/21… 2026-12-12 23:05:12",
+      "tags": [
+        "グルメ",
+        "SNS・ネット",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ポリティカルパン unofficial情報庫｜のぎといういきもの ≒ 野木亜紀子",
+      "link": "https://note.com/nog_ak/n/n2a860e630abc",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T05:07:08Z",
+      "published_label": "2026/12/13 14:07",
+      "summary": "番組概要ときは清華、ところは民主主義国ニッポニア。大泥棒・如月弥生が国家の枢軸たる永谷町に入り込み、ダークな政治の金（ポリティカルマネー）を盗み出すポリティカルドラマ。フジテレビ系 水曜よる10時放送。 出演：石原さとみ／高橋一生／河合優実／渡部篤郎 and more… 最新情報は番組公式、または野木ツイットニ...",
+      "tags": [
+        "エンタメ",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "反差別平和主義者からのネットリンチでハナブサノブユキさんがＸを休止",
+      "link": "https://posfie.com/@Elif87995911/p/2L8a7jS",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T05:42:10Z",
+      "published_label": "2026/12/13 14:42",
+      "summary": "ハナブサ ノブユキ @Hanapan8723 鍋倉さん、かとさん、アワザードさん ちだいさん、ドンマッツさん、菅野さん、もちろん野間さん 路哲のみなさん、アンティファのみなさん それらの支持者のみなさん 共産党のみなさん 社民党のみなさん 見て見ぬ振りをしてきたみなさん あなた方の勝ちです 逃げ切りましたね おめでとう...",
+      "tags": [
+        "テクノロジー",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - / JPRS",
+      "link": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T05:51:26Z",
+      "published_label": "2026/12/13 14:51",
+      "summary": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - 平素よりJPRSサーバー証明書発行サービスをご利用いただき、誠にありがとうございます。 このたび、JPRSサーバー証明書発行サ...",
+      "tags": [
+        "アプリ",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "日記は未来へのメッセージ 青来有一",
+      "link": "https://book.asahi.com/article/17085359",
+      "source": "Web監視",
+      "published": "2026-12-13T05:54:51.716652Z",
+      "published_label": "2026/12/13 14:54",
+      "summary": "好書好日の新着記事を検知しました。",
+      "tags": [
+        "Web更新",
+        "読書",
+        "信と疑のあいだ",
+        "考える",
+        "エッセイ",
+        "文芸"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【画像】あのちゃん、堀北真希だったｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ【Pickup12232940】",
+      "link": "https://alfalfalfa.com/articles/11140399.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-13T05:59:47Z",
+      "published_label": "2026/12/13 14:59",
+      "summary": "document.addEventListener(\"DOMContentLoaded\",function(){var ua=navigator.userAgent;if(/iPhone|iPod|Android.*Mobile|Windows Phone/i.test(ua)){var link=document.createElement(\"link\"…",
+      "tags": [
+        "芸能"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
+      "link": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
+      "source": "Gigazine",
+      "published": "2026-12-13T06:00:00Z",
+      "published_label": "2026/12/13 15:00",
+      "summary": "大手AI企業のGoogleが、AIの学習・評価用データを提供する「Mercor」との業務提携を一時停止したことが明らかになりました。この背景にはMercorが中国の主要AI研究所にもデータを販売しているという疑惑があります。続きを読む...",
+      "tags": [
+        "ビジネス",
+        "国際",
+        "科学・研究"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "スリランカの高原を走る「紅茶列車」で、山間の避暑地エッラへ",
+      "link": "https://www.bepal.net/archives/748186",
+      "source": "BE-PAL",
+      "published": "2026-12-13T06:00:00Z",
+      "published_label": "2026/12/13 15:00",
+      "summary": "スリランカ随一の人気路線、紅茶列車（ティー・トレイン）に乗車！ スリランカ国内で運用されている鉄道の中でも、旅行者の間でとりわけ有名なのが、通称「紅茶列車（ティー・トレイン）」。キャンディからヌワラエリヤ、エッラを経てバドゥッラに至る、約160キロの区間を指します。高原の清涼な空気の中、緑の茶畑に覆われた丘陵を車窓から眺めながらのんびり旅することのできる、…",
+      "tags": [
+        "旅行",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "大胆すぎるデータセンターの冷やし方「海に沈める」",
+      "link": "https://www.gizmodo.jp/article/2612-underwater-data-center/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-13T06:00:00Z",
+      "published_label": "2026/12/13 15:00",
+      "summary": "スウェーデンのDatlantisが海中データセンターの試作機で実験を実施。中国の上海沖では2026年に海中施設が稼働し陸上に比べ消費電力を22.8%削減する見込みだが、海洋生物への熱影響の調査が課題となっています。",
+      "tags": [
+        "経済",
+        "国際",
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【閲覧注意】ロシア軍の塹壕に米軍の「HIMARSミサイル」を撃ち込んで皆殺しにする映像、ヤバすぎる",
+      "link": "https://www.po-kaki-to.com/guro/41488.html",
+      "source": "ポッカキット",
+      "published": "2026-12-13T06:00:00Z",
+      "published_label": "2026/12/13 15:00",
+      "summary": "ウクライナの戦場で、ロシア軍の塹壕に米国製の高機動ロケット砲システム「HIMAR … 続きを読む → The post 【閲覧注意】ロシア軍の塹壕に米軍の「HIMARSミサイル」を撃ち込んで皆殺しにする映像、ヤバすぎる first appeared on ポッカキット",
+      "tags": [
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【保存版】一人暮らしのQOLを爆上げした神アイテムまとめ 定番の食洗機から「レンジでご飯炊ける容器」まで",
+      "link": "https://alfalfalfa.com/articles/11138061.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-13T06:00:02Z",
+      "published_label": "2026/12/13 15:00",
+      "summary": "1ドラム式洗濯機はガチ ストレス消えたわ document.write('' + ''); 関連記事 【核心】「結婚はコスパが悪いのではなく一人暮らしが進化しすぎた」未婚・離婚急増の真相に共感の嵐…「他人に合わせる忍耐が無理」「別居婚しか勝たん」 【議論】「結婚したら地獄を見る...",
+      "tags": [
+        "医療・薬",
+        "生活・社会"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "マッツ・ミケルセンがギャルピース習得 \"神対応\"の理由を語る「時間とお金を費やしてくれた方々に」【東京コミコン2026】",
+      "link": "https://eiga.com/news/20261213/10/",
+      "source": "映画.com",
+      "published": "2026-12-13T06:22:00Z",
+      "published_label": "2026/12/13 15:22",
+      "summary": "千葉・幕張メッセで開催中のポップカルチャーの祭典「東京コミコン2026」で12月13日、「セレブリティ登壇ステージ」が行われ、MCの中丸雄一、IMALU、アンバサダーの佐藤隆太、PR大使のBEY...",
+      "tags": [
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
+      "link": "https://note.com/clever_toucan166/n/nabf0bf954881",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T06:29:27Z",
+      "published_label": "2026/12/13 15:29",
+      "summary": "実にここ20年近くだ。世界経済は2008年のリーマンショック以降、本格的で長期的な景気後退を経験していない。2020年のコロナショックは空前の金融緩和と財政出動によって数ヶ月でV字回復し、その後はAIバブルにかけてとてつもない流動性が何度も市場に供給された。金利はようやく上がってきたものの、企業業績も雇用も強...",
+      "tags": [
+        "経済",
+        "金融",
+        "テクノロジー",
+        "ビジネス"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "はたらくネズミの都市建設＆工場自動化シム『Whiskerwood』、アプデで日本語に“ふりがな”をつけられるように。ルビを振る漢字の「学年」も選べて、やけに細かい",
+      "link": "https://automaton-media.com/articles/newsjp/whiskerwood-20261213-484742/",
+      "source": "AUTOMATON",
+      "published": "2026-12-13T06:29:46Z",
+      "published_label": "2026/12/13 15:29",
+      "summary": "Hooded Horseは12月12日、Minakata Dynamicsが手がける『Whiskerwood』に向けたアップデートを配信した。アップデートでは「日本語にふりがなを振る」ことができるという、珍しい内容が含まれている。",
+      "tags": [
+        "SNS・ネット",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【動画】茨城の選挙応援で地雷チャンが「しばき隊」に神対応",
+      "link": "https://alfalfalfa.com/articles/11140372.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-13T06:30:50Z",
+      "published_label": "2026/12/13 15:30",
+      "summary": "1 document.write('' + ''); 関連記事 共産党が「しばき隊」的活動と絶縁か…日米イスラエル首脳への射的「暴力連想、許容できぬ」 【悲報】しばき隊の「アンチ・トランプデモ」、海外に絶賛されてしまうｗｗｗ 【悲報】MBS、お詫びと訂正「一般人を怪我させたのはしば...",
+      "tags": [
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【流出】高校の女教師が黒人チ●ポに犯されて情けなく潮吹いてるセ○クス動画、エロすぎる",
+      "link": "https://www.po-kaki-to.com/archives/41489.html",
+      "source": "ポッカキット",
+      "published": "2026-12-13T06:40:00Z",
+      "published_label": "2026/12/13 15:40",
+      "summary": "中国にて（元？）高校の女教師が黒人チンポに犯されて情けなく潮吹いてるセックス動画 … 続きを読む → The post 【流出】高校の女教師が黒人チ●ポに犯されて情けなく潮吹いてるセ○クス動画、エロすぎる first appeared on ポッカキット",
+      "tags": [
+        "国際",
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「アジア系はもう黙らない」米各地で反差別デモ 中国移民の暴行死で：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVDF16C6VDFUHBI008M.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T06:48:33Z",
+      "published_label": "2026/12/13 15:48",
+      "summary": "米ニューヨークの地下鉄で中国人移民の男性が少年らから暴行を受けて死亡した事件をめぐり、米国各地で12日、差別や暴力への抗議デモや追悼集会が開かれた。主催した中国系米国人の団体によると、ニューヨークの…",
+      "tags": [
+        "国際",
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "KARRIMOR（カリマー）／thrush 40",
+      "link": "https://www.bepal.net/archives/744989",
+      "source": "BE-PAL",
+      "published": "2026-12-13T07:00:00Z",
+      "published_label": "2026/12/13 16:00",
+      "summary": "KARRIMOR（カリマー）／thrush 40の詳細 収納力バツグンなポケットとシンプルさが魅力。サイドポケットには背中側にも開口部があり、背負った状態でもアクセスしやすい。 仕様スペック 商品名 thrush 40 ブランド名 KARRIMOR（カリマー） サイズ H63xW34xD25cm 容量 40L 重量 S：1.03kg M：1.07kg 素材…",
+      "tags": [
+        "車中泊DIY"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Googleカレンダーを手放さず、Claudeにスケジュール管理を任せるようになるまで",
+      "link": "https://www.lifehacker.jp/article/2612-claude-productivity-apps-integration/",
+      "source": "ライフハッカー・ジャパン",
+      "published": "2026-12-13T07:00:00Z",
+      "published_label": "2026/12/13 16:00",
+      "summary": "AsanaとGoogleカレンダーの連携にClaude Codeを導入し、時差計算や手動での予定転記を自動化した方法をご紹介します。",
+      "tags": [
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Black Diamond（ブラックダイヤモンド）／ステラR",
+      "link": "https://www.bepal.net/archives/744912",
+      "source": "BE-PAL",
+      "published": "2026-12-13T07:00:00Z",
+      "published_label": "2026/12/13 16:00",
+      "summary": "Black Diamond（ブラックダイヤモンド）／ステラRの詳細 硬派なイメージの山ブランドから、楽しい雰囲気が炸裂する機能を持ったモデルが登場！もちろん基本機能は充実しているが、多色発光や炎のようにゆらぐ発光など、遊び心満点な新機能を搭載。キャンプの夜宴や登山後のお疲れさま会などで大活躍すること間違いなし。 仕様スペック 商品名 ステラR ブランド名…",
+      "tags": [
+        "アウトドア",
+        "グラビア",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "まもなく見ごろ！ 「ふたご座流星群」の観測方法",
+      "link": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe/",
+      "source": "WIRED Japan",
+      "published": "2026-12-13T07:00:00Z",
+      "published_label": "2026/12/13 16:00",
+      "summary": "三大流星群のひとつ「ふたご座流星群」が、12月14日の夜から15日の明け方にかけて見ごろを迎える。その日時や出現する位置、適切な観測方法などを解説しよう。",
+      "tags": [
+        "科学・研究"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "OpenAIが開発中のAIデバイス、「Dots搭載のドーナツ」なの？",
+      "link": "https://www.gizmodo.jp/article/openais-mysterious-physical-product-is-reportedly-dots-based/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-13T07:00:00Z",
+      "published_label": "2026/12/13 16:00",
+      "summary": "Bloombergのマーク・ガーマン氏によると、OpenAIがChatGPTのエージェント機能「Dots」を搭載したミニドーナツ型のチャーム型デバイスを開発中であるという。MetaのMuse Charmに似た形状とされ、ジョナサン・アイヴ氏との共同プロジェクトか否かは不明。",
+      "tags": [
+        "AI",
+        "テクノロジー"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【入場特典リスト 12月最新版】劇場版「薬屋のひとりごと」特典は豪華冊子 「映画ちいかわ」名場面チャーム再配布",
+      "link": "https://eiga.com/news/20261213/11/",
+      "source": "映画.com",
+      "published": "2026-12-13T07:00:00Z",
+      "published_label": "2026/12/13 16:00",
+      "summary": "コラム「アニメ入場特典リスト」では、アニメ、2.5次元作品、特撮、漫画原作の作品を中心に今後配布される主な入場特典（入場者特典、入場者プレゼント、来場者特典）を紹介する。今週末は、「劇場版 薬屋...",
+      "tags": [
+        "エンタメ",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "定時を18時から16時に短縮した大阪の会社が話題に 労働時間のあり方で賛否両論",
+      "link": "https://alfalfalfa.com/articles/11137094.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-13T07:00:23Z",
+      "published_label": "2026/12/13 16:00",
+      "summary": "「子育てをしながら働くのに、1日8時間労働は長い」。そんな思いから、労働時間を短くした会社があります。 社員の働き方や会社の売り上げはどう変化したのでしょうか。 午後4時。チャイムが鳴ると、社員ら26人はパソコンで作業する手を次々と止めた。机の引き出しにカギ...",
+      "tags": [
+        "話題",
+        "医療・薬",
+        "生活・社会"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "ハリウッドの「スリム至上主義」に挑むセレブスタイリスト 「細身重視」への揺り戻しに対抗",
+      "link": "https://www.cnn.co.jp/style/fashion/35256275.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T07:01:51Z",
+      "published_label": "2026/12/13 16:01",
+      "summary": "減量薬が普及するこの時代において、セレブスタイリストのケリー・オーガスティン氏は革命的な存在だ/Raymond Hall/GC Images/Getty Images （CNN） オゼンピックなどの減量薬が入手しやすくなるにつれ、セレブたちの体形が明らかに細くなっている傾向は、ますます無視できなくなっている。レッドカーペットでもファッシ...",
+      "tags": [
+        "生活・社会",
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ビル解体で忍術書を発見、死期知る方法も水遁の術も 大学に寄贈：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVDB1F5LVDBOXIE002M.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T07:10:14Z",
+      "published_label": "2026/12/13 16:10",
+      "summary": "家の中にいる人を呪文で呼び出す術や、飼い犬の鳴き声から身の危険を察する方法、水遁（すいとん）の術の道具――。一風変わった術や道具が記された新発見の忍術書7冊が、三重大学国際忍者研究センター（三重県伊…",
+      "tags": [
+        "科学・研究",
+        "生活・社会",
+        "経済",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "東京ビッグサイトのイベントで男性が刃物で自傷 警視庁が現行犯逮捕：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVDF255GVDFOXIE008M.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T07:15:08Z",
+      "published_label": "2026/12/13 16:15",
+      "summary": "13日午後0時20分ごろ、東京都江東区の東京ビッグサイトで開かれていた自主制作漫画誌展示即売会「COMITIA158（コミティア158）」の会場で、男が刃物で自身の腹などを傷つける騒ぎがあった。駆け…",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【画像】百田尚樹氏が食品の消費税減税を巡る野党の対応を暴露風に投稿 物価高対策や各党の姿勢に議論広がる",
+      "link": "https://alfalfalfa.com/articles/11140369.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-13T07:30:10Z",
+      "published_label": "2026/12/13 16:30",
+      "summary": "1 【ここだけの話】 拡散するな！ もう腹立つから全部言うわ。 某野党は、来年4月に食品の消費税減税やられると同時期の統一地方選で自民に勝てないからという理由で反対。 別の某野党は、与党時代の仲間が憎いからという理由で反対。 別の某野党は、メトロノームなので意...",
+      "tags": [
+        "経済",
+        "生活・社会",
+        "政治",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+      "link": "https://automaton-media.com/articles/newsjp/20261213-484735/",
+      "source": "AUTOMATON",
+      "published": "2026-12-13T07:35:17Z",
+      "published_label": "2026/12/13 16:35",
+      "summary": "本稿ではSteamにてこの1週間でセールが開始されたタイトルのうち、特に割引率の高いゲームに焦点を当てて紹介する。",
+      "tags": [
+        "ゲーム",
+        "話題"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「三國志」シリーズ最新作『三國志15』の開発が正式発表。シブサワ・コウ氏が「TGS2026」にて「必ず作ります」と意気込みを語っていた",
+      "link": "https://news.denfaminicogamer.jp/news/261213c",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-13T07:49:00Z",
+      "published_label": "2026/12/13 16:49",
+      "summary": "公開された告知ムービーでは過去作を振り返りつつ、「まだ見ぬ進化に刮目せよ」「変化を制し、乱世を制す」という文言も",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【朗報】鈴木奈々さん(38)「マジで豊胸してません！」【Pickup12232936】",
+      "link": "https://alfalfalfa.com/articles/11140398.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-13T07:59:01Z",
+      "published_label": "2026/12/13 16:59",
+      "summary": "document.addEventListener(\"DOMContentLoaded\",function(){var ua=navigator.userAgent;if(/iPhone|iPod|Android.*Mobile|Windows Phone/i.test(ua)){var link=document.createElement(\"link\"…",
+      "tags": [
+        "芸能"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "オフに意外とかさばる寝袋…だったらウサギ型クッションにしちゃえば？DODの新発想シュラフすごいよ",
+      "link": "https://www.bepal.net/archives/754872",
+      "source": "BE-PAL",
+      "published": "2026-12-13T08:00:00Z",
+      "published_label": "2026/12/13 17:00",
+      "summary": "キャンプ用品を一年中活用するという新たな発想 大阪府東大阪市に本社を置くビーズが展開するアウトドアブランド「DOD」。「StayCrazy」をコンセプトに、遊び心あふれるユニークなキャンプ用品を数多く手がけている。 これまでも独自の視点からキャンパーの不便を解消する寝袋を開発してきたDODが、今回着目したのは収納の問題だ。 年に数回しか使わないにもかかわら…",
+      "tags": [
+        "アウトドア",
+        "テクノロジー",
+        "車中泊DIY"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "天の川銀河の史上、最も詳細な3次元地図が公開された",
+      "link": "https://wired.jp/article/the-gaia-mission-keeps-unlocking-secrets-of-the-galaxy/",
+      "source": "WIRED Japan",
+      "published": "2026-12-13T08:00:00Z",
+      "published_label": "2026/12/13 17:00",
+      "summary": "約1兆5,000億回の観測をもとに、欧州宇宙機関が史上最も詳細な天の川銀河の3次元地図を公開した。系外惑星とみられる数千個の天体や23個の休眠ブラックホールが見つかり、銀河の構造や進化の解明につながりそうだ。",
+      "tags": [
+        "科学・研究",
+        "国際"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "「こんなゲーム作って」でAIが形にしてくれる。Robloxで自作ゲームが作れるように",
+      "link": "https://www.gizmodo.jp/article/roblox-ai-game-builder-build/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-13T08:00:00Z",
+      "published_label": "2026/12/13 17:00",
+      "summary": "Robloxは2026年12月、AIでゲームを作成できる新機能Buildの提供をアメリカで開始した。コードを書かずにスマホ1台でゲーム制作から公開まで完結し、先行5カ国では30万本以上が公開されている。",
+      "tags": [
+        "ゲーム",
+        "ガジェット",
+        "国際",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【閲覧注意】首吊り自殺に失敗した男性、毎分3800回転の ”高速切断機” を購入（画像あり）",
+      "link": "https://www.po-kaki-to.com/guro/41490.html",
+      "source": "ポッカキット",
+      "published": "2026-12-13T08:00:00Z",
+      "published_label": "2026/12/13 17:00",
+      "summary": "世界で最も自殺が多い国「韓国」にて、過去に首吊り自殺に失敗していた48歳の男性（ … 続きを読む → The post 【閲覧注意】首吊り自殺に失敗した男性、毎分3800回転の ”高速切断機” を購入（画像あり） first appeared on ポッカキット",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "「アベンジャーズ」「バットマン」「ファインディング・ニモ」、米議会図書館が永久保存へ",
+      "link": "https://eiga.com/news/20261213/15/",
+      "source": "映画.com",
+      "published": "2026-12-13T08:00:00Z",
+      "published_label": "2026/12/13 17:00",
+      "summary": "米議会図書館が、今年の米国立フィルム登録簿に「アベンジャーズ」「スタンド・バイ・ミー」など25本を選んだと発表した。国立フィルム登録簿は、文化的、歴史的、芸術的に重要なアメリカ映画を選び、永久に...",
+      "tags": [
+        "国際",
+        "エンタメ"
+      ],
+      "importance": 3
     }
   ]
 }
