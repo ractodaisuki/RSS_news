@@ -1,96 +1,96 @@
 {
-  "generated_at": "2026-12-14T13:04:26.010998Z",
-  "generated_label": "2026/12/14 22:04",
+  "generated_at": "2026-12-14T13:42:18.046378Z",
+  "generated_label": "2026/12/14 22:42",
   "total_articles": 300,
   "tag_counts": {
-    "アウトドア": 44,
+    "アウトドア": 43,
     "車中泊": 43,
+    "アプリ": 41,
     "RVパーク": 39,
     "テクノロジー": 39,
-    "アプリ": 38,
     "エンタメ": 32,
     "SNS・ネット": 30,
-    "グラビア": 29,
-    "事件・事故": 25,
-    "生活・社会": 24,
-    "話題": 24,
+    "グラビア": 30,
+    "事件・事故": 26,
+    "生活・社会": 25,
+    "話題": 23,
     "Web更新": 20,
     "国際": 20,
     "グルメ": 19,
-    "AI": 18,
     "リリース": 18,
+    "AI": 17,
     "メディア": 17,
     "セキュリティ": 16,
-    "科学・研究": 16,
     "ガジェット": 15,
     "キャンピングカー": 15,
     "政治": 15,
     "アニメ": 14,
-    "ゲーム": 14,
+    "旅行": 14,
+    "科学・研究": 14,
     "読書": 14,
-    "旅行": 13,
+    "ゲーム": 13,
+    "災害": 13,
     "ポータブル電源": 12,
-    "災害": 12,
+    "経済": 12,
     "防災・避難": 12,
-    "経済": 11,
+    "新作ゲーム": 8,
     "防災": 8,
-    "新作ゲーム": 7,
-    "規制・法律": 6,
+    "規制・法律": 7,
+    "スポーツ": 6,
     "ゲームハード": 5,
-    "スポーツ": 5,
+    "ビジネス": 4,
     "IT": 3,
-    "ビジネス": 3,
+    "健康": 3,
     "自動車": 3,
     "車中泊DIY": 3,
     "軽バン・ミニバン": 3,
+    "金融": 3,
     "Web開発": 2,
     "プログラミング": 2,
-    "健康": 2,
+    "医療・薬": 2,
     "ぞっとする": 1,
     "イベント": 1,
     "エンタメ季評": 1,
     "ミステリー": 1,
-    "医療・薬": 1,
     "広報誌": 1,
-    "芸能": 1,
-    "金融": 1
+    "芸能": 1
   },
   "source_counts": {
-    "はてなブックマーク": 26,
-    "alfalfalfa.com": 24,
+    "はてなブックマーク": 28,
+    "alfalfalfa.com": 25,
     "Gizmodo Japan": 20,
     "Web監視": 20,
-    "Gigazine": 17,
+    "Gigazine": 18,
     "ケータイ Watch": 16,
+    "ライフハッカー・ジャパン": 15,
     "電ファミニコゲーマー": 15,
-    "ライフハッカー・ジャパン": 14,
-    "映画.com": 13,
-    "AUTOMATON": 12,
+    "AUTOMATON": 13,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
+    "映画.com": 12,
     "Impress Watch": 11,
-    "BE-PAL": 10,
     "ポッカキット": 10,
+    "BE-PAL": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "ITmedia NEWS": 8,
-    "Togetter": 8,
     "Lmaga.jp": 7,
     "PC Watch": 7,
+    "Togetter": 7,
     "窓の杜": 7,
+    "ITmedia NEWS": 6,
     "オモコロ": 4,
     "デイリーポータルZ": 3,
-    "J-CASTトレンド": 2,
     "SOTOBIRA キャンピングカー": 2,
+    "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
     "WIRED Japan": 1
   },
   "importance_counts": {
     "1": 2,
-    "2": 67,
-    "3": 151,
-    "4": 42,
-    "5": 38
+    "2": 65,
+    "3": 153,
+    "4": 41,
+    "5": 39
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -154,11 +154,15 @@
   "top_tags": [
     {
       "tag": "アウトドア",
-      "count": 44
+      "count": 43
     },
     {
       "tag": "車中泊",
       "count": 43
+    },
+    {
+      "tag": "アプリ",
+      "count": 41
     },
     {
       "tag": "RVパーク",
@@ -167,10 +171,6 @@
     {
       "tag": "テクノロジー",
       "count": 39
-    },
-    {
-      "tag": "アプリ",
-      "count": 38
     },
     {
       "tag": "エンタメ",
@@ -182,17 +182,17 @@
     },
     {
       "tag": "グラビア",
-      "count": 29
+      "count": 30
     }
   ],
   "top_sources": [
     {
       "source": "はてなブックマーク",
-      "count": 26
+      "count": 28
     },
     {
       "source": "alfalfalfa.com",
-      "count": 24
+      "count": 25
     },
     {
       "source": "Gizmodo Japan",
@@ -204,22 +204,58 @@
     },
     {
       "source": "Gigazine",
-      "count": 17
+      "count": 18
     },
     {
       "source": "ケータイ Watch",
       "count": 16
     },
     {
-      "source": "電ファミニコゲーマー",
+      "source": "ライフハッカー・ジャパン",
       "count": 15
     },
     {
-      "source": "ライフハッカー・ジャパン",
-      "count": 14
+      "source": "電ファミニコゲーマー",
+      "count": 15
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "『アークナイツ：エンドフィールド』Mac App Store版がリリース決定。10月に配信されたSteam版に続き、遊べる環境がさらに拡大へ",
+      "link": "https://news.denfaminicogamer.jp/news/261214x",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/14 22:17",
+      "importance": 5,
+      "tags": [
+        "アプリ",
+        "新作ゲーム",
+        "SNS・ネット"
+      ]
+    },
+    {
+      "title": "動物医療を投資会社が悪化させていると獣医や飼い主が訴える、企業傘下の動物病院が劇的に増え医療費は66.5％も上昇",
+      "link": "https://gigazine.net/news/20261214-private-equity-makes-pet-care-worse/",
+      "source": "Gigazine",
+      "published_label": "2026/12/14 22:00",
+      "importance": 5,
+      "tags": [
+        "医療・薬",
+        "金融",
+        "ビジネス",
+        "アプリ"
+      ]
+    },
+    {
+      "title": "「ひねくれ騎士とふわふわ姫様」TVアニメ化決定 妖精たちの住まいをつくる異世界ミニチュアクラフト物語",
+      "link": "https://eiga.com/news/20261214/27/",
+      "source": "映画.com",
+      "published_label": "2026/12/14 22:00",
+      "importance": 5,
+      "tags": [
+        "アニメ",
+        "エンタメ"
+      ]
+    },
     {
       "title": "無料公開されているAIモデルが消えないようにBitTorrentネットワークにアーカイブするプロジェクト「OpenFace」",
       "link": "https://gigazine.net/news/20261214-openface-archive-ai/",
@@ -240,6 +276,18 @@
       "importance": 4,
       "tags": [
         "アプリ"
+      ]
+    },
+    {
+      "title": "「孤独のグルメ 大晦日スペシャル」で松重豊のコメントが公開、「飛行機はビジネス」「ホテルはスイート」など厚遇を語るも「炎上して辞めようとしてる」と速攻で流される",
+      "link": "https://togetter.com/li/2783604",
+      "source": "Togetter",
+      "published_label": "2026/12/14 20:21",
+      "importance": 5,
+      "tags": [
+        "SNS・ネット",
+        "旅行",
+        "グルメ"
       ]
     },
     {
@@ -287,54 +335,6 @@
         "AI",
         "科学・研究",
         "自動車"
-      ]
-    },
-    {
-      "title": "【悲報】GMO『お名前comレンタルサーバー』 全サーバー停止",
-      "link": "https://alfalfalfa.com/articles/11140955.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/14 19:30",
-      "importance": 4,
-      "tags": [
-        "事件・事故",
-        "セキュリティ",
-        "災害"
-      ]
-    },
-    {
-      "title": "Google、Gemini内蔵スマートグラスを販売開始。米国と韓国から",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2164712.html",
-      "source": "PC Watch",
-      "published_label": "2026/12/14 19:14",
-      "importance": 5,
-      "tags": [
-        "AI",
-        "国際"
-      ]
-    },
-    {
-      "title": "消費減税法成立 27年4月から飲食料品1％",
-      "link": "https://alfalfalfa.com/articles/11140942.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/14 19:00",
-      "importance": 4,
-      "tags": [
-        "経済",
-        "グルメ",
-        "政治",
-        "規制・法律"
-      ]
-    },
-    {
-      "title": "『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」",
-      "link": "https://gigazine.net/news/20261214-evangelion-ui/",
-      "source": "Gigazine",
-      "published_label": "2026/12/14 19:00",
-      "importance": 4,
-      "tags": [
-        "テクノロジー",
-        "アニメ",
-        "アプリ"
       ]
     }
   ],
@@ -50619,10 +50619,356 @@
         "名古屋本線",
         "踏切"
       ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2164636.html": {
+      "category": "IT",
+      "importance": 4,
+      "keywords": [
+        "楽天モバイル",
+        "通信障害",
+        "MNP",
+        "ケータイ Watch"
+      ]
+    },
+    "https://gigazine.net/news/20261214-meta-psival/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Meta",
+        "PSIVal",
+        "AIエージェント",
+        "ベンチマーク",
+        "人工知能"
+      ]
+    },
+    "https://gigazine.net/news/20261214-forge-cyber-1/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "DeepSeek-V4.1-Flash",
+        "Forge-cyber-1",
+        "Fireworks",
+        "サイバー防御",
+        "強化学習"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2164712.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Google",
+        "Gemini",
+        "スマートグラス",
+        "AI",
+        "ガジェット"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2164254.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Google",
+        "Gemini エージェント",
+        "AIエージェント",
+        "minis",
+        "法人向け"
+      ]
+    },
+    "https://gigazine.net/news/20261214-google-canos-pst-switch/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Google",
+        "AI",
+        "電力網",
+        "CANOS-PST",
+        "CANOS-Switch"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/14/2000003989/": {
+      "category": "IT",
+      "importance": 5,
+      "keywords": [
+        "Microsoft Azure",
+        "大規模障害",
+        "クラウド",
+        "ソフトウェア更新",
+        "ITmedia"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/14/2000004007/": {
+      "category": "IT",
+      "importance": 5,
+      "keywords": [
+        "Microsoft Azure",
+        "大規模障害",
+        "ITmedia",
+        "クラウド",
+        "システム障害"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2164573.html": {
+      "category": "AI",
+      "importance": 5,
+      "keywords": [
+        "Muse",
+        "Meta",
+        "AIエージェント",
+        "障害",
+        "Downdetector"
+      ]
+    },
+    "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "NVIDIA",
+        "AIチップ",
+        "中国",
+        "密輸",
+        "規制"
+      ]
+    },
+    "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "OpenAI",
+        "ABC予想",
+        "数学",
+        "AI",
+        "論文"
+      ]
+    },
+    "https://gigazine.net/news/20261214-inkling-2-mini-base/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "OpenAI",
+        "Thinking Machines Lab",
+        "Inkling 2 Mini Base",
+        "ベースモデル",
+        "ミラ・ムラティ"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/14/2000004016/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "Wantedly",
+        "不正アクセス",
+        "情報流出",
+        "ウォンテッドリー",
+        "セキュリティ"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2164383.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "7-Zip",
+        "脆弱性",
+        "任意コード実行",
+        "ZDI",
+        "セキュリティ"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2164249.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Gemini Notebook",
+        "Gemini 4",
+        "Google AI",
+        "推論モデル",
+        "AI"
+      ]
+    },
+    "https://togetter.com/li/2783442": {
+      "category": "教育",
+      "importance": 3,
+      "keywords": [
+        "教員不足",
+        "教員採用試験",
+        "新潟県",
+        "教育委員会",
+        "氷河期世代"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/14/2000004001/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "じゃらんnet",
+        "リクルート",
+        "情報漏えい",
+        "不正アクセス",
+        "メンテナンス延長"
+      ]
+    },
+    "https://eiga.com/news/20261214/27/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ひねくれ騎士とふわふわ姫様",
+        "TVアニメ化",
+        "月刊少年ガンガン",
+        "スクウェア・エニックス"
+      ]
+    },
+    "https://eiga.com/news/20261214/16/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "アンデッドアンラック",
+        "アニメ",
+        "第2期",
+        "ティザービジュアル"
+      ]
+    },
+    "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Anthropic",
+        "サイバーセキュリティ",
+        "AI",
+        "脆弱性",
+        "防衛側"
+      ]
+    },
+    "https://eiga.com/news/20261214/23/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "千恋＊万花",
+        "テレビアニメ",
+        "2027年4月",
+        "ゆずソフト",
+        "ティザービジュアル"
+      ]
+    },
+    "https://togetter.com/li/2783604": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "孤独のグルメ",
+        "松重豊",
+        "大晦日スペシャル",
+        "Togetter",
+        "炎上"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261214x": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "アークナイツ：エンドフィールド",
+        "Mac App Store",
+        "新作ゲーム",
+        "電ファミニコゲーマー"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2164705.html": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "ディズニープラス",
+        "佐藤龍我",
+        "8月31日のロングサマー",
+        "ドラマ",
+        "独占配信"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2164608.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "ヨドバシカメラ",
+        "不正アクセス",
+        "情報漏えい",
+        "メールアドレス"
+      ]
+    },
+    "https://gigazine.net/news/20261214-private-equity-makes-pet-care-worse/": {
+      "category": "医療・薬",
+      "importance": 4,
+      "keywords": [
+        "動物医療",
+        "投資会社",
+        "獣医師",
+        "医療費",
+        "プライベート・エクイティ"
+      ]
+    },
+    "https://eiga.com/news/20261214/18/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "VIVANT",
+        "映画",
+        "興行収入",
+        "堺雅人",
+        "邦画実写"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/14/2000003995/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "お名前.com",
+        "レンタルサーバー",
+        "全サーバ停止",
+        "不正アクセス",
+        "GMO"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2164664.html": {
+      "category": "IT",
+      "importance": 3,
+      "keywords": [
+        "ICOCA",
+        "モバイルICOCA",
+        "JR西日本",
+        "JR四国",
+        "愛知環状鉄道"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2164624.html": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "Meta",
+        "Instagram",
+        "Muse",
+        "障害"
+      ]
+    },
+    "https://gigazine.net/news/20261214-evangelion-ui/": {
+      "category": "Web開発",
+      "importance": 3,
+      "keywords": [
+        "エヴァンゲリオン",
+        "Evangelion UI",
+        "ウェブサイト",
+        "UI部品",
+        "アニメ"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/20261214-484896/": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "Secret Neighbor",
+        "Steam",
+        "配信再開",
+        "不正アクセス",
+        "tinyBuild"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは アウトドア で、全体の約15%を占めています。",
+    "最も多いテーマは アウトドア で、全体の約14%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
     "重要度4以上の記事は 80 件で、全体の約27%です。",
     "はてなブックマーク 由来の記事が最も多く、全体の約9%を占めています。"
