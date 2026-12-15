@@ -1,47 +1,46 @@
 {
-  "generated_at": "2026-12-15T11:16:17.965657Z",
-  "generated_label": "2026/12/15 20:16",
+  "generated_at": "2026-12-15T11:57:22.350620Z",
+  "generated_label": "2026/12/15 20:57",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 43,
+    "テクノロジー": 42,
+    "SNS・ネット": 40,
     "アウトドア": 40,
     "RVパーク": 39,
-    "テクノロジー": 39,
-    "SNS・ネット": 38,
     "アプリ": 34,
-    "ゲーム": 31,
+    "ゲーム": 34,
     "国際": 30,
-    "グルメ": 27,
-    "エンタメ": 26,
-    "話題": 25,
-    "読書": 25,
-    "AI": 20,
+    "グルメ": 26,
+    "話題": 26,
+    "読書": 22,
+    "エンタメ": 21,
+    "生活・社会": 21,
     "Web更新": 20,
-    "アニメ": 20,
-    "生活・社会": 20,
-    "グラビア": 18,
+    "グラビア": 20,
+    "事件・事故": 20,
+    "AI": 18,
+    "アニメ": 18,
     "リリース": 18,
-    "事件・事故": 18,
-    "ガジェット": 17,
     "メディア": 17,
     "キャンピングカー": 14,
+    "ガジェット": 13,
     "ポータブル電源": 13,
     "科学・研究": 12,
+    "災害": 11,
     "スポーツ": 10,
-    "政治": 10,
-    "新作ゲーム": 10,
-    "災害": 10,
     "防災・避難": 10,
-    "健康": 8,
+    "政治": 9,
+    "新作ゲーム": 9,
+    "規制・法律": 8,
     "防災": 8,
     "ゲームハード": 7,
-    "経済": 7,
-    "規制・法律": 7,
+    "健康": 7,
     "セキュリティ": 6,
     "旅行": 5,
+    "経済": 5,
     "軽バン・ミニバン": 3,
     "金融": 3,
-    "その他": 2,
     "ビジネス": 2,
     "自動車": 2,
     "芸能": 2,
@@ -50,6 +49,7 @@
     "インディーゲーム": 1,
     "ゲームイベント": 1,
     "プログラミング": 1,
+    "医療・薬": 1,
     "受賞作": 1,
     "小説家になりたい人が、なった人に聞いてみた。": 1,
     "広報誌": 1,
@@ -58,27 +58,27 @@
     "車中泊DIY": 1
   },
   "source_counts": {
-    "電ファミニコゲーマー": 34,
-    "はてなブックマーク": 21,
+    "電ファミニコゲーマー": 38,
+    "はてなブックマーク": 22,
+    "alfalfalfa.com": 21,
     "Web監視": 20,
-    "alfalfalfa.com": 20,
     "ケータイ Watch": 19,
-    "Gigazine": 18,
-    "Gizmodo Japan": 14,
+    "Gigazine": 16,
+    "Gizmodo Japan": 15,
     "Impress Watch": 14,
-    "映画.com": 13,
     "AUTOMATON": 12,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
+    "ライフハッカー・ジャパン": 11,
     "Togetter": 10,
-    "窓の杜": 10,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "ライフハッカー・ジャパン": 9,
-    "PC Watch": 8,
-    "ポッカキット": 8,
+    "ポッカキット": 9,
+    "映画.com": 9,
+    "窓の杜": 8,
     "BE-PAL": 7,
     "Lmaga.jp": 7,
+    "PC Watch": 6,
     "オモコロ": 3,
     "ITmedia NEWS": 2,
     "J-CASTトレンド": 2,
@@ -88,11 +88,11 @@
     "NHK NEWS WEB": 1
   },
   "importance_counts": {
-    "1": 6,
-    "2": 84,
+    "1": 5,
+    "2": 86,
     "3": 135,
-    "4": 42,
-    "5": 33
+    "4": 45,
+    "5": 29
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -158,6 +158,14 @@
       "count": 43
     },
     {
+      "tag": "テクノロジー",
+      "count": 42
+    },
+    {
+      "tag": "SNS・ネット",
+      "count": 40
+    },
+    {
       "tag": "アウトドア",
       "count": 40
     },
@@ -166,20 +174,12 @@
       "count": 39
     },
     {
-      "tag": "テクノロジー",
-      "count": 39
-    },
-    {
-      "tag": "SNS・ネット",
-      "count": 38
-    },
-    {
       "tag": "アプリ",
       "count": 34
     },
     {
       "tag": "ゲーム",
-      "count": 31
+      "count": 34
     },
     {
       "tag": "国際",
@@ -189,18 +189,18 @@
   "top_sources": [
     {
       "source": "電ファミニコゲーマー",
-      "count": 34
+      "count": 38
     },
     {
       "source": "はてなブックマーク",
+      "count": 22
+    },
+    {
+      "source": "alfalfalfa.com",
       "count": 21
     },
     {
       "source": "Web監視",
-      "count": 20
-    },
-    {
-      "source": "alfalfalfa.com",
       "count": 20
     },
     {
@@ -209,11 +209,11 @@
     },
     {
       "source": "Gigazine",
-      "count": 18
+      "count": 16
     },
     {
       "source": "Gizmodo Japan",
-      "count": 14
+      "count": 15
     },
     {
       "source": "Impress Watch",
@@ -221,6 +221,50 @@
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "「GitHub Sponsors」にはまだバグがありオープンソース開発者に未払いの寄付金がある",
+      "link": "https://gigazine.net/news/20261215-github-sponsors/",
+      "source": "Gigazine",
+      "published_label": "2026/12/15 20:45",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "アプリ"
+      ]
+    },
+    {
+      "title": "【悲報】ルフィ渡辺、控訴ｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+      "link": "https://alfalfalfa.com/articles/11151914.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/15 20:30",
+      "importance": 4,
+      "tags": [
+        "事件・事故",
+        "規制・法律",
+        "災害"
+      ]
+    },
+    {
+      "title": "ちょっと便利！ Google Geminiの「話す速度」を設定可能に",
+      "link": "https://www.gizmodo.jp/article/google-gemini-voice-speed-setting/",
+      "source": "Gizmodo Japan",
+      "published_label": "2026/12/15 20:30",
+      "importance": 4,
+      "tags": [
+        "AI",
+        "アプリ"
+      ]
+    },
+    {
+      "title": "ネット流行語100、2026年度の年間大賞は「超かぐや姫！」に決定、独占配信&1週間限定だった劇場上映から月をも越える勢いで駆け上がる。2位に「ｽﾋﾟｷ」、7位に「キュアアルカナ・シャドウ」などもランクイン",
+      "link": "https://news.denfaminicogamer.jp/news/261215x",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/15 20:29",
+      "importance": 5,
+      "tags": [
+        "SNS・ネット"
+      ]
+    },
     {
       "title": "Sony Bank WALLETアプリ終了 「ソニー銀行」アプリに統合へ",
       "link": "https://www.watch.impress.co.jp/docs/news/2165031.html",
@@ -285,52 +329,6 @@
       "tags": [
         "SNS・ネット",
         "エンタメ"
-      ]
-    },
-    {
-      "title": "『3COINS』新作ボードゲーム商品の発売中止に関するお詫びとお知らせ | 3COINS(スリーコインズ)のニュース | PAL CLOSET(パルクローゼット) - パルグループ公式ファッション通販サイト",
-      "link": "https://www.palcloset.jp/display/article/detail/?acd=2612153co_001",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/15 18:53",
-      "importance": 4,
-      "tags": [
-        "ゲーム",
-        "規制・法律"
-      ]
-    },
-    {
-      "title": "ANA、会員向けサービスを一部再開 不正アクセス検知も流出なし",
-      "link": "https://www.watch.impress.co.jp/docs/news/2165053.html",
-      "source": "Impress Watch",
-      "published_label": "2026/12/15 18:52",
-      "importance": 5,
-      "tags": [
-        "セキュリティ",
-        "アプリ"
-      ]
-    },
-    {
-      "title": "「初音ミク」新作スマホ向けゲーム『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』本日12月15日より基本プレイ無料で配信開始",
-      "link": "https://news.denfaminicogamer.jp/news/2612153b",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/15 18:52",
-      "importance": 4,
-      "tags": [
-        "新作ゲーム",
-        "ガジェット",
-        "SNS・ネット",
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "Microsoft、Windowsの新しい壁紙を無料公開 ～おなじみ「Bloom」から3つのシリーズ／XPの草原壁紙を撮影した故Charles O'Rear氏への感謝を込めたシリーズも",
-      "link": "https://forest.watch.impress.co.jp/docs/news/2164394.html",
-      "source": "窓の杜",
-      "published_label": "2026/12/15 18:44",
-      "importance": 5,
-      "tags": [
-        "グラビア",
-        "国際"
       ]
     }
   ],
@@ -51806,12 +51804,281 @@
         "iOS",
         "脆弱性"
       ]
+    },
+    "https://alfalfalfa.com/articles/11151761.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "恵体",
+        "姉",
+        "話題",
+        "エンタメ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11151824.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "創作物",
+        "フィクション",
+        "日本人",
+        "SNS",
+        "話題"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/kikakuthetower/261215c": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "カードファイト!! ヴァンガード",
+        "ベールリフト",
+        "アニメ",
+        "制作発表会",
+        "ブシロード"
+      ]
+    },
+    "https://eiga.com/news/20261215/20/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "プロジェクトA",
+        "男たちの挽歌",
+        "香港映画",
+        "4K",
+        "映画上映"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2164855.html": {
+      "category": "ガジェット",
+      "importance": 4,
+      "keywords": [
+        "Apple",
+        "iOS 27.3",
+        "Siri",
+        "Safari",
+        "iPhone"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2164853.html": {
+      "category": "健康",
+      "importance": 4,
+      "keywords": [
+        "アップル",
+        "ヘルスケア",
+        "iPhone",
+        "Apple Intelligence",
+        "健康管理"
+      ]
+    },
+    "https://gigazine.net/news/20261215-uk-pm-burnham-blames-fsb-for-cyber-attack-on-britain/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "イギリス",
+        "サイバー攻撃",
+        "ロシア連邦保安庁",
+        "エネルギーインフラ",
+        "バーナム首相"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2165009.html": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "サムスン",
+        "CES 2027",
+        "新製品発表会",
+        "次世代AIテレビ",
+        "ライブ配信"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2164949.html": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "ソフトバンク",
+        "AI INNOVENDOR",
+        "通信事業者",
+        "AI",
+        "グローバル展開"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261215x": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "ネット流行語100",
+        "超かぐや姫！",
+        "電ファミニコゲーマー",
+        "年間大賞"
+      ]
+    },
+    "https://gigazine.net/news/20261215-logitech-harmony-down/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "ロジクール",
+        "クラウド障害",
+        "スマートリモコン",
+        "家電操作"
+      ]
+    },
+    "https://eiga.com/news/20261215/39/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "ロバート・デ・ニーロ",
+        "アリアナ・グランデ",
+        "ミート・ザ・ペアレンツ",
+        "映画"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/15/2000004048/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "玉木雄一郎",
+        "フロンティアAI",
+        "国際管理",
+        "安全保障",
+        "国民民主党"
+      ]
+    },
+    "https://eiga.com/news/20261215/26/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "人生を変えたコント",
+        "大橋和也",
+        "入場者プレゼント",
+        "なにわ男子",
+        "映画"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-amazon-cmf-by-nothing-watch-3-pro/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "CMF by Nothing",
+        "Watch 3 Pro",
+        "スマートウォッチ",
+        "Amazonセール",
+        "健康管理"
+      ]
+    },
+    "https://gigazine.net/news/20261215-akira-ransomware-group-crackdown-operation-dystopia/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "Akira",
+        "ランサムウェア",
+        "国際協力",
+        "サイバー犯罪",
+        "サーバー押収"
+      ]
+    },
+    "https://gigazine.net/news/20261215-headline/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "デジモンアオノアカシ",
+        "デジモン",
+        "アニメ",
+        "新作アニメ"
+      ]
+    },
+    "https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "ノンアルコール飲料",
+        "お酒の味",
+        "研究",
+        "健康"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2164946.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Google",
+        "Gemini agent",
+        "Gemini Live",
+        "AIエージェント",
+        "タスク代行"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612152m": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "重兵装型女子高生",
+        "TVアニメ",
+        "水瀬いのり",
+        "声優",
+        "放送開始"
+      ]
+    },
+    "https://gigazine.net/news/20261215-github-sponsors/": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "GitHub Sponsors",
+        "オープンソース",
+        "バグ",
+        "未払い",
+        "寄付金"
+      ]
+    },
+    "https://gigazine.net/news/20261215-anthropic-ceo-dario-amodei-interview/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Anthropic",
+        "ダリオ・アモデイ",
+        "AIの危険性",
+        "AGI",
+        "インタビュー"
+      ]
+    },
+    "https://www.palcloset.jp/display/article/detail/?acd=2612153co_001": {
+      "category": "ゲーム",
+      "importance": 3,
+      "keywords": [
+        "3COINS",
+        "ボードゲーム",
+        "発売中止",
+        "類似性"
+      ]
+    },
+    "https://gigazine.net/news/20261215-nintendo-update-eshop-guidelines-ban-copycat/": {
+      "category": "ゲームハード",
+      "importance": 3,
+      "keywords": [
+        "任天堂",
+        "ニンテンドーeShop",
+        "ガイドライン",
+        "粗悪ゲーム",
+        "アセットフリップ"
+      ]
+    },
+    "https://www.bepal.net/archives/758241": {
+      "category": "旅行",
+      "importance": 3,
+      "keywords": [
+        "ゲーム・オブ・スローンズ",
+        "ロケ地",
+        "サン・フアン・デ・ガステルガチェ",
+        "観光地",
+        "絶景"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 車中泊 で、全体の約14%を占めています。",
-    "アウトドア 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 75 件で、全体の約25%です。",
-    "電ファミニコゲーマー 由来の記事が最も多く、全体の約11%を占めています。"
+    "テクノロジー 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 74 件で、全体の約25%です。",
+    "電ファミニコゲーマー 由来の記事が最も多く、全体の約13%を占めています。"
   ]
 }
