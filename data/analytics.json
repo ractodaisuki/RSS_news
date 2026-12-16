@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-16T05:52:39.244091Z",
-  "generated_label": "2026/12/16 14:52",
+  "generated_at": "2026-12-16T06:01:43.997325Z",
+  "generated_label": "2026/12/16 15:01",
   "total_articles": 300,
   "tag_counts": {
     "アプリ": 44,
     "車中泊": 43,
     "RVパーク": 39,
     "アウトドア": 37,
-    "テクノロジー": 36,
+    "テクノロジー": 37,
     "SNS・ネット": 33,
-    "エンタメ": 33,
-    "国際": 27,
-    "グラビア": 23,
-    "ガジェット": 22,
+    "エンタメ": 31,
+    "国際": 26,
+    "ガジェット": 24,
+    "グラビア": 22,
     "Web更新": 21,
-    "生活・社会": 19,
-    "話題": 19,
-    "読書": 19,
+    "生活・社会": 20,
+    "話題": 20,
     "グルメ": 18,
     "ゲーム": 18,
     "リリース": 18,
+    "読書": 18,
     "メディア": 17,
-    "事件・事故": 17,
     "AI": 16,
+    "事件・事故": 16,
     "アニメ": 15,
     "キャンピングカー": 14,
     "ポータブル電源": 13,
-    "政治": 13,
     "科学・研究": 12,
     "経済": 11,
     "スポーツ": 10,
+    "政治": 10,
     "新作ゲーム": 10,
     "防災・避難": 10,
     "旅行": 9,
@@ -37,9 +37,9 @@
     "防災": 8,
     "セキュリティ": 7,
     "規制・法律": 6,
-    "芸能": 5,
     "ゲームハード": 4,
     "ビジネス": 4,
+    "芸能": 4,
     "健康": 3,
     "軽バン・ミニバン": 3,
     "金融": 3,
@@ -49,7 +49,6 @@
     "車中泊DIY": 2,
     "IT": 1,
     "Web開発": 1,
-    "その他": 1,
     "アート": 1,
     "イベント": 1,
     "広報誌": 1,
@@ -57,25 +56,25 @@
     "本好きのための職業図鑑": 1
   },
   "source_counts": {
-    "はてなブックマーク": 30,
-    "alfalfalfa.com": 26,
+    "はてなブックマーク": 27,
+    "alfalfalfa.com": 25,
     "電ファミニコゲーマー": 23,
     "Web監視": 21,
-    "Gizmodo Japan": 16,
+    "Gizmodo Japan": 17,
     "Gigazine": 15,
     "ケータイ Watch": 14,
     "ITmedia NEWS": 13,
     "Impress Watch": 13,
-    "PC Watch": 12,
+    "PC Watch": 13,
+    "映画.com": 13,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "映画.com": 12,
     "窓の杜": 11,
     "ライフハッカー・ジャパン": 10,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
+    "ポッカキット": 9,
     "Togetter": 8,
-    "ポッカキット": 8,
     "Lmaga.jp": 7,
     "AUTOMATON": 6,
     "BE-PAL": 4,
@@ -89,10 +88,10 @@
   },
   "importance_counts": {
     "1": 2,
-    "2": 77,
+    "2": 76,
     "3": 141,
     "4": 45,
-    "5": 35
+    "5": 36
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -171,7 +170,7 @@
     },
     {
       "tag": "テクノロジー",
-      "count": 36
+      "count": 37
     },
     {
       "tag": "SNS・ネット",
@@ -179,21 +178,21 @@
     },
     {
       "tag": "エンタメ",
-      "count": 33
+      "count": 31
     },
     {
       "tag": "国際",
-      "count": 27
+      "count": 26
     }
   ],
   "top_sources": [
     {
       "source": "はてなブックマーク",
-      "count": 30
+      "count": 27
     },
     {
       "source": "alfalfalfa.com",
-      "count": 26
+      "count": 25
     },
     {
       "source": "電ファミニコゲーマー",
@@ -205,7 +204,7 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 16
+      "count": 17
     },
     {
       "source": "Gigazine",
@@ -221,6 +220,16 @@
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "阿部寛が40年ぶりに社会にでた主人公を体現する「ハッピーリスト」新・場面写真を一挙解禁！ ノベライズ発売も決定",
+      "link": "https://eiga.com/news/20261216/13/",
+      "source": "映画.com",
+      "published_label": "2026/12/16 15:00",
+      "importance": 5,
+      "tags": [
+        "生活・社会"
+      ]
+    },
     {
       "title": "電車の遅延・運休がLINEでわかる 「Yahoo!路線情報」LINEミニアプリに",
       "link": "https://www.watch.impress.co.jp/docs/news/2165301.html",
@@ -319,16 +328,6 @@
         "セキュリティ",
         "科学・研究",
         "アプリ"
-      ]
-    },
-    {
-      "title": "「スト6×名探偵プリキュア！」コラボストーリーの詳細公開。キュアエクレールとキュアアルカナ・シャドウも登場へ、怪盗団ファントムのニジーも登場",
-      "link": "https://news.denfaminicogamer.jp/news/2612162c",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/16 13:31",
-      "importance": 5,
-      "tags": [
-        "事件・事故"
       ]
     }
   ],
@@ -52675,12 +52674,216 @@
         "コラボ動画",
         "電ファミニコゲーマー"
       ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165198.html": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "内蔵SSD",
+        "容量2TB",
+        "Amazonセール",
+        "Hanye"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/16/2000004070/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Google",
+        "Gemini",
+        "computer use",
+        "Mac版",
+        "自動化"
+      ]
+    },
+    "https://gigazine.net/news/20261216-google-gemini-decision-2/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Google",
+        "Gemini Decision 2",
+        "意思決定モデル",
+        "AI"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2165259.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "OpenAI",
+        "dots",
+        "dotmail",
+        "ChatGPT",
+        "AIエージェント"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2165126.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "GitLab",
+        "ExifTool",
+        "脆弱性",
+        "セキュリティパッチ",
+        "コード実行"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2165241.html": {
+      "category": "IT",
+      "importance": 3,
+      "keywords": [
+        "PostPet",
+        "ソニーネットワークコミュニケーションズ",
+        "30周年",
+        "ティザーサイト"
+      ]
+    },
+    "https://eiga.com/news/20261216/9/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "ゴジラ－0.0",
+        "白組",
+        "入場者プレゼント",
+        "映画",
+        "山崎貴"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612162c": {
+      "category": "ゲーム",
+      "importance": 3,
+      "keywords": [
+        "ストリートファイター6",
+        "名探偵プリキュア",
+        "コラボ",
+        "ゲームイベント"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2165209.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Anthropic",
+        "OpenAI",
+        "Meta",
+        "ウクライナ侵攻",
+        "偽装勧誘"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2165252.html": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "鬼滅の刃",
+        "スマホゲーム",
+        "アニプレックス",
+        "アプリ",
+        "血風剣戟モバイル"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2163396.html": {
+      "category": "アプリ",
+      "importance": 3,
+      "keywords": [
+        "Pokémon Sleep",
+        "睡眠データ",
+        "年末年始",
+        "アプリ",
+        "ポケモン"
+      ]
+    },
+    "https://gigazine.net/news/20261216-trump-rejects-ai-restrictions/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "トランプ大統領",
+        "AI規制",
+        "G20",
+        "超知能",
+        "国際社会"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2165000.html": {
+      "category": "セキュリティ",
+      "importance": 3,
+      "keywords": [
+        "攻撃AI",
+        "セキュリティ",
+        "AWS",
+        "Tracebit Research",
+        "サイバー攻撃"
+      ]
+    },
+    "https://togetter.com/li/2784500": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "清野とおる",
+        "黒霧島",
+        "ソーダ割り",
+        "居酒屋"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152115.html": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "高市早苗",
+        "習近平",
+        "G20サミット",
+        "首脳会談",
+        "国際政治"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-australia-sns-ban-one-year-later/": {
+      "category": "SNS・ネット",
+      "importance": 4,
+      "keywords": [
+        "オーストラリア",
+        "SNS規制",
+        "16歳未満",
+        "若年層",
+        "法律"
+      ]
+    },
+    "https://gigazine.net/news/20261216-gravity-linux-m4-release/": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "Gravity Linux",
+        "M4 Mac",
+        "Apple Silicon",
+        "Vulkan 1.4",
+        "Linux"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/16/2000004068/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "The New York Times",
+        "Google",
+        "AI",
+        "コンテンツ契約",
+        "ライセンス"
+      ]
+    },
+    "https://gigazine.net/news/20261216-wikimedia-foundation-server-costs/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Wikipedia",
+        "AIデータセンター",
+        "ハードウェアコスト",
+        "サーバー",
+        "部品価格高騰"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは アプリ で、全体の約15%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 80 件で、全体の約27%です。",
-    "はてなブックマーク 由来の記事が最も多く、全体の約10%を占めています。"
+    "重要度4以上の記事は 81 件で、全体の約27%です。",
+    "はてなブックマーク 由来の記事が最も多く、全体の約9%を占めています。"
   ]
 }
