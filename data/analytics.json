@@ -1,54 +1,53 @@
 {
-  "generated_at": "2026-12-16T11:16:26.021278Z",
-  "generated_label": "2026/12/16 20:16",
+  "generated_at": "2026-12-16T14:34:36.259723Z",
+  "generated_label": "2026/12/16 23:34",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 43,
-    "アウトドア": 40,
+    "アウトドア": 41,
     "RVパーク": 39,
-    "アプリ": 36,
-    "SNS・ネット": 33,
-    "テクノロジー": 33,
+    "アプリ": 39,
+    "テクノロジー": 36,
+    "SNS・ネット": 35,
+    "エンタメ": 25,
     "生活・社会": 25,
-    "AI": 24,
-    "エンタメ": 24,
-    "事件・事故": 24,
-    "グラビア": 23,
-    "国際": 22,
+    "AI": 22,
+    "アニメ": 22,
+    "グラビア": 22,
+    "事件・事故": 22,
+    "グルメ": 21,
+    "政治": 21,
     "Web更新": 20,
-    "グルメ": 19,
-    "ゲーム": 18,
     "リリース": 18,
-    "政治": 18,
-    "アニメ": 17,
-    "ガジェット": 17,
+    "国際": 18,
     "メディア": 17,
-    "話題": 17,
+    "読書": 17,
+    "ゲーム": 16,
+    "話題": 16,
+    "キャンピングカー": 15,
     "旅行": 15,
-    "科学・研究": 15,
-    "キャンピングカー": 14,
-    "読書": 13,
+    "ガジェット": 14,
+    "経済": 13,
     "ポータブル電源": 12,
-    "経済": 11,
+    "科学・研究": 11,
+    "新作ゲーム": 10,
     "防災・避難": 10,
-    "新作ゲーム": 9,
     "災害": 9,
+    "スポーツ": 8,
+    "規制・法律": 8,
     "防災": 8,
-    "スポーツ": 7,
-    "規制・法律": 7,
-    "ゲームハード": 6,
-    "プログラミング": 5,
+    "ゲームハード": 5,
     "自動車": 5,
+    "軽バン・ミニバン": 4,
     "その他": 3,
     "セキュリティ": 3,
-    "ビジネス": 3,
+    "プログラミング": 3,
     "車中泊DIY": 3,
-    "軽バン・ミニバン": 3,
-    "IT": 2,
-    "健康": 2,
+    "Web開発": 2,
+    "ビジネス": 2,
     "芸能": 2,
     "金融": 2,
-    "Web開発": 1,
+    "IT": 1,
     "アート": 1,
     "イベント": 1,
     "インディーゲーム": 1,
@@ -58,42 +57,42 @@
     "本好きのための職業図鑑": 1
   },
   "source_counts": {
-    "電ファミニコゲーマー": 28,
+    "alfalfalfa.com": 26,
+    "電ファミニコゲーマー": 26,
     "はてなブックマーク": 22,
-    "ケータイ Watch": 21,
     "Web監視": 20,
-    "alfalfalfa.com": 20,
     "Gigazine": 19,
-    "Gizmodo Japan": 16,
-    "Impress Watch": 14,
+    "Gizmodo Japan": 18,
+    "ライフハッカー・ジャパン": 18,
+    "ケータイ Watch": 15,
     "AUTOMATON": 12,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "映画.com": 12,
-    "ライフハッカー・ジャパン": 11,
-    "PC Watch": 9,
+    "Impress Watch": 11,
+    "ポッカキット": 10,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Togetter": 8,
-    "ポッカキット": 8,
+    "Togetter": 9,
+    "PC Watch": 8,
     "窓の杜": 8,
-    "Lmaga.jp": 7,
     "BE-PAL": 5,
-    "オモコロ": 4,
-    "ITmedia NEWS": 3,
-    "J-CASTトレンド": 2,
-    "Qiita": 2,
+    "Lmaga.jp": 5,
+    "オモコロ": 3,
+    "Publickey": 2,
     "SOTOBIRA キャンピングカー": 2,
     "WIRED Japan": 2,
     "デイリーポータルZ": 2,
-    "NHK NEWS WEB": 1
+    "J-CASTトレンド": 1,
+    "NHK NEWS WEB": 1,
+    "Qiita": 1
   },
   "importance_counts": {
     "1": 4,
-    "2": 71,
-    "3": 140,
-    "4": 38,
-    "5": 47
+    "2": 76,
+    "3": 141,
+    "4": 33,
+    "5": 46
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -150,8 +149,8 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-12-04": 1,
-    "2026-12-15": 1,
-    "2026-12-16": 236
+    "2026-12-16": 235,
+    "2026-12-17": 2
   },
   "top_tags": [
     {
@@ -160,7 +159,7 @@
     },
     {
       "tag": "アウトドア",
-      "count": 40
+      "count": 41
     },
     {
       "tag": "RVパーク",
@@ -168,44 +167,40 @@
     },
     {
       "tag": "アプリ",
+      "count": 39
+    },
+    {
+      "tag": "テクノロジー",
       "count": 36
     },
     {
       "tag": "SNS・ネット",
-      "count": 33
+      "count": 35
     },
     {
-      "tag": "テクノロジー",
-      "count": 33
+      "tag": "エンタメ",
+      "count": 25
     },
     {
       "tag": "生活・社会",
       "count": 25
-    },
-    {
-      "tag": "AI",
-      "count": 24
     }
   ],
   "top_sources": [
     {
+      "source": "alfalfalfa.com",
+      "count": 26
+    },
+    {
       "source": "電ファミニコゲーマー",
-      "count": 28
+      "count": 26
     },
     {
       "source": "はてなブックマーク",
       "count": 22
     },
     {
-      "source": "ケータイ Watch",
-      "count": 21
-    },
-    {
       "source": "Web監視",
-      "count": 20
-    },
-    {
-      "source": "alfalfalfa.com",
       "count": 20
     },
     {
@@ -214,14 +209,131 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 16
+      "count": 18
     },
     {
-      "source": "Impress Watch",
-      "count": 14
+      "source": "ライフハッカー・ジャパン",
+      "count": 18
+    },
+    {
+      "source": "ケータイ Watch",
+      "count": 15
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+      "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+      "source": "Publickey",
+      "published_label": "2026/12/17 00:28",
+      "importance": 5,
+      "tags": [
+        "読書",
+        "グルメ",
+        "アプリ",
+        "テクノロジー"
+      ]
+    },
+    {
+      "title": "『みどりのマキバオー』新作アニメ制作決定 原作者 つの丸も「ていうか新作って何？」と困惑",
+      "link": "https://alfalfalfa.com/articles/11152259.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/16 23:30",
+      "importance": 5,
+      "tags": [
+        "アニメ",
+        "ゲーム"
+      ]
+    },
+    {
+      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
+      "link": "https://gigazine.net/news/20261216-open-artifacts/",
+      "source": "Gigazine",
+      "published_label": "2026/12/16 23:00",
+      "importance": 5,
+      "tags": [
+        "Web開発",
+        "読書",
+        "グルメ",
+        "アプリ"
+      ]
+    },
+    {
+      "title": "『信長の野望・飛翔』ポルノグラフィティが書き下ろしたテーマソング「剣の舞」のコラボPVが公開。公式サイトでは「大義名分」などゲームの詳細情報も更新",
+      "link": "https://news.denfaminicogamer.jp/news/2612162y",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/16 22:53",
+      "importance": 5,
+      "tags": [
+        "ゲーム",
+        "テクノロジー",
+        "SNS・ネット",
+        "アプリ"
+      ]
+    },
+    {
+      "title": "【悲報】70-74歳の医療費窓口負担 引き上げ27-28年めど 政府検討",
+      "link": "https://alfalfalfa.com/articles/11152254.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/16 22:15",
+      "importance": 4,
+      "tags": [
+        "医療・薬",
+        "政治",
+        "規制・法律",
+        "生活・社会"
+      ]
+    },
+    {
+      "title": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている",
+      "link": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/",
+      "source": "Gigazine",
+      "published_label": "2026/12/16 22:00",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "金融",
+        "国際",
+        "経済"
+      ]
+    },
+    {
+      "title": "Keyのビジュアルノベル『虹彩都市』Steam版が12月21日発売決定。病気で亡くなったはずの女の子がARアバターとして姿を現す近未来SF",
+      "link": "https://news.denfaminicogamer.jp/news/2612162i",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/16 21:15",
+      "importance": 4,
+      "tags": [
+        "新作ゲーム",
+        "金融",
+        "読書"
+      ]
+    },
+    {
+      "title": "メモリ不足のせいで既製品からリサイクルした「再生メモリ」搭載スマホの世界出荷台数が2026年の約2000万台から2027年には5000万台以上に増加する見通し",
+      "link": "https://gigazine.net/news/20261216-refurbished-memory-2027/",
+      "source": "Gigazine",
+      "published_label": "2026/12/16 21:00",
+      "importance": 4,
+      "tags": [
+        "ガジェット",
+        "テクノロジー",
+        "経済"
+      ]
+    },
+    {
+      "title": "藤本洸大×簡秀吉「修学旅行で仲良くないグループに入りました」映画化決定！卒業旅行の行き先は沖縄、特報も披露",
+      "link": "https://eiga.com/news/20261216/16/",
+      "source": "映画.com",
+      "published_label": "2026/12/16 21:00",
+      "importance": 5,
+      "tags": [
+        "エンタメ",
+        "旅行",
+        "アニメ",
+        "話題"
+      ]
+    },
     {
       "title": "『好きな惣菜発表ドラゴン』から好きなものを自由に発表できる「アクリルメモボード」登場。もふもふ生地にリニューアルされたぬいぐるみも",
       "link": "https://news.denfaminicogamer.jp/news/2612162a",
@@ -230,109 +342,6 @@
       "importance": 4,
       "tags": [
         "ゲーム"
-      ]
-    },
-    {
-      "title": "AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功",
-      "link": "https://gigazine.net/news/20261216-ai-agent-graduated-college/",
-      "source": "Gigazine",
-      "published_label": "2026/12/16 20:00",
-      "importance": 5,
-      "tags": [
-        "生活・社会",
-        "テクノロジー",
-        "AI"
-      ]
-    },
-    {
-      "title": "乃木坂46・一ノ瀬美空が本格ミステリーで自身初の単独ヒロイン！ 綾辻行人「館」シリーズ実写最新作「水車館の殺人」27年3月Huluで配信決定",
-      "link": "https://eiga.com/news/20261216/26/",
-      "source": "映画.com",
-      "published_label": "2026/12/16 20:00",
-      "importance": 5,
-      "tags": [
-        "事件・事故",
-        "SNS・ネット",
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "【無料】アニメ『ディズニー ツイステッドワンダーランド』ハーツラビュル編の第1話・第2話がYouTubeで期間限定公開。レオナのユニーク魔法「王者の咆哮」のサンドアートなど展示情報も",
-      "link": "https://news.denfaminicogamer.jp/news/2612162v",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/16 19:55",
-      "importance": 4,
-      "tags": [
-        "SNS・ネット",
-        "アニメ"
-      ]
-    },
-    {
-      "title": "「AI企業に社員と同等の権限を持った独立監査者を設置する仕組み」を作るべくAnthropicが7個のポリシーを提言",
-      "link": "https://gigazine.net/news/20261216-anthropic-policy-principles/",
-      "source": "Gigazine",
-      "published_label": "2026/12/16 19:55",
-      "importance": 5,
-      "tags": [
-        "テクノロジー",
-        "政治",
-        "規制・法律",
-        "グラビア"
-      ]
-    },
-    {
-      "title": "『テイルズ オブ』シリーズ×ROUND1コラボキャンペーンのグッズ情報が公開。シリーズのキャラクターたちがラウンドワンのユニフォームに身を包んだ描き下ろしビジュアルを使用",
-      "link": "https://news.denfaminicogamer.jp/news/2612162s",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/16 19:47",
-      "importance": 5,
-      "tags": [
-        "アニメ"
-      ]
-    },
-    {
-      "title": "海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更",
-      "link": "https://gigazine.net/news/20261216-coda-pirates-domains/",
-      "source": "Gigazine",
-      "published_label": "2026/12/16 19:46",
-      "importance": 5,
-      "tags": [
-        "規制・法律",
-        "アプリ"
-      ]
-    },
-    {
-      "title": "ChatGPT Skydiveで、Macに日産SKYLINEを納車してみた",
-      "link": "https://www.gizmodo.jp/article/2612-chatgpt-skydive-mac-nissan-skyline/",
-      "source": "Gizmodo Japan",
-      "published_label": "2026/12/16 19:45",
-      "importance": 4,
-      "tags": [
-        "AI",
-        "自動車",
-        "アプリ"
-      ]
-    },
-    {
-      "title": "人混みや屋内でもつながる5Gへ――KDDIが通信品質への取り組みを説明、AI搭載基地局を2027年導入",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165343.html",
-      "source": "ケータイ Watch",
-      "published_label": "2026/12/16 19:38",
-      "importance": 5,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "title": "“人じゃなくAIが使うための”ゲームエンジン「Talos Engine」発表。AI目線での使い勝手に全振り、開発速度2〜3倍をアピール",
-      "link": "https://automaton-media.com/articles/newsjp/20261216-485343/",
-      "source": "AUTOMATON",
-      "published_label": "2026/12/16 19:37",
-      "importance": 5,
-      "tags": [
-        "ゲーム",
-        "テクノロジー",
-        "プログラミング"
       ]
     }
   ],
@@ -53065,12 +53074,469 @@
         "コラボ",
         "宣伝動画"
       ]
+    },
+    "https://alfalfalfa.com/articles/11152244.html": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "たまご",
+        "平均価格",
+        "過去最高値",
+        "値上がり",
+        "物価高"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11151752.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "海上保安庁",
+        "採用チラシ",
+        "ネット話題",
+        "画像"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41541.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "海底",
+        "ダイビング",
+        "事故",
+        "外国人",
+        "画像"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152234.html": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "すき家",
+        "霜降り和牛丼",
+        "メガ",
+        "牛丼"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41543.html": {
+      "category": "エンタメ",
+      "importance": 1,
+      "keywords": [
+        "外国人",
+        "日本人少女",
+        "容姿",
+        "海外アダルトサイト",
+        "エロ動画"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/digest/2165456.html": {
+      "category": "アプリ",
+      "importance": 3,
+      "keywords": [
+        "議事録作成",
+        "Teams",
+        "ローカル処理",
+        "無料",
+        "ダイジェストニュース"
+      ]
+    },
+    "https://gigazine.net/news/20261216-open-artifacts/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "Open Artifacts",
+        "Cloudflare",
+        "セルフホスト",
+        "MCP"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2165327.html": {
+      "category": "Web開発",
+      "importance": 3,
+      "keywords": [
+        "Google ドライブ",
+        "Google サイト",
+        "HTMLプレビュー",
+        "Web開発"
+      ]
+    },
+    "https://eiga.com/news/20261216/5/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "王と生きる男",
+        "ユ・ヘジン",
+        "チャン・ハンジュン",
+        "来日舞台挨拶",
+        "韓国映画"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152259.html": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "みどりのマキバオー",
+        "新作アニメ",
+        "つの丸",
+        "アニメ化",
+        "漫画"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612162s": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "テイルズ オブ",
+        "ROUND1",
+        "コラボキャンペーン",
+        "オリジナルグッズ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152133.html": {
+      "category": "スポーツ",
+      "importance": 3,
+      "keywords": [
+        "りくりゅう",
+        "三浦璃来",
+        "木原龍一",
+        "結婚",
+        "フィギュアスケート"
+      ]
+    },
+    "https://www.bepal.net/archives/757706": {
+      "category": "車中泊DIY",
+      "importance": 2,
+      "keywords": [
+        "ハイエース",
+        "キャンピングカー",
+        "車中泊DIY",
+        "日本一周",
+        "アウトドア"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-ai-generated-ordinance-kingsland/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "AI",
+        "条例",
+        "ChatGPT",
+        "誤り",
+        "行政"
+      ]
+    },
+    "https://wired.jp/article/flora-ai-ivy-agent/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "AIエージェント",
+        "Flora",
+        "開発競争",
+        "ツール連携"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612162i": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "Key",
+        "虹彩都市",
+        "Steam",
+        "ビジュアルノベル",
+        "松山剛"
+      ]
+    },
+    "https://gigazine.net/news/20261216-jensen-huang-more-affairs/": {
+      "category": "国際",
+      "importance": 2,
+      "keywords": [
+        "NVIDIA",
+        "ジェンスン・フアン",
+        "不倫報道",
+        "ニューヨーク・タイムズ"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261216v": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "viviON MYSTERY",
+        "マーダーミステリー",
+        "ブラウザゲーム",
+        "マッチング"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2165287.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "au PAY",
+        "TaP RING",
+        "決済デバイス",
+        "スマートリング"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2165233.html": {
+      "category": "IT",
+      "importance": 3,
+      "keywords": [
+        "品川区",
+        "ごみ収集",
+        "リアルタイム",
+        "WOOMS",
+        "DX"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612162k": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "リッジレーサー2",
+        "アケアカ",
+        "レトロゲーム",
+        "レースゲーム",
+        "配信開始"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612162a": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "好きな惣菜発表ドラゴン",
+        "アクリルメモボード",
+        "ぬいぐるみ",
+        "グッズ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152172.html": {
+      "category": "政治",
+      "importance": 4,
+      "keywords": [
+        "クマ対策",
+        "狩猟税",
+        "税制改正",
+        "ハンター",
+        "人材確保"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41534.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "中国",
+        "自宅取り壊し",
+        "政府",
+        "事件",
+        "動画"
+      ]
+    },
+    "https://gigazine.net/news/20261216-refurbished-memory-2027/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "再生メモリ",
+        "スマートフォン",
+        "メモリ不足",
+        "出荷台数",
+        "Counterpoint Research"
+      ]
+    },
+    "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Lean",
+        "定理証明支援系",
+        "数学",
+        "LLM",
+        "プログラミング"
+      ]
+    },
+    "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Lean",
+        "プログラミング",
+        "数学",
+        "LLM"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152140.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "ストーカー",
+        "逮捕",
+        "長野県松本市",
+        "ストーカー規制法"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2165421.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Gemini Decision 2",
+        "Google",
+        "AI",
+        "API",
+        "Gemini"
+      ]
+    },
+    "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/": {
+      "category": "事件・事故",
+      "importance": 4,
+      "keywords": [
+        "AIチップ",
+        "犯罪組織",
+        "ハードウェア盗難",
+        "仮想通貨マイニング",
+        "物流"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612162n": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ちいかわ",
+        "ウマ娘",
+        "Cypic 10th展",
+        "原画展",
+        "設定資料"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2165375.html": {
+      "category": "旅行",
+      "importance": 3,
+      "keywords": [
+        "JR東日本",
+        "手荷物預かり",
+        "事前予約",
+        "東京駅",
+        "熱海駅"
+      ]
+    },
+    "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "生成AI",
+        "エンジニア",
+        "ぐるなび",
+        "組織",
+        "開発"
+      ]
+    },
+    "https://gigazine.net/news/20261216-openpilot-1-0/": {
+      "category": "自動車",
+      "importance": 3,
+      "keywords": [
+        "openpilot",
+        "自動運転",
+        "comma.ai",
+        "オープンソース"
+      ]
+    },
+    "https://japan.cnet.com/article/35256459/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIデータセンター",
+        "GPU",
+        "排熱",
+        "給湯器",
+        "CES"
+      ]
+    },
+    "https://www.gizmodo.jp/article/ibasso-audio_exemplar_10-driver_earphones/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "iBasso",
+        "有線イヤホン",
+        "EXEMPLAR",
+        "ドライバー"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41535.html": {
+      "category": "エンタメ",
+      "importance": 1,
+      "keywords": [
+        "ポルノ",
+        "オーガズム",
+        "アメリカ",
+        "美少女"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2165310.html": {
+      "category": "ゲームイベント",
+      "importance": 2,
+      "keywords": [
+        "PC Watch",
+        "年末座談会",
+        "生配信",
+        "イベント"
+      ]
+    },
+    "https://togetter.com/li/2784397": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "冷蔵庫",
+        "タイムカプセル",
+        "昭和",
+        "バター",
+        "レトロ"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2165378.html": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "インテル",
+        "AI",
+        "半導体",
+        "セキュリティ"
+      ]
+    },
+    "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "HashiCorp",
+        "HCP Terraform",
+        "クラウドサービス",
+        "セキュリティインシデント",
+        "サービス再開"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-gemini-agent-news/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Gemini",
+        "AIエージェント",
+        "Google",
+        "無料"
+      ]
+    },
+    "https://omocoro.jp/bros/kiji/600089/": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "Steam",
+        "ウィンターセール",
+        "ゲーム",
+        "オモコロ",
+        "セール"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 車中泊 で、全体の約14%を占めています。",
     "アウトドア 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 85 件で、全体の約28%です。",
-    "電ファミニコゲーマー 由来の記事が最も多く、全体の約9%を占めています。"
+    "重要度4以上の記事は 79 件で、全体の約26%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約9%を占めています。"
   ]
 }
