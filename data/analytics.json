@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T23:56:54.931743Z",
-  "generated_label": "2026/12/17 08:56",
+  "generated_at": "2026-12-17T00:01:12.286140Z",
+  "generated_label": "2026/12/17 09:01",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 43,
@@ -9,10 +9,10 @@
     "テクノロジー": 39,
     "SNS・ネット": 29,
     "生活・社会": 28,
+    "アプリ": 27,
     "エンタメ": 27,
-    "アプリ": 25,
-    "アニメ": 24,
     "話題": 24,
+    "アニメ": 23,
     "ゲーム": 21,
     "事件・事故": 21,
     "Web更新": 20,
@@ -23,19 +23,19 @@
     "読書": 18,
     "メディア": 17,
     "国際": 17,
-    "AI": 15,
     "キャンピングカー": 15,
     "旅行": 15,
+    "AI": 14,
     "ガジェット": 13,
+    "科学・研究": 13,
     "ポータブル電源": 12,
-    "科学・研究": 11,
     "経済": 11,
     "防災・避難": 9,
     "防災": 8,
+    "新作ゲーム": 7,
     "災害": 7,
     "スポーツ": 6,
     "セキュリティ": 6,
-    "新作ゲーム": 6,
     "規制・法律": 6,
     "プログラミング": 5,
     "ゲームハード": 4,
@@ -54,14 +54,14 @@
     "文庫ランキング": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 34,
-    "はてなブックマーク": 33,
+    "alfalfalfa.com": 35,
+    "はてなブックマーク": 32,
     "電ファミニコゲーマー": 28,
     "Web監視": 20,
-    "Gizmodo Japan": 19,
+    "Gizmodo Japan": 18,
     "ライフハッカー・ジャパン": 17,
     "Gigazine": 14,
-    "映画.com": 13,
+    "映画.com": 14,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "SOTOBIRA ポータブル電源": 9,
@@ -87,10 +87,10 @@
   },
   "importance_counts": {
     "1": 3,
-    "2": 88,
-    "3": 145,
+    "2": 87,
+    "3": 144,
     "4": 33,
-    "5": 31
+    "5": 33
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -147,8 +147,8 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-12-04": 1,
-    "2026-12-16": 150,
-    "2026-12-17": 87
+    "2026-12-16": 147,
+    "2026-12-17": 90
   },
   "top_tags": [
     {
@@ -176,22 +176,22 @@
       "count": 28
     },
     {
-      "tag": "エンタメ",
+      "tag": "アプリ",
       "count": 27
     },
     {
-      "tag": "アプリ",
-      "count": 25
+      "tag": "エンタメ",
+      "count": 27
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 34
+      "count": 35
     },
     {
       "source": "はてなブックマーク",
-      "count": 33
+      "count": 32
     },
     {
       "source": "電ファミニコゲーマー",
@@ -203,7 +203,7 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 19
+      "count": 18
     },
     {
       "source": "ライフハッカー・ジャパン",
@@ -215,10 +215,43 @@
     },
     {
       "source": "映画.com",
-      "count": 13
+      "count": 14
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "アカデミー賞ショートリスト発表、濱口竜介監督作と「ゴジラ－0.0」が残る",
+      "link": "https://eiga.com/news/20261217/13/",
+      "source": "映画.com",
+      "published_label": "2026/12/17 09:00",
+      "importance": 5,
+      "tags": [
+        "国際",
+        "科学・研究",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "【自由研究】スカートは何度まで回っても広がらない？→270°まで可能と判明ｗｗｗｗ【Pickup16062523】",
+      "link": "https://alfalfalfa.com/articles/11152044.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/17 08:59",
+      "importance": 5,
+      "tags": [
+        "科学・研究"
+      ]
+    },
+    {
+      "title": "2019年に発表された期待のモンスター収集アクションゲーム『DokeV』2028年にリリースへ！“約5年ぶり”となる最新ゲームプレイ映像が公開",
+      "link": "https://news.denfaminicogamer.jp/news/261217b",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/17 08:53",
+      "importance": 4,
+      "tags": [
+        "新作ゲーム",
+        "アプリ"
+      ]
+    },
     {
       "title": "Oracle、今年最後の「CSPU」で305件のセキュリティパッチ ～「10.0」満点の脆弱性も／「Oracle Communications」が110件で最多、「Oracle VM VirtualBox」も15件",
       "link": "https://forest.watch.impress.co.jp/docs/news/2165271.html",
@@ -291,38 +324,6 @@
       "tags": [
         "テクノロジー",
         "科学・研究"
-      ]
-    },
-    {
-      "title": "普通の主婦が、たった一言のセリフでまさかの怪物女優に！？「リアル・ペイン」のジェシー・アイゼンバーグ監督が贈る予測不能なミュージカル狂騒劇「ザ・デビュー」3月5日公開",
-      "link": "https://eiga.com/news/20261217/1/",
-      "source": "映画.com",
-      "published_label": "2026/12/17 08:00",
-      "importance": 5,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "運命を左右する新キャラ解禁「デューン 砂の惑星 PART3」日本語吹替版声優に新たに種﨑敦美と諏訪部順一が決定！",
-      "link": "https://eiga.com/news/20261217/5/",
-      "source": "映画.com",
-      "published_label": "2026/12/17 08:00",
-      "importance": 5,
-      "tags": [
-        "アニメ",
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
-      "link": "https://blog.flatt.tech/entry/redis_cicd_attacked",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/17 07:49",
-      "importance": 4,
-      "tags": [
-        "テクノロジー",
-        "AI"
       ]
     }
   ],
@@ -54274,12 +54275,231 @@
         "株式投資",
         "Muse"
       ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/17/2000004100/": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "Google",
+        "Gemini Titanium",
+        "サイバー防御",
+        "AI",
+        "脆弱性"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152044.html": {
+      "category": "科学・研究",
+      "importance": 2,
+      "keywords": [
+        "自由研究",
+        "スカート",
+        "科学",
+        "検証",
+        "話題"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41540.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "ニューヨーク",
+        "地下鉄",
+        "暴行",
+        "事件",
+        "動画"
+      ]
+    },
+    "https://eiga.com/news/20261217/13/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "アカデミー賞",
+        "ショートリスト",
+        "濱口竜介",
+        "ゴジラ－0.0",
+        "映画"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2165405.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Google",
+        "Gemini Decision 2",
+        "AIモデル",
+        "判定特化",
+        "Google AI Studio"
+      ]
+    },
+    "https://gigazine.net/news/20261216-coda-pirates-domains/": {
+      "category": "規制・法律",
+      "importance": 4,
+      "keywords": [
+        "海賊版",
+        "著作権",
+        "CODA",
+        "ドメイン",
+        "マンガ"
+      ]
+    },
+    "https://eiga.com/news/20261217/5/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "デューン 砂の惑星 PART3",
+        "種﨑敦美",
+        "諏訪部順一",
+        "日本語吹替版",
+        "映画"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261217b": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "DokeV",
+        "モンスター収集",
+        "アクションゲーム",
+        "新作ゲーム",
+        "ゲームプレイ映像"
+      ]
+    },
+    "https://japan.cnet.com/article/35256480/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "お名前.com",
+        "ConoHa WING",
+        "不正アクセス",
+        "レンタルサーバー",
+        "GMOインターネット"
+      ]
+    },
+    "https://gigazine.net/news/20261217-vramshare/": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "VRAMShare",
+        "NVIDIA",
+        "AMD",
+        "VRAM",
+        "GPU"
+      ]
+    },
+    "https://blog.flatt.tech/entry/redis_cicd_attacked": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "Redis",
+        "サプライチェーン攻撃",
+        "GitHub",
+        "CI/CD",
+        "セキュリティ"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/17/2000004099/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "XREAL AURA",
+        "ARグラス",
+        "空間コンピューティング",
+        "ITmedia"
+      ]
+    },
+    "https://togetter.com/li/2784871": {
+      "category": "芸能",
+      "importance": 3,
+      "keywords": [
+        "STARTO社",
+        "河合郁人",
+        "契約解除",
+        "コンプライアンス違反",
+        "A.B.C-Z"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261217g": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "ロックマン",
+        "デュアル オーバーライド",
+        "新作ゲーム",
+        "カプコン",
+        "シリーズ40周年"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152203.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "事務職",
+        "建築現場",
+        "介護",
+        "雇用変化"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/series/tsukamoto/2163332.html": {
+      "category": "金融",
+      "importance": 3,
+      "keywords": [
+        "NISA",
+        "投資信託",
+        "オルカン",
+        "資産運用",
+        "積立投資"
+      ]
+    },
+    "https://gigazine.net/news/20261217-12kw-toaster-bread/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "トースター",
+        "自作",
+        "高出力",
+        "実験",
+        "Gigazine"
+      ]
+    },
+    "https://qiita.com/shahin0809/items/9e0bf9daed8d313f064d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "PR artifacts",
+        "Agent Merge",
+        "GitHub Copilot",
+        "DevOps",
+        "Qiita"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2165128.html": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "Google Chrome",
+        "Windows",
+        "Direct3D 12",
+        "動画エンコード",
+        "WebCodecs"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41545.html": {
+      "category": "エンタメ",
+      "importance": 1,
+      "keywords": [
+        "白人美少女",
+        "性奴隷",
+        "動画",
+        "話題",
+        "エロ"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 車中泊 で、全体の約14%を占めています。",
     "RVパーク 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 64 件で、全体の約21%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約11%を占めています。"
+    "重要度4以上の記事は 66 件で、全体の約22%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約12%を占めています。"
   ]
 }
