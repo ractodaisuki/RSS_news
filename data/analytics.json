@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-17T05:36:42.995051Z",
-  "generated_label": "2026/12/17 14:36",
+  "generated_at": "2026-12-17T06:01:23.768534Z",
+  "generated_label": "2026/12/17 15:01",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 43,
     "アウトドア": 41,
     "RVパーク": 39,
-    "テクノロジー": 39,
-    "エンタメ": 34,
-    "アプリ": 29,
-    "グラビア": 29,
-    "SNS・ネット": 28,
+    "テクノロジー": 38,
+    "エンタメ": 33,
+    "アプリ": 30,
+    "SNS・ネット": 29,
+    "グラビア": 28,
     "国際": 27,
     "話題": 24,
-    "AI": 22,
+    "AI": 23,
     "Web更新": 22,
+    "生活・社会": 22,
     "ガジェット": 21,
-    "生活・社会": 21,
-    "事件・事故": 20,
+    "事件・事故": 21,
     "読書": 19,
     "リリース": 18,
     "新作ゲーム": 18,
     "メディア": 17,
+    "政治": 17,
+    "アニメ": 16,
     "ゲーム": 16,
-    "政治": 16,
-    "アニメ": 15,
     "キャンピングカー": 15,
     "グルメ": 13,
-    "ゲームハード": 12,
+    "ゲームハード": 13,
     "ポータブル電源": 12,
     "科学・研究": 12,
     "セキュリティ": 11,
+    "経済": 11,
     "旅行": 10,
-    "経済": 10,
     "防災・避難": 9,
     "災害": 8,
     "防災": 8,
-    "金融": 6,
     "規制・法律": 5,
+    "金融": 5,
     "ビジネス": 4,
     "軽バン・ミニバン": 4,
-    "スポーツ": 3,
     "プログラミング": 3,
     "IT": 2,
+    "スポーツ": 2,
     "芸能": 2,
     "車中泊DIY": 2,
     "SF": 1,
@@ -57,24 +57,24 @@
     "韓国": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 27,
     "はてなブックマーク": 27,
+    "alfalfalfa.com": 24,
     "Web監視": 22,
     "Gigazine": 19,
     "電ファミニコゲーマー": 18,
-    "Gizmodo Japan": 16,
+    "Gizmodo Japan": 17,
+    "AUTOMATON": 16,
     "映画.com": 16,
-    "AUTOMATON": 15,
     "ITmedia NEWS": 14,
-    "PC Watch": 13,
+    "PC Watch": 14,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "ケータイ Watch": 12,
     "Impress Watch": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Togetter": 9,
-    "ポッカキット": 8,
+    "ポッカキット": 9,
+    "Togetter": 8,
     "窓の杜": 8,
     "ライフハッカー・ジャパン": 6,
     "Lmaga.jp": 5,
@@ -88,10 +88,10 @@
   },
   "importance_counts": {
     "1": 2,
-    "2": 76,
+    "2": 74,
     "3": 133,
-    "4": 38,
-    "5": 51
+    "4": 39,
+    "5": 52
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -166,33 +166,33 @@
     },
     {
       "tag": "テクノロジー",
-      "count": 39
+      "count": 38
     },
     {
       "tag": "エンタメ",
-      "count": 34
+      "count": 33
     },
     {
       "tag": "アプリ",
+      "count": 30
+    },
+    {
+      "tag": "SNS・ネット",
       "count": 29
     },
     {
       "tag": "グラビア",
-      "count": 29
-    },
-    {
-      "tag": "SNS・ネット",
       "count": 28
     }
   ],
   "top_sources": [
     {
-      "source": "alfalfalfa.com",
+      "source": "はてなブックマーク",
       "count": 27
     },
     {
-      "source": "はてなブックマーク",
-      "count": 27
+      "source": "alfalfalfa.com",
+      "count": 24
     },
     {
       "source": "Web監視",
@@ -208,18 +208,39 @@
     },
     {
       "source": "Gizmodo Japan",
+      "count": 17
+    },
+    {
+      "source": "AUTOMATON",
       "count": 16
     },
     {
       "source": "映画.com",
       "count": 16
-    },
-    {
-      "source": "AUTOMATON",
-      "count": 15
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "『涼宮ハルヒの憂鬱』『涼宮ハルヒの消失』の無料一挙配信がABEMAにて決定。『涼宮ハルヒの消失』の“世界改変の日”にあわせて、12月18日より",
+      "link": "https://news.denfaminicogamer.jp/news/261217w",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/17 14:49",
+      "importance": 5,
+      "tags": [
+        "SNS・ネット",
+        "アニメ"
+      ]
+    },
+    {
+      "title": "「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2165663.html",
+      "source": "PC Watch",
+      "published_label": "2026/12/17 14:38",
+      "importance": 4,
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "title": "「EmEditor」v26.5.0が公開、Mac版も正式に ～Windows版とライセンス・設定を共有可能／MCPサーバーを内蔵、「Claude Code」などのAIアプリから操作。アイコン刷新や高速化も",
       "link": "https://forest.watch.impress.co.jp/docs/news/2165540.html",
@@ -303,28 +324,6 @@
       "importance": 4,
       "tags": [
         "ゲーム"
-      ]
-    },
-    {
-      "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
-      "source": "ITmedia NEWS",
-      "published_label": "2026/12/17 13:52",
-      "importance": 5,
-      "tags": [
-        "セキュリティ"
-      ]
-    },
-    {
-      "title": "「詐欺広告から利益を得た」としてミシガン州がMetaを提訴",
-      "link": "https://gigazine.net/news/20261217-michigan-sues-meta/",
-      "source": "Gigazine",
-      "published_label": "2026/12/17 13:52",
-      "importance": 4,
-      "tags": [
-        "国際",
-        "SNS・ネット",
-        "アプリ"
       ]
     }
   ],
@@ -54759,12 +54758,195 @@
         "ローグライクアクション",
         "クラウディッドレパードエンタテインメント"
       ]
+    },
+    "https://alfalfalfa.com/articles/11152041.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "倉科カナ",
+        "JC時代",
+        "可愛い",
+        "画像"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/17/2000004110/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Adobe",
+        "Photoshop",
+        "Lightroom",
+        "生成AI",
+        "設定"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2165568.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "LINEヤフー",
+        "Agent i+ プラン",
+        "LYPプレミアム",
+        "AI",
+        "サブスクリプション"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2165483.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Meta",
+        "Muse Video 2",
+        "Muse Image 2",
+        "AI",
+        "動画生成"
+      ]
+    },
+    "https://gigazine.net/news/20261217-muse-video-image/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Meta",
+        "Muse Video 2",
+        "Muse Image 2",
+        "動画生成AI",
+        "画像生成AI"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2165561.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "PHP",
+        "脆弱性",
+        "緊急",
+        "セキュリティリリース",
+        "PC Watch"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2165631.html": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "Twitch",
+        "ピニャータ",
+        "ポケモン",
+        "ライブ配信",
+        "チャットバッジ"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41551.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "ハリウッド女優",
+        "イベント",
+        "話題",
+        "エンタメ"
+      ]
+    },
+    "https://eiga.com/news/20261217/7/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "オリシャ戦記",
+        "映画化",
+        "トミ・アデイェミ",
+        "ファンタジー",
+        "映画"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2165475.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "アンソロピック",
+        "モデルルーター",
+        "Claude Enterprise",
+        "AI",
+        "ベータ版"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2165590.html": {
+      "category": "IT",
+      "importance": 3,
+      "keywords": [
+        "ドコモ・バイクシェア",
+        "NOLL",
+        "シェアサイクル",
+        "新型車両",
+        "新料金"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/17/2000004131/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "ピザハット",
+        "データ漏えい",
+        "不正アクセス",
+        "顧客データ",
+        "クレジットカード"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612172o": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "Desktop Mate",
+        "一伊那尓栖",
+        "ホロライブ",
+        "DLC",
+        "インフィニットループ"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/20261217-485387/": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "空の軌跡",
+        "零の軌跡",
+        "リメイク",
+        "日本ファルコム",
+        "英雄伝説"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261217n": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "英雄伝説 界の軌跡",
+        "日本ファルコム",
+        "新作ゲーム",
+        "カルバード共和国編"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-apple-neuromancer-bridge-teaser/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "Apple",
+        "ニューロマンサー",
+        "SF",
+        "ドラマ",
+        "サイバーパンク"
+      ]
+    },
+    "https://sotobira.com/_ct/17796914": {
+      "category": "キャンピングカー",
+      "importance": 3,
+      "keywords": [
+        "横浜キャンピングカーショー2025",
+        "パシフィコ横浜",
+        "車中泊",
+        "アウトドア"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 車中泊 で、全体の約14%を占めています。",
     "アウトドア 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 89 件で、全体の約30%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約9%を占めています。"
+    "重要度4以上の記事は 91 件で、全体の約30%です。",
+    "はてなブックマーク 由来の記事が最も多く、全体の約9%を占めています。"
   ]
 }
