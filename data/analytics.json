@@ -1,97 +1,98 @@
 {
-  "generated_at": "2026-12-18T17:38:02.311940Z",
-  "generated_label": "2026/12/19 02:38",
+  "generated_at": "2026-12-18T21:49:32.321889Z",
+  "generated_label": "2026/12/19 06:49",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 44,
     "アウトドア": 41,
     "RVパーク": 39,
-    "テクノロジー": 35,
+    "テクノロジー": 37,
+    "生活・社会": 30,
     "話題": 30,
-    "アプリ": 29,
-    "エンタメ": 28,
+    "エンタメ": 27,
     "SNS・ネット": 26,
-    "生活・社会": 26,
+    "アプリ": 26,
     "ゲーム": 25,
-    "読書": 25,
+    "読書": 24,
+    "事件・事故": 23,
     "Web更新": 22,
-    "グルメ": 22,
     "国際": 22,
-    "アニメ": 20,
-    "グラビア": 19,
-    "事件・事故": 19,
+    "アニメ": 21,
+    "グルメ": 21,
+    "グラビア": 20,
     "リリース": 18,
+    "AI": 17,
     "メディア": 17,
     "キャンピングカー": 15,
-    "政治": 15,
     "経済": 14,
-    "AI": 13,
+    "政治": 13,
     "ポータブル電源": 12,
     "科学・研究": 12,
     "ガジェット": 11,
-    "新作ゲーム": 10,
-    "セキュリティ": 9,
     "災害": 9,
     "防災・避難": 9,
     "防災": 8,
+    "セキュリティ": 7,
+    "新作ゲーム": 7,
     "スポーツ": 6,
     "ビジネス": 6,
     "金融": 6,
     "ゲームハード": 5,
-    "プログラミング": 4,
+    "プログラミング": 5,
+    "芸能": 4,
     "旅行": 3,
     "自動車": 3,
-    "芸能": 3,
     "車中泊DIY": 3,
     "軽バン・ミニバン": 3,
     "医療・薬": 2,
-    "規制・法律": 2,
     "IT": 1,
+    "その他": 1,
     "イベント": 1,
     "インタビュー": 1,
     "ゲームイベント": 1,
     "健康": 1,
     "広報誌": 1,
     "愛でる": 1,
-    "文芸": 1
+    "文芸": 1,
+    "規制・法律": 1
   },
   "source_counts": {
-    "はてなブックマーク": 30,
-    "alfalfalfa.com": 29,
+    "alfalfalfa.com": 35,
+    "はてなブックマーク": 32,
     "Web監視": 22,
-    "Gizmodo Japan": 19,
-    "電ファミニコゲーマー": 19,
+    "Gizmodo Japan": 18,
+    "電ファミニコゲーマー": 16,
     "Gigazine": 14,
-    "AUTOMATON": 13,
-    "ケータイ Watch": 13,
-    "ライフハッカー・ジャパン": 13,
-    "映画.com": 13,
+    "AUTOMATON": 12,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "Togetter": 10,
+    "ケータイ Watch": 12,
+    "ライフハッカー・ジャパン": 12,
+    "映画.com": 11,
     "BE-PAL": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "ポッカキット": 8,
-    "窓の杜": 8,
-    "ITmedia NEWS": 7,
+    "Togetter": 9,
+    "ポッカキット": 9,
     "Impress Watch": 7,
+    "窓の杜": 7,
+    "ITmedia NEWS": 6,
     "Lmaga.jp": 6,
     "オモコロ": 5,
+    "PC Watch": 4,
     "デイリーポータルZ": 4,
-    "PC Watch": 3,
+    "Qiita": 3,
     "SOTOBIRA キャンピングカー": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
-    "Qiita": 1,
     "WIRED Japan": 1
   },
   "importance_counts": {
     "1": 6,
-    "2": 71,
-    "3": 160,
+    "2": 67,
+    "3": 163,
     "4": 34,
-    "5": 29
+    "5": 30
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -148,8 +149,8 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-12-04": 1,
-    "2026-12-18": 220,
-    "2026-12-19": 17
+    "2026-12-18": 202,
+    "2026-12-19": 35
   },
   "top_tags": [
     {
@@ -166,19 +167,19 @@
     },
     {
       "tag": "テクノロジー",
-      "count": 35
+      "count": 37
+    },
+    {
+      "tag": "生活・社会",
+      "count": 30
     },
     {
       "tag": "話題",
       "count": 30
     },
     {
-      "tag": "アプリ",
-      "count": 29
-    },
-    {
       "tag": "エンタメ",
-      "count": 28
+      "count": 27
     },
     {
       "tag": "SNS・ネット",
@@ -187,12 +188,12 @@
   ],
   "top_sources": [
     {
-      "source": "はてなブックマーク",
-      "count": 30
+      "source": "alfalfalfa.com",
+      "count": 35
     },
     {
-      "source": "alfalfalfa.com",
-      "count": 29
+      "source": "はてなブックマーク",
+      "count": 32
     },
     {
       "source": "Web監視",
@@ -200,11 +201,11 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 19
+      "count": 18
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 19
+      "count": 16
     },
     {
       "source": "Gigazine",
@@ -212,14 +213,72 @@
     },
     {
       "source": "AUTOMATON",
-      "count": 13
+      "count": 12
     },
     {
-      "source": "ケータイ Watch",
-      "count": 13
+      "source": "SOTOBIRA RVパーク",
+      "count": 12
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "2027年冬開始の新作アニメ一覧",
+      "link": "https://gigazine.net/news/20261219-anime-2027winter/",
+      "source": "Gigazine",
+      "published_label": "2026/12/19 06:00",
+      "importance": 5,
+      "tags": [
+        "アニメ",
+        "SNS・ネット"
+      ]
+    },
+    {
+      "title": "グーグル、高速判定特化AI「Gemini Decision 2」提供開始",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165295.html",
+      "source": "ケータイ Watch",
+      "published_label": "2026/12/19 06:00",
+      "importance": 5,
+      "tags": [
+        "AI",
+        "読書",
+        "グラビア",
+        "グルメ"
+      ]
+    },
+    {
+      "title": "Introducing Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/19 01:42",
+      "importance": 4,
+      "tags": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "title": "AI導入で新たな業務が発生して忙しいのだが。 - Everything you've ever Dreamed",
+      "link": "https://delete-all.hatenablog.com/entry/2026/12/18/214500",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/18 23:50",
+      "importance": 5,
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "事件・事故",
+        "生活・社会"
+      ]
+    },
+    {
+      "title": "「言わせたくなかった」お笑いトリオ・我が家の杉山さんが不起訴、さらに契約解除も所属事務所から発表され、坪倉さんが声明を出す",
+      "link": "https://togetter.com/li/2785798",
+      "source": "Togetter",
+      "published_label": "2026/12/18 23:03",
+      "importance": 4,
+      "tags": [
+        "事件・事故"
+      ]
+    },
     {
       "title": "映画『ゼルダの伝説』のNintendo Directが12月22日23時より配信決定！初公開の映像で、初めて実写映画として描かれる「ゼルダの伝説」の世界を紹介",
       "link": "https://news.denfaminicogamer.jp/news/2612182r",
@@ -256,6 +315,19 @@
       ]
     },
     {
+      "title": "クラファン5,000万円超の『誓いノ淵』現体制での開発中止を発表。上級騎士なるにぃ氏「私の見通しの甘さが原因」―開発費の内訳も公開 | Game*Spark - 国内・海外ゲーム情報サイト",
+      "link": "https://www.gamespark.jp/article/2026/12/18/176302.html",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/18 22:47",
+      "importance": 5,
+      "tags": [
+        "ゲーム",
+        "テクノロジー",
+        "SNS・ネット",
+        "アニメ"
+      ]
+    },
+    {
       "title": "『エースコンバット8』のオリジナルサウンドトラックCDが2027年4月28日に発売決定。力強くも美しい民族音楽、疾走感あふれるロックなど、物語を彩ってきた100曲以上をCD6枚に収録",
       "link": "https://news.denfaminicogamer.jp/news/2612182o",
       "source": "電ファミニコゲーマー",
@@ -264,71 +336,6 @@
       "tags": [
         "新作ゲーム",
         "エンタメ"
-      ]
-    },
-    {
-      "title": "心に欠陥のある少女たちの魔法バトルノベル『LACKGIRL Ⅱ – “De Docta Ignorantia”』発表。魔法少女たちの成長と戦いの物語、待望の続きがようやくお披露目​",
-      "link": "https://automaton-media.com/articles/newsjp/20261218-485995/",
-      "source": "AUTOMATON",
-      "published_label": "2026/12/18 22:32",
-      "importance": 4,
-      "tags": [
-        "ゲーム"
-      ]
-    },
-    {
-      "title": "「こまどり モフモフパレード」27年1月10日から連続2クール放送 PV＆キービジュアル公開",
-      "link": "https://eiga.com/news/20261218/25/",
-      "source": "映画.com",
-      "published_label": "2026/12/18 22:30",
-      "importance": 5,
-      "tags": [
-        "アニメ"
-      ]
-    },
-    {
-      "title": "年末年始にイッキ見したい映画シリーズは？ 映画.comメンバーがおすすめ作品を紹介【YouTube番組第7回配信開始】",
-      "link": "https://eiga.com/news/20261218/27/",
-      "source": "映画.com",
-      "published_label": "2026/12/18 22:30",
-      "importance": 5,
-      "tags": [
-        "SNS・ネット",
-        "新作ゲーム",
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "【画像】最新の「AI画像」、ヤバすぎるwwwwwwwwwwwww",
-      "link": "https://alfalfalfa.com/articles/11152927.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/18 22:11",
-      "importance": 4,
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "鴻海(Foxconn)がNDIVIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
-      "link": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/",
-      "source": "Gigazine",
-      "published_label": "2026/12/18 22:00",
-      "importance": 4,
-      "tags": [
-        "テクノロジー",
-        "国際",
-        "ゲーム",
-        "事件・事故"
-      ]
-    },
-    {
-      "title": "『FF』シリーズ40周年、天野喜孝氏による新たな「光の戦士」アートが公開。東京国立博物館での記念展やユニクロとのコラボTシャツも",
-      "link": "https://news.denfaminicogamer.jp/news/2612182l",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/18 21:57",
-      "importance": 5,
-      "tags": [
-        "医療・薬"
       ]
     }
   ],
@@ -57554,12 +57561,266 @@
         "ワイヤレスイヤホン",
         "レビュー"
       ]
+    },
+    "https://alfalfalfa.com/articles/11152690.html": {
+      "category": "スポーツ",
+      "importance": 2,
+      "keywords": [
+        "ボートレーサー",
+        "スポーツ",
+        "話題",
+        "選手"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152691.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "内田有紀",
+        "画像",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152686.html": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "ニトリ",
+        "ベッド",
+        "カスハラ",
+        "炎上",
+        "育児"
+      ]
+    },
+    "https://gigazine.net/news/20261219-anime-2027winter/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "2027年冬",
+        "新作アニメ",
+        "アニメ一覧",
+        "Gigazine"
+      ]
+    },
+    "https://delete-all.hatenablog.com/entry/2026/12/18/214500": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI導入",
+        "業務効率化",
+        "営業部長",
+        "新規事業",
+        "仕事量"
+      ]
+    },
+    "https://www.gamespark.jp/article/2026/12/18/176302.html": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "誓いノ淵",
+        "開発中止",
+        "クラウドファンディング",
+        "上級騎士なるにぃ",
+        "インディーゲーム"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2165295.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "グーグル",
+        "Gemini Decision 2",
+        "Gemini Decisions API",
+        "Google AI Studio",
+        "AI"
+      ]
+    },
+    "https://www.jiji.com/jc/article?k=2026121800772&g=int": {
+      "category": "国際",
+      "importance": 3,
+      "keywords": [
+        "トランプ",
+        "台湾",
+        "中国",
+        "米当局",
+        "国際情勢"
+      ]
+    },
+    "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Claude Code",
+        "Projects",
+        "AI開発",
+        "ターミナル"
+      ]
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Gemini Helium",
+        "Google DeepMind",
+        "Quantum computing",
+        "AI"
+      ]
+    },
+    "https://togetter.com/li/2785798": {
+      "category": "芸能",
+      "importance": 3,
+      "keywords": [
+        "我が家",
+        "杉山",
+        "坪倉",
+        "不起訴",
+        "契約解除"
+      ]
+    },
+    "https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "GitHub Copilot",
+        "Cloud Sessions",
+        "Custom Agents",
+        "Qiita",
+        "DevOps"
+      ]
+    },
+    "https://www.youtube.com/watch?v=XZZjrf4JA5M": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "MAO ZEDONG",
+        "歴史",
+        "解説付き",
+        "動画"
+      ]
+    },
+    "https://www.bepal.net/archives/759428": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "PAAGOWORKS",
+        "ZENN 45 EXP",
+        "パーゴワークス",
+        "バックパック",
+        "アルーラグラフライト"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2166088.html": {
+      "category": "アプリ",
+      "importance": 3,
+      "keywords": [
+        "PayPay",
+        "ポチ袋",
+        "お年玉",
+        "決済サービス",
+        "送る機能"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2166054.html": {
+      "category": "金融",
+      "importance": 3,
+      "keywords": [
+        "PayPay銀行",
+        "普通預金金利",
+        "ステップアップ円預金",
+        "金利引き上げ",
+        "PayPayポイント"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2166078.html": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "TORRAS",
+        "iPhoneケース",
+        "ギフトボックス",
+        "スタンド付き",
+        "新製品"
+      ]
+    },
+    "https://shonenjumpplus.com/episode/9253191258425837488": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "少年ジャンプ＋",
+        "深津ザオウ",
+        "あっ、悪魔ちゃん",
+        "ラブコメディ"
+      ]
+    },
+    "https://www.4gamer.net/games/991/G999109/20261118038/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "植松伸夫",
+        "アイルランド音楽",
+        "ケルティック・ファンタジー・コンサート",
+        "インタビュー"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-fluxcam-minimal-vision-surveillance-camera/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "監視カメラ",
+        "コロンビア大学",
+        "プライバシー",
+        "太陽光発電",
+        "FluxCam"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152786.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "Apple TV",
+        "映画",
+        "ドラマ",
+        "おすすめ"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1132124/": {
+      "category": "芸能",
+      "importance": 3,
+      "keywords": [
+        "石橋静河",
+        "ブラッサム",
+        "連続テレビ小説",
+        "断髪",
+        "NHK"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152696.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "ガールズバンド",
+        "ライブ",
+        "ギター",
+        "客席",
+        "動画"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152914.html": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "常陽銀行",
+        "インドネシア人材",
+        "外国人労働者",
+        "炎上",
+        "人手不足"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 車中泊 で、全体の約15%を占めています。",
     "アウトドア 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 63 件で、全体の約21%です。",
-    "はてなブックマーク 由来の記事が最も多く、全体の約10%を占めています。"
+    "重要度4以上の記事は 64 件で、全体の約21%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約12%を占めています。"
   ]
 }
