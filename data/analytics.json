@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-18T00:01:10.773238Z",
-  "generated_label": "2026/12/18 09:01",
+  "generated_at": "2026-12-18T00:22:45.247922Z",
+  "generated_label": "2026/12/18 09:22",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 44,
-    "SNS・ネット": 40,
+    "SNS・ネット": 41,
     "アウトドア": 40,
     "RVパーク": 39,
-    "テクノロジー": 39,
-    "エンタメ": 34,
+    "テクノロジー": 37,
+    "エンタメ": 35,
     "アプリ": 32,
     "話題": 27,
-    "グルメ": 26,
+    "グルメ": 25,
+    "アニメ": 24,
     "ゲーム": 22,
-    "アニメ": 21,
+    "読書": 21,
     "Web更新": 20,
-    "読書": 20,
-    "ガジェット": 19,
-    "事件・事故": 19,
+    "ガジェット": 20,
     "リリース": 18,
+    "生活・社会": 18,
+    "グラビア": 17,
     "メディア": 17,
-    "生活・社会": 17,
-    "グラビア": 16,
+    "事件・事故": 17,
+    "国際": 17,
     "キャンピングカー": 15,
-    "国際": 15,
     "AI": 14,
-    "科学・研究": 14,
     "ポータブル電源": 13,
+    "科学・研究": 13,
     "災害": 12,
-    "経済": 11,
+    "セキュリティ": 10,
     "政治": 10,
+    "経済": 10,
     "防災・避難": 10,
-    "セキュリティ": 9,
     "新作ゲーム": 9,
     "防災": 8,
     "ゲームハード": 6,
@@ -42,11 +42,11 @@
     "芸能": 4,
     "軽バン・ミニバン": 4,
     "Web開発": 3,
-    "プログラミング": 3,
+    "自動車": 3,
     "規制・法律": 3,
+    "プログラミング": 2,
     "健康": 2,
     "医療・薬": 2,
-    "自動車": 2,
     "IT": 1,
     "その他": 1,
     "イベント": 1,
@@ -56,27 +56,27 @@
   },
   "source_counts": {
     "alfalfalfa.com": 36,
-    "はてなブックマーク": 29,
-    "電ファミニコゲーマー": 26,
+    "はてなブックマーク": 31,
+    "電ファミニコゲーマー": 25,
     "Web監視": 20,
+    "Gizmodo Japan": 17,
     "映画.com": 17,
-    "Gizmodo Japan": 16,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "AUTOMATON": 11,
-    "Gigazine": 11,
     "ケータイ Watch": 11,
+    "Gigazine": 10,
     "Lmaga.jp": 10,
+    "ライフハッカー・ジャパン": 10,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Togetter": 9,
-    "ポッカキット": 9,
-    "ライフハッカー・ジャパン": 9,
     "ITmedia NEWS": 8,
-    "Impress Watch": 7,
+    "Impress Watch": 8,
+    "Togetter": 8,
+    "ポッカキット": 8,
     "PC Watch": 7,
     "窓の杜": 6,
-    "BE-PAL": 5,
+    "BE-PAL": 4,
     "WIRED Japan": 3,
     "SOTOBIRA キャンピングカー": 2,
     "オモコロ": 2,
@@ -87,10 +87,10 @@
   },
   "importance_counts": {
     "1": 6,
-    "2": 82,
-    "3": 143,
-    "4": 35,
-    "5": 34
+    "2": 79,
+    "3": 147,
+    "4": 36,
+    "5": 32
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -148,8 +148,8 @@
     "2026-11-18": 1,
     "2026-12-04": 1,
     "2026-12-16": 1,
-    "2026-12-17": 140,
-    "2026-12-18": 96
+    "2026-12-17": 131,
+    "2026-12-18": 105
   },
   "top_tags": [
     {
@@ -158,7 +158,7 @@
     },
     {
       "tag": "SNS・ネット",
-      "count": 40
+      "count": 41
     },
     {
       "tag": "アウトドア",
@@ -170,11 +170,11 @@
     },
     {
       "tag": "テクノロジー",
-      "count": 39
+      "count": 37
     },
     {
       "tag": "エンタメ",
-      "count": 34
+      "count": 35
     },
     {
       "tag": "アプリ",
@@ -192,23 +192,23 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 29
+      "count": 31
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 26
+      "count": 25
     },
     {
       "source": "Web監視",
       "count": 20
     },
     {
-      "source": "映画.com",
+      "source": "Gizmodo Japan",
       "count": 17
     },
     {
-      "source": "Gizmodo Japan",
-      "count": 16
+      "source": "映画.com",
+      "count": 17
     },
     {
       "source": "SOTOBIRA RVパーク",
@@ -220,6 +220,26 @@
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "AIエージェントの時代。Muse・サイバー攻撃・革ジャン問題 2026年を振り返る【1】",
+      "link": "https://www.watch.impress.co.jp/docs/watchplus/2164730.html",
+      "source": "Impress Watch",
+      "published_label": "2026/12/18 09:00",
+      "importance": 4,
+      "tags": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "title": "「黒塗りしたから大丈夫」は間違い!? AI時代にPDFの機密情報の漏洩を防ぐひと手間【教えて！助けて!! Adobe先生】",
+      "link": "https://forest.watch.impress.co.jp/docs/serial/adobetech/2164943.html",
+      "source": "窓の杜",
+      "published_label": "2026/12/18 09:00",
+      "importance": 4,
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
       "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
@@ -307,30 +327,6 @@
       "importance": 4,
       "tags": [
         "アプリ"
-      ]
-    },
-    {
-      "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
-      "link": "https://gigazine.net/news/20261218-opensky/",
-      "source": "Gigazine",
-      "published_label": "2026/12/18 07:00",
-      "importance": 5,
-      "tags": [
-        "AI",
-        "テクノロジー",
-        "アプリ"
-      ]
-    },
-    {
-      "title": "世界で最も身体を測定されている女性、ケイト・トロの本音",
-      "link": "https://wired.jp/article/sz-kate-tolo-says-her-quest-to-be-the-female-bryan-johnson-is-for-women/",
-      "source": "WIRED Japan",
-      "published_label": "2026/12/18 07:00",
-      "importance": 4,
-      "tags": [
-        "医療・薬",
-        "テクノロジー",
-        "科学・研究"
       ]
     }
   ],
@@ -56016,12 +56012,198 @@
         "バイオハイブリッド",
         "Science Corporation"
       ]
+    },
+    "https://gigazine.net/news/20261218-opensky/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Opensky",
+        "オープンソース",
+        "AIエージェント",
+        "デスクトップ操作",
+        "Ollama"
+      ]
+    },
+    "https://eiga.com/news/20261218/1/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "藤原竜也",
+        "カイジ",
+        "金曜ロードショー",
+        "映画",
+        "テレビ放送"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/watchplus/2164730.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIエージェント",
+        "サイバー攻撃",
+        "2026年",
+        "テクノロジー",
+        "セキュリティ"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2165815.html": {
+      "category": "IT",
+      "importance": 3,
+      "keywords": [
+        "PayPay",
+        "Googleウォレット",
+        "Wise",
+        "キャッシュレス決済",
+        "訪日外国人"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/serial/adobetech/2164943.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "PDF",
+        "機密情報",
+        "セキュリティ",
+        "情報漏洩"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612172p": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "Elin",
+        "エリンリン",
+        "3D",
+        "インディーゲーム",
+        "実験デモ"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612172s": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "ほの暮しの庭",
+        "外来種",
+        "ハルチカ",
+        "有料DLC",
+        "電ファミニコゲーマー"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612172u": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "ガンダム ローグオービット",
+        "試遊体験会",
+        "全国5都市",
+        "GUNDAM-Con2027",
+        "ガンダムカードゲーム"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11152559.html": {
+      "category": "事件・事故",
+      "importance": 4,
+      "keywords": [
+        "ルフィ事件",
+        "渡辺優樹被告",
+        "死刑判決",
+        "控訴",
+        "強盗致死事件"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612172w": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "1日外出録ハンチョウ",
+        "天気の子",
+        "新海誠",
+        "無料公開",
+        "マンガ"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-gemini-replace-touchscreens-in-the-car/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Gemini",
+        "音声操作",
+        "車載",
+        "Google built-in",
+        "自動車"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/18/2000004169/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "コナミ",
+        "情報流出",
+        "顧客情報",
+        "不正アクセス",
+        "セキュリティ"
+      ]
+    },
+    "https://www.techno-edge.net/article/2026/12/17/6049.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "デジタル庁",
+        "AI駆動開発実践ガイドブック",
+        "Claude Code",
+        "AIコーディングエージェント",
+        "政府情報システム"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2165806.html": {
+      "category": "IT",
+      "importance": 4,
+      "keywords": [
+        "ドコモ",
+        "5G SA",
+        "通信障害",
+        "総務省",
+        "不具合"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/17/2000004155/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "バッファロー",
+        "外付けSSD",
+        "値下げ",
+        "半導体",
+        "ITmedia"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612172z": {
+      "category": "ゲームハード",
+      "importance": 3,
+      "keywords": [
+        "PS5",
+        "落下試験",
+        "プレイステーション",
+        "耐久テスト",
+        "公式動画"
+      ]
+    },
+    "https://posfie.com/@waterpear121873/p/WgDMpgC": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "性被害",
+        "誹謗中傷",
+        "SNS",
+        "裁判"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 車中泊 で、全体の約15%を占めています。",
     "SNS・ネット 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 69 件で、全体の約23%です。",
+    "重要度4以上の記事は 68 件で、全体の約23%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約12%を占めています。"
   ]
 }
