@@ -2,12 +2,12 @@
   "date": "2026-12-19",
   "part": 3,
   "file": "part-03.json",
-  "sealed": false,
-  "count": 11,
+  "sealed": true,
+  "count": 93,
   "first_published": "2026-12-19T05:00:00Z",
-  "last_published": "2026-12-19T06:00:36Z",
-  "updated_at": "2026-12-19T06:02:16.144787Z",
-  "updated_label": "2026/12/19 15:02",
+  "last_published": "2026-12-19T10:00:00Z",
+  "updated_at": "2026-12-19T11:16:13.229362Z",
+  "updated_label": "2026/12/19 20:16",
   "items": [
     {
       "title": "年末年始の体重管理に。スマホ連携できるシチズンの体組成計がセール中",
@@ -148,6 +148,1049 @@
         "事件・事故"
       ],
       "importance": 2
+    },
+    {
+      "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
+      "link": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-18T22:06:54Z",
+      "published_label": "2026/12/19 07:06",
+      "summary": "Sapeetでエンジニアをしている小濱です。 普段は、AIやIT技術を活用してお客様の業務課題の解決に取り組んでいます。 はじめに 文章が長い 結局、何が言いたいの？ 何をしてほしいのか分からない AIの回答は分かったけど、あなた自身はどう考えているの？ 皆さんは、こ...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "猫に加速度センサーを乗せたら、毎秒27回震えていた",
+      "link": "https://qiita.com/LJsteve/items/c79003a1bccdeeadca43?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-18T22:07:21Z",
+      "published_label": "2026/12/19 07:07",
+      "summary": "システムアイ Advent Calendar 2026 19日目の記事です。 普段はシェル芸人とかやってます。今回は全然関係ない猫の話です。 うちには猫がいて、なでてるとゴロゴロ言います。 あれって、のどが鳴ってるのか体が震えてるのか、正直よくわかってなかったです。 調べる...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "OCI DRGのルートテーブル設計と、構成事例",
+      "link": "https://qiita.com/morikei-keisuke/items/26010f734585047a4f1e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-18T22:13:23Z",
+      "published_label": "2026/12/19 07:13",
+      "summary": "こんにちは！野村総合研究所の森田です。 この記事はNRI x Palette Advent Calendar 2026およびOracle Cloud Infrastructure Advent Calendar 2026の記事になります。 私が担当しているシステムでは、OC...",
+      "tags": [
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "新人エンジニアがClaude Codeで2つのシステムを開発した体験談：うまくいったこと・つまずいたこと",
+      "link": "https://qiita.com/itou_ta/items/73582b5e2e49c3943650?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-19T01:15:32Z",
+      "published_label": "2026/12/19 10:15",
+      "summary": "はじめに はじめまして。入社1年目のエンジニアです。Qiitaへの投稿は今回が初めてです。 この記事では、Claude Codeを使って2つのシステムを開発した体験を共有します。 プロジェクト 内容 期間 海外向けレストラン予約システム 飲食店などのオンライ...",
+      "tags": [
+        "テクノロジー",
+        "AI",
+        "グルメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "スーパーに行くたび、政治がまともじゃないと感じる。倹約したその先、日本にはどんな「食の形」が残っているのか",
+      "link": "https://www.huffingtonpost.jp/entry/story_jp_6b2319c3e4b0be1abaf0eed7",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T01:47:55Z",
+      "published_label": "2026/12/19 10:47",
+      "summary": "スーパーに行くたび、政治がまともじゃないと感じる。倹約したその先、日本にはどんな「食の形」が残っているのか ライターの西森路代さんと白央篤司さんによる「食」をめぐるリレーコラム。今回は白央さんが、私たちの日々の「食」を支える「スーパー」から社会を見つめます。",
+      "tags": [
+        "政治",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【ガバメントクラウド】必須適用テンプレート(AWS)を複数のアカウントで一括更新し、適用状況を可視化する",
+      "link": "https://qiita.com/CloudMonkeyV/items/1d6ce2833f17837f6c21?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-19T02:52:12Z",
+      "published_label": "2026/12/19 11:52",
+      "summary": "※この記事は、公共システム Advent Calendar 2026の19日目の記事です。 ※この記事は約20分で読めます。 富士通 Japan 株式会社 Public & Education 事業本部 クラウドサービス事業部の窪田 修太です。 ガバメントクラウド上のインフ...",
+      "tags": [
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ",
+      "link": "https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T03:15:22Z",
+      "published_label": "2026/12/19 12:15",
+      "summary": "3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、「Mac mini」のアクティビティモニタとして使ってみました。 自撮り以外の使い道 12月11日のレビューでは、このモニターはiPhoneの画面をそのまま映すミラーリングしかできず、外カメラでの自撮りぐらいしか用途がない、という結論でした。 Touch Lab - タッ...",
+      "tags": [
+        "ガジェット",
+        "テクノロジー",
+        "読書",
+        "車中泊DIY"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94213",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T03:16:19Z",
+      "published_label": "2026/12/19 12:16",
+      "summary": "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で…",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "現代のものまねを研究 早世した男性の修士論文が異例の学術書に | 毎日新聞",
+      "link": "https://mainichi.jp/articles/20261217/k00/00m/200/205000c",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T03:20:19Z",
+      "published_label": "2026/12/19 12:20",
+      "summary": "歌手の森進一さんのものまねをする人は多い。セリフの定番といえば、「こんばんは、森進一です」。 といってもなぜ「こんばんは」なのか、いちいち考える人は少ないだろう。 さらに、なぜ「定番」が生まれ、多くの人に繰り返されているのかを考える人となると、まず、いないのではないか。 そんな奇特な研究に打ち込んだ...",
+      "tags": [
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「みんな国民からノーと言われた人たち」立民系の再結集を一刀両断 84歳の小沢一郎節㊤",
+      "link": "https://www.sankei.com/article/20261219-GRYCWDAPZBHNNJIH37BU7HHTWM/?outputType=asynd",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T03:22:46Z",
+      "published_label": "2026/12/19 12:22",
+      "summary": "小沢一郎前衆院議員（84）は18日、東京都内で記者団の取材に応じ、野党の政治家に「政権を取る気がないんだったら、もう辞めた方がいい」と苦言を呈した。立憲民主党と民主改革の会による立民系勢力の再結集の動きについては「だめな方同士で戻ったって、良しにはならないでしょう」と切り捨て、民主改革の小川淳也代表...",
+      "tags": [
+        "政治",
+        "スポーツ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "バーナム英首相、イギリスは「博物館国家」であってはならないと 貴族院廃止の意図説明 - BBCニュース",
+      "link": "https://www.bbc.com/japanese/articles/cqwy4ynnde1zo",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T03:59:47Z",
+      "published_label": "2026/12/19 12:59",
+      "summary": "イギリスのアンディ・バーナム首相は18日、選挙で選ばれていない貴族を中心に構成される現在の上院（貴族院）を廃止する方針についてBBCに対し、イギリスは政治への信頼よりも「華美な式典」が重視される「博物館国家」であってはならないと話した。首相は17日に発表した10カ年計画のなかで、貴族院を廃止し、選挙で選ば...",
+      "tags": [
+        "政治",
+        "経済"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AI時代におけるテスタビリティの重要性",
+      "link": "https://qiita.com/k4nd4/items/06b9a2149c3b5dce1318?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-19T04:32:08Z",
+      "published_label": "2026/12/19 13:32",
+      "summary": "はじめに この記事は、全25日間にわたってお届けするアドベントカレンダーの Day 15 の記事です。 このアドベントカレンダーにおける記事の執筆方針はAIとの音声インタビューでアドベントカレンダーを走り切る #ひとりアドベントカレンダー - Qiitaを参照ください...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ホームドア設置で乗客転落はなくなったものの…「撮り鉄」が身を乗り出し撮影、職員への暴言も",
+      "link": "https://www.yomiuri.co.jp/national/20261219-GYT1T00152/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T05:05:51Z",
+      "published_label": "2026/12/19 14:05",
+      "summary": "【読売新聞】 「撮り鉄」と呼ばれる鉄道ファンの一部が、駅のホームドアから線路側に手を出したり、身を乗り出したりする迷惑行為が相次いでいる。急ブレーキで乗客がけがをする恐れもあるとして、鉄道会社は、悪質な場合には法的措置を取る可能性が",
+      "tags": [
+        "グラビア",
+        "生活・社会",
+        "旅行"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "トランプ氏はもう怖くない 拒否権行使は「政治的ハラキリ」、弱まる党内支配力",
+      "link": "https://www.afpbb.com/articles/-/3668195",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T05:32:05Z",
+      "published_label": "2026/12/19 14:32",
+      "summary": "【12月19日 AFP】少女らへの性的人身取引の罪で起訴され勾留中に死亡した富豪ジェフリー・エプスタイン元被告の捜査に関する資料「エプスタイン・ファイル」の追加公開を義務付ける法案に拒否権を行使したドナルド・トランプ米大統領（80）に対する共和党の造反を見る限り、トランプ氏の残り2年余りの任期は前途多難だ。...",
+      "tags": [
+        "政治",
+        "事件・事故",
+        "経済",
+        "規制・法律"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "2026年ベストバイ｜花",
+      "link": "https://note.com/legit_mimosa3161/n/n86d41316bf6e",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T05:44:40Z",
+      "published_label": "2026/12/19 14:44",
+      "summary": "コスパ、機能性、生活の質向上 はたして目的ありきの購買で本物の消費の高揚を味わえるのでしょうか？ ノンフライヤーで焼いた肉はステーキじゃない あなたは着る毛布に着られているだけだ 2026年のベストバイを紹介します デッサン用大顔面 これがあればいつでもデッサンに挑戦出来る 今のところ出番はないが持っている...",
+      "tags": [
+        "経済",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "被害者の住所表記を市区町村までに 修正時の説明、徹底します | 毎日新聞",
+      "link": "https://mainichi.jp/articles/20261218/org/00m/040/001000d",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T05:56:43Z",
+      "published_label": "2026/12/19 14:56",
+      "summary": "東京都中央区のJR馬喰町駅で発生した突き落とし事件で、被害者の住所を「丁目」まで書いた毎日新聞デジタルの記事について、さまざまなご意見をいただいています。 事件・事故によって人の命が奪われる事実は限りなく重いことです。このため、被害者がどこの誰であるかを正確に伝えることが大切だと考え、氏名や住所、年...",
+      "tags": [
+        "事件・事故",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "テスラ「モデル3」オーナー、初のユーザー車検に挑戦 “鬼門”といわれた検査の行方は",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004201/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-19T06:00:00Z",
+      "published_label": "2026/12/19 15:00",
+      "summary": "納車から5年、筆者のModel 3が2回目の車検を迎えました。今回は生まれて初めて、自らクルマを運輸支局に持ち込む「ユーザー車検」に挑戦。予約から書類の準備、約1時間の行列、そして検査レーンで求められた“テスラならではの操作”まで、初めてでも慌てないための注意点をお届けします。気になる総費用は？",
+      "tags": [
+        "グラビア"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "ソロストーブの焚き火台がメガ進化！「サミット19.5」で究極の美しい炎を楽しもう",
+      "link": "https://www.bepal.net/archives/758122",
+      "source": "BE-PAL",
+      "published": "2026-12-19T06:00:00Z",
+      "published_label": "2026/12/19 15:00",
+      "summary": "2次燃焼ストーブのパイオニア「ソロストーブ」 ソロストーブは、独自の2重構造によって高い燃焼効率を実現した焚き火台やストーブを展開するブランド。ソロキャンプなどで活躍する軽量コンパクトな「キャンプストーブ」から、大人数で炎を囲める大型の焚き火台「ファイヤーピット」まで、さまざまなサイズの製品を展開している。 ソロストーブの最大の特徴は、少ない燃料で効率よく…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "吸うときはサイクロン、捨てるときは紙パック。掃除機はこれでいいじゃない",
+      "link": "https://www.gizmodo.jp/article/2612-xiaomi-cordless-vacuum-4-max/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-19T06:00:00Z",
+      "published_label": "2026/12/19 15:00",
+      "summary": "XiaomiのMijia コードレス掃除機 4 Maxは、280AWの強力な吸引力と充電ステーションの自動集塵機能を搭載し、5万9800円。3リットルの紙パックにより約100日間のゴミをためられます。",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "とあるスパゲッティ専門店、オススメしたいのに未だに店名が読めない「うーんまさかなぁ、と思ったら本当にそれだった」「おれはこういう店に弱いんだ」",
+      "link": "https://togetter.com/li/2786070",
+      "source": "Togetter",
+      "published": "2026-12-19T06:02:44Z",
+      "published_label": "2026/12/19 15:02",
+      "summary": "とあるスパゲッティ専門店、オススメしたいのに未だに店名が読めない「うーんまさかなぁ、と思ったら本当にそれだった」「おれはこういう店に弱いんだ」",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "上級騎士なるにぃ氏、クラファン5000万円集めた開発難航ゲーム『誓いノ淵』の“開発中止”を発表。「ゲーム制作は諦めない」と再起誓うも、発表タイミングなどには非難相次ぐ",
+      "link": "https://automaton-media.com/articles/newsjp/20261219-486088/",
+      "source": "AUTOMATON",
+      "published": "2026-12-19T06:16:17Z",
+      "published_label": "2026/12/19 15:16",
+      "summary": "上級騎士なるにぃ氏は12月18日、『誓いノ淵』の開発を一旦中止することを発表した。今後の対応方針も明かされているが、発表の一週間前に返金受け付けを締め切っていたことなどには批判も寄せられている。",
+      "tags": [
+        "ゲーム",
+        "テクノロジー"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "日本人がバンコクの空港に到着してから空港を出るまでに6時間かかったとXに投稿、タイ入管が防犯カメラの映像などを徹底調査、虚偽であることが判明→本人が謝罪する結果に",
+      "link": "https://togetter.com/li/2786071",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T06:20:02Z",
+      "published_label": "2026/12/19 15:20",
+      "summary": "タイランドハイパーリンクス：ThaiHyper @ThaiHyper 「バンコクの空港で6時間」虚偽投稿の日本人旅行者が謝罪、徹底検証に見るタイ入管の強い姿勢 thaich.net/news/20261219w… バンコクのスワンナプーム空港に到着してから空港を出るまでに6時間かかったとX（旧Twitter）に投稿し、波紋を広げていた日本人旅行者が2026…",
+      "tags": [
+        "旅行",
+        "SNS・ネット",
+        "国際"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "【悲報】自衛官死亡事件 長野の松本駐屯地で衛生担当の隊員が容体確認か",
+      "link": "https://alfalfalfa.com/articles/11153152.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-19T06:30:12Z",
+      "published_label": "2026/12/19 15:30",
+      "summary": "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で分かりました。病院への搬送を勧めたものの主催した元陸上自...",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "こんな可愛い女子大生が嫌がりながらハメ撮りされてる動画ほどエロいものはないよな",
+      "link": "https://www.po-kaki-to.com/archives/41585.html",
+      "source": "ポッカキット",
+      "published": "2026-12-19T06:40:00Z",
+      "published_label": "2026/12/19 15:40",
+      "summary": "中国にて、こんな可愛い女子大生が嫌がりながらハメ撮りされてる動画ほどエロいものは … 続きを読む → The post こんな可愛い女子大生が嫌がりながらハメ撮りされてる動画ほどエロいものはないよな first appeared on ポッカキット",
+      "tags": [
+        "国際",
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "TVアニメ『呪術廻戦』第4期「死滅回游 後編」2027年10月に放送へ！「来栖華」役が小清水亜美さん、「天使」役が沢城みゆきさんに決定",
+      "link": "https://news.denfaminicogamer.jp/news/261219x",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-19T06:50:09Z",
+      "published_label": "2026/12/19 15:50",
+      "summary": "「来栖華」役が小清水亜美さん、「天使」役が沢城みゆきさんに決定。PVも解禁",
+      "tags": [
+        "アニメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい ロッカー予約サイトからも1694人分",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-19T06:58:06Z",
+      "published_label": "2026/12/19 15:58",
+      "summary": "被害拡大を防ぐため同日、JRE IDによる両サービスへのログインを一時停止。えきねっとでは「合言葉」を設定してログインする方法に変更したが、18日中にJRE IDによるログインを再開した。",
+      "tags": [
+        "セキュリティ",
+        "アプリ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっとよくわかった",
+      "link": "https://www.lifehacker.jp/article/2612-spotify-wrapped-claude-analysis/",
+      "source": "ライフハッカー・ジャパン",
+      "published": "2026-12-19T07:00:00Z",
+      "published_label": "2026/12/19 16:00",
+      "summary": "3年分のLast.fmの再生履歴3万2000件超をClaude Codeに読み込ませ、Remotionと組み合わせて独自の音楽振り返り動画を作成しました。",
+      "tags": [
+        "AI",
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "LEDLENSER（レッドレンザー）／HF7R",
+      "link": "https://www.bepal.net/archives/745265",
+      "source": "BE-PAL",
+      "published": "2026-12-19T07:00:00Z",
+      "published_label": "2026/12/19 16:00",
+      "summary": "LEDLENSER（レッドレンザー）／HF7Rの詳細 別モデル「H9R」と同じ「アダプティブライトビーム」を搭載し、しかも134gと比較的軽量。頑丈なアルミニウム製ハウジングが内部のコンポーネントを保護してくれるので、ロッククライミングやトレイルランニングなど活動的な用途でも安心して使えるのも心強い。 仕様スペック 商品名 HF7R ブランド名 LEDLE…",
+      "tags": [
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "LEDLENSER（レッドレンザー）／H9R",
+      "link": "https://www.bepal.net/archives/745200",
+      "source": "BE-PAL",
+      "published": "2026-12-19T07:00:00Z",
+      "published_label": "2026/12/19 16:00",
+      "summary": "LEDLENSER（レッドレンザー）／H9Rの詳細 つねに最適な光量で点灯し、ハンズフリーで使える独自機構「アダプティブライトビーム」を搭載。もちろん、デジタルフォーカスリングによる手動での操作もできる。防塵・防水性に優れ、ライト使用中でもバッテリー充電できるのはとても安心だ。 仕様スペック 商品名 H9R ブランド名 LEDLENSER（レッドレンザー）…",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "空白になっている万世橋の案内標識",
+      "link": "https://dailyportalz.jp/koresugo/kuuhaku-annai-hyoushiki",
+      "source": "デイリーポータルZ",
+      "published": "2026-12-19T07:00:00Z",
+      "published_label": "2026/12/19 16:00",
+      "summary": "秋葉原の万世橋交差点に設置されている、国道番号を表記した案内標識の歩道側部分が、空白の状態になっていました。",
+      "tags": [
+        "話題"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "「スピリットサークル」初回放送は3時間スペシャル、1～7話を一挙オンエア 峯田大夢、阿澄佳奈らの出演も決定",
+      "link": "https://eiga.com/news/20261219/12/",
+      "source": "映画.com",
+      "published": "2026-12-19T07:00:00Z",
+      "published_label": "2026/12/19 16:00",
+      "summary": "テレビアニメ「スピリットサークル」の放送が、12月27日午後6時からTOKYO MXほかでスタートすることが決定した。初回は3時間スペシャルで、第1～7話を一挙オンエアする。第8話以降は、202...",
+      "tags": [
+        "アニメ",
+        "エンタメ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "【朗報】米中ロ首脳会談、中国が「対日同盟」を提案したが アメリカが反発して実現せず",
+      "link": "https://alfalfalfa.com/articles/11153158.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-19T07:00:49Z",
+      "published_label": "2026/12/19 16:00",
+      "summary": "日本を孤立させようとした中国が、アメリカに一蹴される…習近平が持ち出した「対日同盟」が不発に終わった「呆れた理由」 (前略) 11月19日に中国南部の広東省深圳市で開催された史上初の米中ロ首脳会談では、中国の習近平国家主席とアメリカのドナルド・トランプ大統領...",
+      "tags": [
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "同僚のアメリカ人を鎌倉へ案内、名物の生しらすカップを勧めたら「無理！目が俺を見てる！怖い！」と全力拒否…身長190cm、体重100kgの熊みたいな大男が怯えていて可愛い",
+      "link": "https://togetter.com/li/2786087",
+      "source": "Togetter",
+      "published": "2026-12-19T07:01:49Z",
+      "published_label": "2026/12/19 16:01",
+      "summary": "同僚のアメリカ人を鎌倉へ案内、名物の生しらすカップを勧めたら「無理！目が俺を見てる！怖い！」と全力拒否…身長190cm、体重100kgの熊みたいな大男が怯えていて可愛い",
+      "tags": [
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『League of Legends（LoL）』で勝敗を“事前情報だけで”AIが予測する研究。「3億試合以上」学習して正解率約61％、なんとも言えない",
+      "link": "https://automaton-media.com/articles/newsjp/20261219-486095/",
+      "source": "AUTOMATON",
+      "published": "2026-12-19T07:10:07Z",
+      "published_label": "2026/12/19 16:10",
+      "summary": "『League of Legends』の勝敗予測を、「ゲームが始まる前の事前情報」だけでAIに予測させる研究がおこなわれたという。正解率は61％ほどで、同様の研究から3％程度向上したとされている。",
+      "tags": [
+        "科学・研究",
+        "スポーツ",
+        "ゲーム"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ガジェットに「カチッと感」がほしいときは8BitDoのマイクロ・コントローラー",
+      "link": "https://www.gizmodo.jp/article/2612-8bitdo-micro-controller/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-19T07:30:00Z",
+      "published_label": "2026/12/19 16:30",
+      "summary": "重さ25グラム、フィジェット感のある8BitDo Microは、カチッとした物理的なフィードバックが特徴のミニコントローラー。キーボードの代わりになるので出番が多い。",
+      "tags": [
+        "ガジェット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【悲報】野球人口激減、一体なぜ…",
+      "link": "https://alfalfalfa.com/articles/11153162.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-19T07:30:40Z",
+      "published_label": "2026/12/19 16:30",
+      "summary": "※詳しくは下記リンクより https://news.yahoo.co.jp/pickup/6606406 日本の野球人口は全体として減少傾向が続いており、競技統括団体の登録者数は約94万人（2023年調査時点で10年前から50万人以上減）、10代の実施人口も約20年で半減しています document.write('' + '');...",
+      "tags": [
+        "スポーツ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "母の実家は築150年ぐらいでボロボロ、解体に1600万円ぐらい、母方の親族は誰もその家を管理したり継ぎたいなんて人はいない…相続放棄すればいい？→アドバイスが集まる",
+      "link": "https://togetter.com/li/2786047",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T07:33:35Z",
+      "published_label": "2026/12/19 16:33",
+      "summary": "こもり @komori330 母の実家なんですが150年？ぐらい昔に建てられた家でもうボロボロなんですけど解体に1600万円ぐらいかかるみたいです😰…母方の親族たちは自分も含めてですが結婚してない子どもいない子達ばかりでもう誰もその家を管理したり継ぎたいなんて人はいないので相続放棄というやつなんですかね🫠 2026-12-18 ...",
+      "tags": [
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『クロノ・トリガー』キャラのカプセルトイが本日12月19日から販売&再販売スタート。クロノ、マール、ルッカ、カエル、ロボ、エイラ、魔王が登場",
+      "link": "https://news.denfaminicogamer.jp/news/261219w",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-19T07:33:56Z",
+      "published_label": "2026/12/19 16:33",
+      "summary": "第1弾・第2弾で各キャラ2種類ずつ＋シークレット1種類が並び、各全15種がラインナップ",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "『劇場版 僕のヒーローアカデミア』制作決定！！原作者・堀越耕平氏が初の“製作総指揮”に",
+      "link": "https://news.denfaminicogamer.jp/news/261219z",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-19T07:48:14Z",
+      "published_label": "2026/12/19 16:48",
+      "summary": "監督は長崎健司氏、アニメーション制作はボンズが担当。堀越氏「ワン・フォー・オールが、残り火が、デクの中から完全に消えた瞬間。それをお見せできればと思います。」",
+      "tags": [
+        "アニメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい クレカ番号や銀行口座番号、パスポート番号も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T07:54:11Z",
+      "published_label": "2026/12/19 16:54",
+      "summary": "対象は、氏名26万1457件、電話番号56万6967件、majica番号25万6815件、メールアドレス12万4181件、住所2万6654件、生年月日2万4894件、銀行口座番号582件、クレジットカード番号547件、パスポート番号169件、VISAプリペイド番号1212件。 件数は重複している。クレジットカードのセキュリティコードと有効期限、パスポー...",
+      "tags": [
+        "セキュリティ",
+        "金融"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "イシイジロウ氏の新作『シブヤスクランブルストーリーズ』の「撮影直前応援クラウドファンディング」が本日12月19日にスタート。ダンカンさん、北陽・伊藤さおりさん、増田雄一さんの出演も決定",
+      "link": "https://news.denfaminicogamer.jp/news/2612192b",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-19T07:55:29Z",
+      "published_label": "2026/12/19 16:55",
+      "summary": "サイン入りのシナリオ全集や撮影の打ち入りイベント参加権などを用意。CAMPFIREで2027年1月31日まで",
+      "tags": [
+        "グラビア"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "ベストバイ2026：中年男性の美容と海外旅行対策｜柳樂光隆",
+      "link": "https://note.com/elis_ragina/n/na1997ffb1cb8",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T07:59:37Z",
+      "published_label": "2026/12/19 16:59",
+      "summary": "例年書いていないのに今年これを書こうと思ったのは買って良かったものがあるから。 中年のおじさんのベストバイなので、中年のおじさんだけ読んでください。 ▷ タカギ：ウルトラファインバブルのシャワーヘッドこれを買ってよかったということだけを書きたい記事なんです、これは。 で、おじさんにおススメです。 CMみ...",
+      "tags": [
+        "旅行"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "後藤真希「整形です、不倫しました、豊胸です、弟が犯罪者です」← こいつが人気な理由ｗｗｗ【Pickup19065334】",
+      "link": "https://alfalfalfa.com/articles/11153081.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-19T07:59:42Z",
+      "published_label": "2026/12/19 16:59",
+      "summary": "document.addEventListener(\"DOMContentLoaded\",function(){var ua=navigator.userAgent;if(/iPhone|iPod|Android.*Mobile|Windows Phone/i.test(ua)){var link=document.createElement(\"link\"…",
+      "tags": [
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
+      "link": "https://gigazine.net/news/20261219-electron-tesla-valve/",
+      "source": "Gigazine",
+      "published": "2026-12-19T08:00:00Z",
+      "published_label": "2026/12/19 17:00",
+      "summary": "発明家のニコラ・テスラが100年以上前に考案した、水などの流体を一方向に流れやすくする「テスラバルブ」を半導体上に再現することで、電子の流れを制御することにロシアの研究チームが成功しました。今回の実験結果は電子が粘性を持つ流体のように振る舞うことを裏付けるものです。続きを読む...",
+      "tags": [
+        "科学・研究",
+        "テクノロジー",
+        "国際"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【2026年最新版】東京の登山用品店おすすめ8選｜特徴や初心者向けの選び方",
+      "link": "https://www.bepal.net/archives/753641",
+      "source": "BE-PAL",
+      "published": "2026-12-19T08:00:00Z",
+      "published_label": "2026/12/19 17:00",
+      "summary": "東京の登山用品店はどう選ぶ？ 登山用品店には、大きく分けてセレクト系の登山専門店」とブランド直営店（フラッグシップストア）」の2つの形態があります。 複数ブランドを比較できる専門店とブランド直営店の違い 専門店は国内外の多様なメーカーを取り扱っているため、異なるブランドの靴やザックをその場で履き比べ・背負い比べできるのが最大のメリットです。一方、直営店は特…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "このLANケーブル、ほっっそいな！ LANが取り回ししにくい…はもう過去の話か",
+      "link": "https://www.gizmodo.jp/article/2612-ugreen-ultra-slim-lan-cable/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-19T08:00:00Z",
+      "published_label": "2026/12/19 17:00",
+      "summary": "UGREENの超絶細いLANケーブルは直径2.8mmと通常タイプの半分以下を実現し、狭いスキマにも配線しやすい。フラットタイプよりもこっちのほうがすっきりしますね",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【閲覧注意】サッカーの試合中にめちゃくちゃ怖い死に方する動画が話題に。こんなの初めて見たんだが…",
+      "link": "https://www.po-kaki-to.com/guro/41586.html",
+      "source": "ポッカキット",
+      "published": "2026-12-19T08:00:00Z",
+      "published_label": "2026/12/19 17:00",
+      "summary": "ブラジルにて、サッカーの試合中（とありましたが試合前後のようにも？）に1人の選手 … 続きを読む → The post 【閲覧注意】サッカーの試合中にめちゃくちゃ怖い死に方する動画が話題に。こんなの初めて見たんだが… first appeared on ポッカキット",
+      "tags": [
+        "スポーツ",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【4コマ漫画】悲熊「ラーメン」",
+      "link": "https://omocoro.jp/comic/591624/",
+      "source": "オモコロ",
+      "published": "2026-12-19T08:00:18Z",
+      "published_label": "2026/12/19 17:00",
+      "summary": "",
+      "tags": [
+        "グルメ"
+      ],
+      "importance": 1
+    },
+    {
+      "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい 社内のデータ分析用システムに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-19T08:02:16Z",
+      "published_label": "2026/12/19 17:02",
+      "summary": "メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。",
+      "tags": [
+        "セキュリティ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【悲報】日本、AIにより事務職が437万人余る見通し",
+      "link": "https://alfalfalfa.com/articles/11153171.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-19T08:06:11Z",
+      "published_label": "2026/12/19 17:06",
+      "summary": "事務職437万人余剰、AI人材339万人不足 人手不足より深刻な人材ミスマッチ 人工知能（AI）の普及と人口減少が進む日本では、人手不足よりも人材のミスマッチが深刻な課題となる。経済産業省の推計では、2040年に事務職が437万人余る一方で、AIやロボットの利活用を担う...",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "経済"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "『NARUTO-ナルト-』岸本斉史先生の完全描きおろし新作『NARUTO-ナルト- SHADOW RISING』2027年に連載決定！",
+      "link": "https://news.denfaminicogamer.jp/news/2612192c",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-19T08:23:04Z",
+      "published_label": "2026/12/19 17:23",
+      "summary": "『NARUTO-ナルト-』岸本斉史先生の完全描きおろし新作『NARUTO-ナルト- SHADOW RISING』2027年に連載決定！",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "全従業員遅刻という交通機関の混乱があったが『早期に自宅を出る努力義務を怠った』という方向になるらしい「唯一遅刻しなかった例外の人がいて…」",
+      "link": "https://togetter.com/li/2786115",
+      "source": "Togetter",
+      "published": "2026-12-19T08:29:07Z",
+      "published_label": "2026/12/19 17:29",
+      "summary": "全従業員遅刻という交通機関の混乱があったが『早期に自宅を出る努力義務を怠った』という方向になるらしい「唯一遅刻しなかった例外の人がいて…」",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "『うる星やつら』諸星あたるや『シティーハンター』冴羽獠などの「女好きでお調子者」「三枚目だが芯が一本通っている」という系譜、バブル崩壊以降このタイプの主人公は消えてしまった？",
+      "link": "https://togetter.com/li/2785069",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T08:29:13Z",
+      "published_label": "2026/12/19 17:29",
+      "summary": "YSH @YSH49166722 うる星やつら、諸星あたるの『女好きでお調子者、どんなひどい目に遭っても懲りないバイタリティ』や『三枚目だが芯が一本通っている』という系譜はルパン三世から来てるらしい。 シティハンターの冴羽獠もこの系譜だがバブル崩壊（1991年）以降、このタイプの主人公は消えてしまった。 2026-12-16 11:...",
+      "tags": [
+        "ゲーム",
+        "生活・社会",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "自由党「君たちも自由党ユースに入会しないか？」",
+      "link": "https://alfalfalfa.com/articles/11153172.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-19T08:30:01Z",
+      "published_label": "2026/12/19 17:30",
+      "summary": "1 — (@LP2026youth) document.write('' + ''); 関連記事 【悲報】小沢新党「自由党」爆誕✨ 【動画】「下半身晒すくらいなら生きた方がマシ」必死の救助劇で見せた女性のプライドに反響 ...",
+      "tags": [
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "アメリカ陸軍の「ミリタリー用USB-C」。ロマンなスペックです",
+      "link": "https://www.gizmodo.jp/article/2612-militarized-usb-c/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-19T08:35:00Z",
+      "published_label": "2026/12/19 17:35",
+      "summary": "米陸軍が宇宙や戦場での使用を想定した頑丈なUSB Type-C規格の策定を進行中。要求スペックにロマンあり〼。",
+      "tags": [
+        "国際",
+        "科学・研究"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【動画】ブックオフで見つけた ”ヤりたい女” と確実にセ○クスする男が見つかる、逮捕秒読みのガチ犯罪…",
+      "link": "https://www.po-kaki-to.com/archives/41587.html",
+      "source": "ポッカキット",
+      "published": "2026-12-19T08:40:00Z",
+      "published_label": "2026/12/19 17:40",
+      "summary": "今SNS上でちょいバズリしている激ヤバ動画。本屋やブックオフ、電車内などで見つけ … 続きを読む → The post 【動画】ブックオフで見つけた ”ヤりたい女” と確実にセ○クスする男が見つかる、逮捕秒読みのガチ犯罪… first appeared on ポッカキット",
+      "tags": [
+        "事件・事故",
+        "SNS・ネット",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ホットヨガを退会しようとしたら、普段はゆるふわな女性店員しかいないのにドウェイン・ジョンソンみたいな男性店員しかいなくて「どうしたら辞めない？」って激詰めされた",
+      "link": "https://togetter.com/li/2786125",
+      "source": "Togetter",
+      "published": "2026-12-19T08:56:21Z",
+      "published_label": "2026/12/19 17:56",
+      "summary": "ホットヨガを退会しようとしたら、普段はゆるふわな女性店員しかいないのにドウェイン・ジョンソンみたいな男性店員しかいなくて「どうしたら辞めない？」って激詰めされた",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "独身の人は「恋愛にはお金がかかる」と考えているせいで独身のままでいるのかもしれない",
+      "link": "https://gigazine.net/news/20261219-single-think-relationships-cost-money/",
+      "source": "Gigazine",
+      "published": "2026-12-19T09:00:00Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "「誰かと恋愛するには身だしなみを整えたり、デートで出かけるお金を出したりしなくてはいけない」と考えており、収入との兼ね合いでなかなか恋愛に踏み切れないという人もいるはず。独身者を対象にした調査では、実際に「恋愛にはお金がかかる」と考えている人ほど、恋愛関係を始める準備が不十分だと感じていることが示されました。続きを読む...",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "追い込まなくても体は変わる。運動初心者が挫折しない12のコツ",
+      "link": "https://www.lifehacker.jp/article/2611-dont-overthink-these-things-when-youre-getting-into-fit-oya/",
+      "source": "ライフハッカー・ジャパン",
+      "published": "2026-12-19T09:00:00Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "「ジムで何から始めればいいかわからない」とお悩みの方へ。筋トレの回数やフォーム、特定の器具など、初心者が過剰に気にしがちな12のポイントを徹底解説。情報に振り回されず、無理なく効率的にトレーニングを継続するためのコツを分かりやすく紹介します。",
+      "tags": [
+        "健康"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "100頭のゾウが闊歩する、古都キャンディの夏の大祭、エサラ・ペラヘラ",
+      "link": "https://www.bepal.net/archives/748247",
+      "source": "BE-PAL",
+      "published": "2026-12-19T09:00:00Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "スリランカ最大の祭、キャンディ・エサラ・ペラヘラ スリランカの旅の終盤の数日間を、キャンディでの連泊に充てていたのには、理由がありました。キャンディで毎年7〜8月頃に催される夏の大祭、エサラ・ペラヘラをじっくり見物したいと考えていたからです。 約2週間にわたって催されるエサラ・ペラヘラのうち、中盤からクライマックスにかけての10日間は、毎晩、最大で100頭…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "天問2号 カモオアレワ",
+      "link": "https://wired.jp/article/tianwen-2-collects-sample-from-earths-quasi-moon-kamooalewa/",
+      "source": "WIRED Japan",
+      "published": "2026-12-19T09:00:00Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "中国の探査機「天問2号」が12月5日、地球の準衛星「カモオアレワ」で試料を採取した。日本と米国に続く3カ国目の成果で、中国国家航天局は採取を実施した天体として最小だとしている。この小さな天体は、本当に月のかけらなのだろうか。",
+      "tags": [
+        "国際",
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "家でも外でも着けっぱなし。2種類のPOLARTECを使った指なしグローブ",
+      "link": "https://www.gizmodo.jp/article/polartec_fingerless-gloves/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-19T09:00:00Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "香川県東かがわ市のhandson gripが手がける、税込7,700円のハーフフィンガーグローブをレビュー。2種類のPOLARTEC素材を使い分け、デスクワークでも蒸れにくい着用感を実現している。",
+      "tags": [
+        "読書",
+        "グルメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "塩味のカップラーメンにインスタントみそ汁を入れると美味い（傑作選）",
+      "link": "https://dailyportalz.jp/kiji/make_cupmen_with_misoshiru",
+      "source": "デイリーポータルZ",
+      "published": "2026-12-19T09:00:00Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "塩味のカップラーメンにインスタントみそ汁を入れると美味いことを発見したのでお伝えします。",
+      "tags": [
+        "グルメ",
+        "科学・研究"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【入場特典リスト 12月最新版】「映画ちいかわ」ついに新アイテム登場 「ゴジラ－0.0」「ビリーと魔法のはじまり」も新特典",
+      "link": "https://eiga.com/news/20261219/13/",
+      "source": "映画.com",
+      "published": "2026-12-19T09:00:00Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "コラム「アニメ入場特典リスト」では、アニメ、2.5次元作品、特撮、漫画原作の作品を中心に今後配布される主な入場特典（入場者特典、入場者プレゼント、来場者特典）を紹介する。今週末は、大ヒット公開中...",
+      "tags": [
+        "エンタメ",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【魔女占い】12月20日 各星座の運勢は？",
+      "link": "https://www.lmaga.jp/news/2026/12/1130488/",
+      "source": "Lmaga.jp",
+      "published": "2026-12-19T09:00:00Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "アメリカで魔女学を修め、当時の全米魔女協会より魔女名「Darkmoon」を受けた日本人初の魔女、カメリア・マキが毎日を占星術で占います。 12月20日にラッキーなのは、おうし座、おとめ座。用心すべき星座は、しし座、さそり […] The post 【魔女占い】12月20日 各星座の運勢は？ first appeared on Lmaga.jp.",
+      "tags": [
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【悲報】中学生はねて死亡させた71歳(アクセルとブレーキ踏み間違え) に猶予付き判決 父親「納得しない」",
+      "link": "https://alfalfalfa.com/articles/11153173.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-19T09:00:03Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "事故があった現場=2026年1月6日午後3時6分、大阪府東大阪市、朝日放送テレビヘリから 大阪府東大阪市にあるコンビニエンスストアの敷地内で男子中学生を車ではねて死亡させたとして、自動車運転死傷処罰法違反（過失運転致死）の罪に問われた無職、坂口清隆被告（71）=...",
+      "tags": [
+        "事件・事故",
+        "規制・法律",
+        "災害",
+        "自動車"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "自分の「ゲーマータイプ」が分かる無料診断がリニューアル。ゲーム記録アプリ「PlayNavi」に登録すれば、同じタイプの人が集まる部屋で“次の1本”も探せる",
+      "link": "https://news.denfaminicogamer.jp/news/261219h",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-19T09:00:06Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "ゲーム記録アプリ「PlayNavi」に登録すれば、同じタイプの人が集まる部屋で“次の1本”も探せる。PS・Xboxとの連携にも対応",
+      "tags": [
+        "医療・薬",
+        "アプリ",
+        "ゲームハード"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ジグソーパズルの1ピースだけ引いて「何の絵」か当てる推理バトル！",
+      "link": "https://omocoro.jp/video/602420/",
+      "source": "オモコロ",
+      "published": "2026-12-19T09:00:14Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "",
+      "tags": [
+        "話題"
+      ],
+      "importance": 1
+    },
+    {
+      "title": "『超かぐや姫！』かぐや復活ライブの“1週間前”を描くボイスドラマがYouTubeで配信スタート。なんか激ヤバおかしいシナリオを突如供給、山下監督らが書き下ろしたボイスドラマ自体は“全6回”を予定",
+      "link": "https://news.denfaminicogamer.jp/news/261219b",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-19T09:00:32Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "山下監督らが書き下ろしたボイスドラマは全6回（←？）を予定。第1回は「ヤチヨボディ」を巡る舞台裏が描かれている。……実質の新作では？",
+      "tags": [
+        "SNS・ネット",
+        "エンタメ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "TVアニメ『ごきげんよう、一局いかが？』2027年放送へ、原作はきららキャラット連載の“麻雀マンガ”。花岩香奈さん、船戸ゆり絵さんの出演が決定",
+      "link": "https://news.denfaminicogamer.jp/news/261219s",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-19T09:00:42Z",
+      "published_label": "2026/12/19 18:00",
+      "summary": "「麻雀」を通じてゆるくかわいい日常を描く学園麻雀コメディ。キャッチコピーは「打てば芍薬、ツモれば牡丹、和了る姿は百合の花」",
+      "tags": [
+        "アニメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も",
+      "link": "https://automaton-media.com/articles/newsjp/20261219-486107/",
+      "source": "AUTOMATON",
+      "published": "2026-12-19T09:02:20Z",
+      "published_label": "2026/12/19 18:02",
+      "summary": "『Noita』にて2020年の正式リリース時より存在していた暗号が、ついに解読されたとして話題になっている。",
+      "tags": [
+        "新作ゲーム",
+        "話題",
+        "アプリ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-19T09:13:57Z",
+      "published_label": "2026/12/19 18:13",
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "tags": [
+        "AI",
+        "アプリ",
+        "グラビア"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら大失敗←イタリアにはそれに近い料理がちゃんといくつもある",
+      "link": "https://togetter.com/li/2786110",
+      "source": "Togetter",
+      "published": "2026-12-19T09:18:41Z",
+      "published_label": "2026/12/19 18:18",
+      "summary": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら大失敗←イタリアにはそれに近い料理がちゃんといくつもある",
+      "tags": [
+        "グルメ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "ChatGPTがパソコン操作する新UI「Skydive」がWindowsに対応",
+      "link": "https://www.watch.impress.co.jp/docs/news/2166314.html",
+      "source": "Impress Watch",
+      "published": "2026-12-19T09:30:00Z",
+      "published_label": "2026/12/19 18:30",
+      "summary": "OpenAIは、音声でコンピューターを操作できる新インターフェース「Skydive」をWindowsのChatGPTデスクトップアプリで提供開始した。15日にMac版のアプリを発表していたが、Windowsでも利用可能となった。",
+      "tags": [
+        "AI",
+        "アプリ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "【朗報】中国、台湾統一後も現行の政党・選挙制度は維持され、私有財産や信仰自由も保障されると主張！←やったぜ？🥴",
+      "link": "https://alfalfalfa.com/articles/11153222.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-19T09:30:07Z",
+      "published_label": "2026/12/19 18:30",
+      "summary": "1 — (@stormmedia_jp) View post on imgur.com document.write('' + ''); 関連記事 【悲報】GTA6、台湾国旗を出してしまい中国人がキレる 中国人「日本人は、なんで中国はそんなに嫌いなのに、台湾...",
+      "tags": [
+        "政治",
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "イシイジロウ氏の新作『シブヤスクランブルストーリーズ』が“完全新作ゲーム開発クラウドファンディング”の累計支援額で国内第1位に",
+      "link": "https://news.denfaminicogamer.jp/news/2612192f",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-19T09:34:04Z",
+      "published_label": "2026/12/19 18:34",
+      "summary": "総額は1億3725万9883円に到達。本日スタートした撮影直前のクラファンでは、自分の声が本編で流れる「BGMコーラス参加権」などのリワードも",
+      "tags": [
+        "新作ゲーム",
+        "テクノロジー",
+        "グラビア"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "『置き配盗難は原則補償の対象外』国土交通省が明確化→「置き配なしで再配達地獄くる」「置き配のリスクは客が了承してるだろ」「不在だから置き配にするのに」多方面からの声",
+      "link": "https://togetter.com/li/2786142",
+      "source": "Togetter",
+      "published": "2026-12-19T09:42:28Z",
+      "published_label": "2026/12/19 18:42",
+      "summary": "『置き配盗難は原則補償の対象外』国土交通省が明確化→「置き配なしで再配達地獄くる」「置き配のリスクは客が了承してるだろ」「不在だから置き配にするのに」多方面からの声",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱ポイント特定」など、プレイヤーの行動分析に活用",
+      "link": "https://automaton-media.com/articles/newsjp/20261219-486120/",
+      "source": "AUTOMATON",
+      "published": "2026-12-19T09:44:42Z",
+      "published_label": "2026/12/19 18:44",
+      "summary": "海外のとあるゲーム開発者が、体験版に実績を導入したことでプレイ状況を分析でき、ゲーム改善に役立ったと報告。注目を集めている。",
+      "tags": [
+        "話題",
+        "ゲーム",
+        "テクノロジー"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-19T09:56:09Z",
+      "published_label": "2026/12/19 18:56",
+      "summary": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。",
+      "tags": [
+        "セキュリティ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "【放送事故】プロ野球選手のお母さん、服装が明らかに一般人のものじゃないwwwwww【Pickup19065331】",
+      "link": "https://alfalfalfa.com/articles/11153080.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-19T09:59:56Z",
+      "published_label": "2026/12/19 18:59",
+      "summary": "document.addEventListener(\"DOMContentLoaded\",function(){var ua=navigator.userAgent;if(/iPhone|iPod|Android.*Mobile|Windows Phone/i.test(ua)){var link=document.createElement(\"link\"…",
+      "tags": [
+        "スポーツ",
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "無料でやることリストを管理できる「OpenTodo」、iOS・AndroidアプリやWindows・macOS・LinuxのPWAに対応しオフライン起動・複数ユーザー同期・セルフホスト可能",
+      "link": "https://gigazine.net/news/20261219-opentodo/",
+      "source": "Gigazine",
+      "published": "2026-12-19T10:00:00Z",
+      "published_label": "2026/12/19 19:00",
+      "summary": "スマートフォンとPCの間でやることリストを同期する際、外部サービスへデータを預け続ける必要があったり、通信が不安定な場所では操作が遅れたりします。そこで、iOS・AndroidアプリやWindows・macOS・Linuxのブラウザからアプリのように使えるPWAに対応しつつオフライン起動や複数ユーザーでの同期も備え、自分のサーバーで運用できるセルフホスト型…",
+      "tags": [
+        "アプリ",
+        "テクノロジー",
+        "読書",
+        "グルメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "小学2年生、ランドセルをモンベルの「わんパック」に買い替えました",
+      "link": "https://www.bepal.net/archives/760301",
+      "source": "BE-PAL",
+      "published": "2026-12-19T10:00:00Z",
+      "published_label": "2026/12/19 19:00",
+      "summary": "6年間使うはずだったランドセルを買い替えた理由 「日本の小学生のほとんどが背負っている」と言っても過言ではないランドセル。 かつては牛革やコードバン（馬革）などの革素材が主流でしたが、近年ではまるで革素材のような質感の、より軽量で丈夫な素材のものが増えています。また、色も王道の黒と赤をはじめ、最近ではラベンダーや水色、おしゃれなくすみカラー、さらには白、バ…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
     }
   ]
 }
