@@ -1,55 +1,54 @@
 {
-  "generated_at": "2026-12-19T04:50:03.722846Z",
-  "generated_label": "2026/12/19 13:50",
+  "generated_at": "2026-12-19T06:02:16.158863Z",
+  "generated_label": "2026/12/19 15:02",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 44,
+    "アウトドア": 40,
     "RVパーク": 39,
     "SNS・ネット": 39,
-    "アウトドア": 39,
+    "アニメ": 31,
     "エンタメ": 31,
-    "生活・社会": 30,
-    "アニメ": 26,
-    "テクノロジー": 26,
+    "生活・社会": 29,
+    "グルメ": 22,
+    "ゲーム": 22,
+    "テクノロジー": 22,
     "Web更新": 21,
-    "ガジェット": 21,
+    "アプリ": 21,
     "グラビア": 21,
-    "グルメ": 21,
-    "アプリ": 20,
-    "ゲーム": 18,
+    "ガジェット": 20,
     "リリース": 18,
-    "国際": 18,
     "話題": 18,
     "メディア": 17,
     "事件・事故": 17,
     "読書": 17,
-    "AI": 15,
+    "国際": 16,
     "キャンピングカー": 15,
-    "政治": 14,
+    "政治": 15,
+    "AI": 14,
     "ポータブル電源": 13,
     "防災・避難": 10,
     "科学・研究": 9,
-    "経済": 9,
     "災害": 8,
     "防災": 8,
-    "金融": 7,
-    "新作ゲーム": 6,
+    "経済": 7,
+    "スポーツ": 6,
     "芸能": 6,
-    "スポーツ": 5,
-    "セキュリティ": 5,
+    "金融": 6,
+    "新作ゲーム": 5,
     "ビジネス": 4,
-    "プログラミング": 4,
-    "自動車": 4,
     "車中泊DIY": 4,
-    "医療・薬": 3,
+    "セキュリティ": 3,
+    "プログラミング": 3,
     "旅行": 3,
+    "自動車": 3,
     "規制・法律": 3,
     "軽バン・ミニバン": 3,
     "ゲームハード": 2,
     "健康": 2,
+    "医療・薬": 2,
     "IT": 1,
     "お笑い": 1,
-    "その他": 1,
     "イベント": 1,
     "インタビュー": 1,
     "ゲームイベント": 1,
@@ -58,29 +57,29 @@
     "評論": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 40,
+    "alfalfalfa.com": 44,
     "はてなブックマーク": 29,
     "電ファミニコゲーマー": 24,
     "Web監視": 21,
-    "Gizmodo Japan": 18,
-    "ライフハッカー・ジャパン": 18,
-    "映画.com": 16,
+    "ライフハッカー・ジャパン": 20,
+    "映画.com": 17,
+    "Gizmodo Japan": 16,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "ポッカキット": 10,
+    "AUTOMATON": 9,
     "Gigazine": 9,
     "PC Watch": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "AUTOMATON": 8,
-    "Impress Watch": 7,
-    "Lmaga.jp": 7,
-    "ケータイ Watch": 7,
     "BE-PAL": 6,
-    "Togetter": 6,
-    "ITmedia NEWS": 5,
-    "窓の杜": 5,
-    "WIRED Japan": 3,
+    "Lmaga.jp": 6,
+    "ケータイ Watch": 6,
+    "Impress Watch": 5,
+    "Togetter": 5,
+    "ITmedia NEWS": 4,
+    "WIRED Japan": 4,
+    "窓の杜": 4,
     "デイリーポータルZ": 3,
     "SOTOBIRA キャンピングカー": 2,
     "オモコロ": 2,
@@ -90,10 +89,10 @@
   },
   "importance_counts": {
     "1": 5,
-    "2": 74,
-    "3": 161,
-    "4": 34,
-    "5": 26
+    "2": 73,
+    "3": 165,
+    "4": 30,
+    "5": 27
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -150,13 +149,17 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-12-04": 1,
-    "2026-12-18": 69,
-    "2026-12-19": 168
+    "2026-12-18": 58,
+    "2026-12-19": 179
   },
   "top_tags": [
     {
       "tag": "車中泊",
       "count": 44
+    },
+    {
+      "tag": "アウトドア",
+      "count": 40
     },
     {
       "tag": "RVパーク",
@@ -167,8 +170,8 @@
       "count": 39
     },
     {
-      "tag": "アウトドア",
-      "count": 39
+      "tag": "アニメ",
+      "count": 31
     },
     {
       "tag": "エンタメ",
@@ -176,21 +179,17 @@
     },
     {
       "tag": "生活・社会",
-      "count": 30
+      "count": 29
     },
     {
-      "tag": "アニメ",
-      "count": 26
-    },
-    {
-      "tag": "テクノロジー",
-      "count": 26
+      "tag": "グルメ",
+      "count": 22
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 40
+      "count": 44
     },
     {
       "source": "はてなブックマーク",
@@ -205,15 +204,15 @@
       "count": 21
     },
     {
-      "source": "Gizmodo Japan",
-      "count": 18
-    },
-    {
       "source": "ライフハッカー・ジャパン",
-      "count": 18
+      "count": 20
     },
     {
       "source": "映画.com",
+      "count": 17
+    },
+    {
+      "source": "Gizmodo Japan",
       "count": 16
     },
     {
@@ -223,6 +222,16 @@
   ],
   "recent_high_importance": [
     {
+      "title": "TVアニメ『ワールドトリガー1stシーズン』2027年10月より放送へ！原作第1話からボーダー入隊編、大規模侵攻編、B級ランク戦開始編を「完全新作」でアニメ化",
+      "link": "https://news.denfaminicogamer.jp/news/261219t",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/19 14:09",
+      "importance": 4,
+      "tags": [
+        "アニメ"
+      ]
+    },
+    {
       "title": "『テニスの王子様』シリーズの原作・アニメ・ミュージカル合同イベント開催決定！ 「TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-7」が2027年7月17日～19日に開催",
       "link": "https://news.denfaminicogamer.jp/news/261219r",
       "source": "電ファミニコゲーマー",
@@ -230,6 +239,18 @@
       "importance": 5,
       "tags": [
         "アニメ"
+      ]
+    },
+    {
+      "title": "TVアニメ『ふつうの軽音部』ティザーPV｜2027年7月放送開始！",
+      "link": "https://www.youtube.com/watch?v=P2zPUk692KQ",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/19 13:31",
+      "importance": 5,
+      "tags": [
+        "アニメ",
+        "ゲーム",
+        "生活・社会"
       ]
     },
     {
@@ -310,26 +331,6 @@
       "tags": [
         "新作ゲーム",
         "SNS・ネット"
-      ]
-    },
-    {
-      "title": "TVアニメ『ふつうの軽音部』ベーシスト・幸山厘役は豊崎愛生さんに決定！初のアニメ映像となるティザーPVも公開",
-      "link": "https://news.denfaminicogamer.jp/news/261219p",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/19 12:57",
-      "importance": 5,
-      "tags": [
-        "アニメ"
-      ]
-    },
-    {
-      "title": "TVアニメ『カグラバチ』2027年4月3日放送スタート！追加キャストとして諏訪部順一さんが「双城厳一」役で出演決定",
-      "link": "https://news.denfaminicogamer.jp/news/261219m",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/19 12:14",
-      "importance": 4,
-      "tags": [
-        "アニメ"
       ]
     }
   ],
@@ -58254,12 +58255,245 @@
         "写真改ざん",
         "不祥事"
       ]
+    },
+    "https://www.po-kaki-to.com/archives/41583.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "伝統衣装",
+        "ヒジャブ",
+        "海外",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153144.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "暴力団員",
+        "ETC",
+        "高松地裁",
+        "NEXCO西日本",
+        "裁判"
+      ]
+    },
+    "https://www.youtube.com/watch?v=P2zPUk692KQ": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ふつうの軽音部",
+        "TVアニメ",
+        "ティザーPV",
+        "2027年7月放送開始"
+      ]
+    },
+    "https://eiga.com/news/20261219/9/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ヱヴァンゲリヲン新劇場版",
+        "Netflix",
+        "世界配信",
+        "アニメ映画"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2166253.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "ファミリーマート",
+        "不正アクセス",
+        "情報漏えい",
+        "ネットワークプリント",
+        "セキュリティ"
+      ]
+    },
+    "https://www.4gamer.net/games/068/G106853/20261218049/": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "UNIZONE City Race",
+        "3D都市モデル",
+        "国土交通省",
+        "御前崎市",
+        "レースゲーム"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/19/2000004163/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "OM SYSTEM",
+        "PEN",
+        "カメラ",
+        "ファインダー",
+        "ITmedia NEWS"
+      ]
+    },
+    "https://gigazine.net/news/20261219-apple-us-judge-cut-patent-verdict-2/": {
+      "category": "規制・法律",
+      "importance": 3,
+      "keywords": [
+        "Apple",
+        "特許",
+        "訴訟",
+        "損害賠償"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261219m": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "カグラバチ",
+        "TVアニメ",
+        "諏訪部順一",
+        "双城厳一",
+        "ジャンプ"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261219t": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ワールドトリガー",
+        "アニメ",
+        "東映アニメーション",
+        "REBOOTプロジェクト"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261219a": {
+      "category": "インディーゲーム",
+      "importance": 2,
+      "keywords": [
+        "勇者パーティはぜんめつしました。",
+        "サントラ",
+        "ディスクユニオン",
+        "二宮裕司",
+        "RPG"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2166299.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "ChatGPT",
+        "GPT-Live-1.2",
+        "OpenAI",
+        "音声モデル",
+        "全二重"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2166279.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "ChatGPT",
+        "GPT-Live-1.2",
+        "OpenAI",
+        "音声モデル",
+        "全二重"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261219q": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ラスボス少女アカリ",
+        "TVアニメ化",
+        "ジャンプTOON",
+        "青山吉能"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261219c": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "007 ファーストライト",
+        "続編",
+        "IO Interactive",
+        "ジェームズ・ボンド",
+        "ゲーム開発"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/series/itsmo/2164568.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Xiaomi Smart Band 10 Pro",
+        "スマートバンド",
+        "GPS",
+        "ガジェット",
+        "散歩ルート"
+      ]
+    },
+    "https://gigazine.net/news/20261219-what-happened-to-silicon-valley/": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "ティム・オライリー",
+        "シリコンバレー",
+        "価値創造",
+        "価値抽出",
+        "経済学"
+      ]
+    },
+    "https://htnmiki.hatenablog.com/entry/2026/12/18/213957": {
+      "category": "生活・社会",
+      "importance": 2,
+      "keywords": [
+        "買ってよかったもの",
+        "生活感",
+        "ブログ",
+        "買い物"
+      ]
+    },
+    "https://www.chunichi.co.jp/article/1355344": {
+      "category": "事件・事故",
+      "importance": 4,
+      "keywords": [
+        "陸上自衛隊",
+        "3等陸尉死亡",
+        "傷害事件",
+        "誓約書",
+        "弘前駐屯地"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/topic/watchplus/2165985.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "音声操作",
+        "アプリ",
+        "デバイス",
+        "スマートフォン"
+      ]
+    },
+    "https://www.gizmodo.jp/article/silent-speech-ai-gadgets/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "サイレントスピーチ",
+        "AI",
+        "ガジェット",
+        "音声認識"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1132482/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "モロゾフ",
+        "チーズケーキ",
+        "クリスマス",
+        "限定商品"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 車中泊 で、全体の約15%を占めています。",
-    "RVパーク 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 60 件で、全体の約20%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約13%を占めています。"
+    "アウトドア 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 57 件で、全体の約19%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約15%を占めています。"
   ]
 }
