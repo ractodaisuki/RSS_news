@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-19T11:16:18.218277Z",
-  "generated_label": "2026/12/19 20:16",
+  "generated_at": "2026-12-19T11:48:49.611594Z",
+  "generated_label": "2026/12/19 20:48",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 44,
     "アウトドア": 43,
     "RVパーク": 39,
+    "SNS・ネット": 28,
     "エンタメ": 27,
-    "生活・社会": 27,
-    "SNS・ネット": 26,
+    "テクノロジー": 27,
+    "生活・社会": 26,
     "アニメ": 25,
-    "アプリ": 25,
-    "テクノロジー": 25,
+    "アプリ": 24,
     "グルメ": 24,
     "Web更新": 21,
-    "ガジェット": 21,
     "グラビア": 21,
     "ゲーム": 21,
+    "ガジェット": 20,
     "話題": 19,
     "リリース": 18,
     "メディア": 17,
     "事件・事故": 17,
-    "政治": 16,
+    "政治": 17,
     "キャンピングカー": 15,
-    "国際": 15,
+    "国際": 14,
     "読書": 14,
     "AI": 13,
     "ポータブル電源": 13,
     "科学・研究": 13,
     "災害": 10,
+    "経済": 10,
     "防災・避難": 10,
-    "スポーツ": 9,
-    "経済": 9,
+    "スポーツ": 8,
     "防災": 8,
     "セキュリティ": 7,
-    "金融": 6,
-    "新作ゲーム": 5,
+    "金融": 7,
+    "新作ゲーム": 6,
     "旅行": 5,
     "自動車": 5,
     "規制・法律": 5,
     "車中泊DIY": 5,
-    "ゲームハード": 4,
-    "健康": 4,
+    "ゲームハード": 3,
     "ビジネス": 3,
+    "プログラミング": 3,
+    "健康": 3,
     "医療・薬": 3,
     "軽バン・ミニバン": 3,
-    "プログラミング": 2,
     "お笑い": 1,
     "イベント": 1,
     "インタビュー": 1,
@@ -59,7 +59,7 @@
     "はてなブックマーク": 28,
     "電ファミニコゲーマー": 25,
     "Web監視": 21,
-    "Gizmodo Japan": 16,
+    "Gizmodo Japan": 17,
     "ライフハッカー・ジャパン": 16,
     "映画.com": 15,
     "SOTOBIRA RVパーク": 12,
@@ -67,13 +67,13 @@
     "AUTOMATON": 10,
     "BE-PAL": 10,
     "ポッカキット": 10,
-    "PC Watch": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
     "ITmedia NEWS": 8,
+    "Togetter": 8,
     "Gigazine": 7,
+    "PC Watch": 6,
     "Qiita": 6,
-    "Togetter": 6,
     "Impress Watch": 5,
     "Lmaga.jp": 5,
     "WIRED Japan": 5,
@@ -87,10 +87,10 @@
   },
   "importance_counts": {
     "1": 5,
-    "2": 68,
-    "3": 166,
+    "2": 71,
+    "3": 160,
     "4": 35,
-    "5": 26
+    "5": 29
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -164,23 +164,23 @@
       "count": 39
     },
     {
+      "tag": "SNS・ネット",
+      "count": 28
+    },
+    {
       "tag": "エンタメ",
       "count": 27
     },
     {
-      "tag": "生活・社会",
+      "tag": "テクノロジー",
       "count": 27
     },
     {
-      "tag": "SNS・ネット",
+      "tag": "生活・社会",
       "count": 26
     },
     {
       "tag": "アニメ",
-      "count": 25
-    },
-    {
-      "tag": "アプリ",
       "count": 25
     }
   ],
@@ -203,7 +203,7 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 16
+      "count": 17
     },
     {
       "source": "ライフハッカー・ジャパン",
@@ -228,6 +228,16 @@
       "tags": [
         "アニメ",
         "エンタメ"
+      ]
+    },
+    {
+      "title": "『ブルアカ』新生徒「マミ」（CV：宮松芽叶）と「イクミ」（CV：山根綺）が12月23日に登場。ニコ（CV：浅見春那）とナグサ（CV：佐倉薫）のASMRも発売決定",
+      "link": "https://news.denfaminicogamer.jp/news/2612192e",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/19 19:31",
+      "importance": 5,
+      "tags": [
+        "新作ゲーム"
       ]
     },
     {
@@ -311,24 +321,13 @@
       ]
     },
     {
-      "title": "『NARUTO-ナルト-』岸本斉史先生の完全描きおろし新作『NARUTO-ナルト- SHADOW RISING』2027年に連載決定！",
-      "link": "https://news.denfaminicogamer.jp/news/2612192c",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/19 17:23",
-      "importance": 4,
+      "title": "安保3文書決定翌日、国会前に5万人 政治に抗議、全国各地でデモ：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVDM2H77VDMUTIL00BM.html",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/19 17:56",
+      "importance": 5,
       "tags": [
-        "ゲーム"
-      ]
-    },
-    {
-      "title": "【悲報】日本、AIにより事務職が437万人余る見通し",
-      "link": "https://alfalfalfa.com/articles/11153171.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/19 17:06",
-      "importance": 4,
-      "tags": [
-        "AI",
-        "テクノロジー",
+        "政治",
         "経済"
       ]
     }
@@ -58766,12 +58765,225 @@
         "イクミ",
         "ゲーム"
       ]
+    },
+    "https://www.po-kaki-to.com/guro/41589.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "テロリスト",
+        "コンゴ",
+        "武装集団",
+        "事件",
+        "海外"
+      ]
+    },
+    "https://exawizards.com/column/ai-trend/news-12-19-2026/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "プログラミング言語",
+        "AI"
+      ]
+    },
+    "https://www.asahi.com/articles/ASVDM2H77VDMUTIL00BM.html": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "安保3文書",
+        "防衛費",
+        "デモ",
+        "国会前",
+        "閣議決定"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261219z": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "僕のヒーローアカデミア",
+        "劇場版",
+        "堀越耕平",
+        "長崎健司",
+        "ボンズ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153009.html": {
+      "category": "規制・法律",
+      "importance": 4,
+      "keywords": [
+        "受信料",
+        "英国政府",
+        "BBC",
+        "一律課税",
+        "新制度"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153003.html": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "事務職",
+        "人手不足",
+        "AI",
+        "経済産業省",
+        "Z世代"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612192b": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "イシイジロウ",
+        "シブヤスクランブルストーリーズ",
+        "クラウドファンディング",
+        "新作ゲーム"
+      ]
+    },
+    "https://togetter.com/li/2785978": {
+      "category": "グルメ",
+      "importance": 3,
+      "keywords": [
+        "シャトレーゼ",
+        "マルゲリータ",
+        "アレルギー",
+        "リニューアル",
+        "食品"
+      ]
+    },
+    "https://www.afpbb.com/articles/-/3668195": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "トランプ氏",
+        "共和党",
+        "拒否権",
+        "エプスタイン・ファイル",
+        "米国政治"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/19/2000004204/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "majica",
+        "不正アクセス",
+        "個人情報漏えい",
+        "ドン・キホーテ",
+        "電子マネー"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/19/2000004205/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "ノジマ",
+        "情報漏えい",
+        "不正アクセス",
+        "個人情報",
+        "セキュリティ"
+      ]
+    },
+    "https://qiita.com/itou_ta/items/73582b5e2e49c3943650?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Claude Code",
+        "新人エンジニア",
+        "システム開発",
+        "AI開発"
+      ]
+    },
+    "https://www.bepal.net/archives/748247": {
+      "category": "旅行",
+      "importance": 3,
+      "keywords": [
+        "スリランカ",
+        "キャンディ",
+        "エサラ・ペラヘラ",
+        "祭り",
+        "アウトドア"
+      ]
+    },
+    "https://note.com/legit_mimosa3161/n/n86d41316bf6e": {
+      "category": "生活・社会",
+      "importance": 2,
+      "keywords": [
+        "ベストバイ",
+        "買い物",
+        "生活",
+        "消費"
+      ]
+    },
+    "https://qiita.com/k4nd4/items/06b9a2149c3b5dce1318?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "テスタビリティ",
+        "プログラミング",
+        "テスト"
+      ]
+    },
+    "https://www.bepal.net/archives/745200": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "LEDLENSER",
+        "H9R",
+        "ヘッドライト",
+        "アウトドア",
+        "防災"
+      ]
+    },
+    "https://www.j-cast.com/trend/2026/12/19519944.html": {
+      "category": "自動車",
+      "importance": 3,
+      "keywords": [
+        "アウディR8",
+        "ホンダS2000",
+        "マテル",
+        "ブリックショップ",
+        "組み立て玩具"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612businessinsider_soft-hot-water-foot-shoes/": {
+      "category": "健康",
+      "importance": 2,
+      "keywords": [
+        "足湯",
+        "ルームシューズ",
+        "やわらか湯たんぽ",
+        "防寒",
+        "ライフハッカー"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1129138/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "あべのハルカス近鉄本店",
+        "手土産スイーツ",
+        "大阪",
+        "グルメ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153162.html": {
+      "category": "スポーツ",
+      "importance": 3,
+      "keywords": [
+        "野球人口",
+        "競技人口減少",
+        "スポーツ",
+        "少子化"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 車中泊 で、全体の約15%を占めています。",
     "アウトドア 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 61 件で、全体の約20%です。",
+    "重要度4以上の記事は 64 件で、全体の約21%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約12%を占めています。"
   ]
 }
