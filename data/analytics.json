@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-20T04:39:28.423004Z",
-  "generated_label": "2026/12/20 13:39",
+  "generated_at": "2026-12-20T06:01:20.490222Z",
+  "generated_label": "2026/12/20 15:01",
   "total_articles": 300,
   "tag_counts": {
-    "アウトドア": 43,
     "車中泊": 43,
+    "アウトドア": 42,
     "RVパーク": 39,
-    "話題": 36,
-    "テクノロジー": 35,
-    "アニメ": 25,
+    "テクノロジー": 37,
+    "話題": 35,
+    "アニメ": 31,
+    "エンタメ": 24,
+    "ゲーム": 23,
     "国際": 23,
-    "政治": 23,
+    "SNS・ネット": 22,
     "Web更新": 22,
-    "エンタメ": 22,
-    "SNS・ネット": 21,
-    "グラビア": 21,
-    "ゲーム": 21,
-    "生活・社会": 21,
-    "アプリ": 20,
-    "グルメ": 20,
+    "グラビア": 22,
+    "政治": 22,
+    "生活・社会": 20,
     "読書": 20,
+    "アプリ": 19,
+    "グルメ": 19,
     "リリース": 18,
     "科学・研究": 18,
     "メディア": 17,
-    "事件・事故": 16,
     "AI": 15,
-    "経済": 15,
     "キャンピングカー": 14,
+    "事件・事故": 14,
+    "経済": 14,
     "ポータブル電源": 13,
+    "災害": 10,
+    "金融": 10,
     "防災・避難": 10,
-    "災害": 9,
-    "金融": 9,
-    "スポーツ": 8,
     "防災": 8,
     "旅行": 7,
     "規制・法律": 7,
     "ガジェット": 6,
-    "セキュリティ": 6,
+    "スポーツ": 6,
     "健康": 6,
+    "セキュリティ": 5,
     "医療・薬": 5,
+    "新作ゲーム": 5,
     "ゲームハード": 4,
     "ビジネス": 4,
-    "プログラミング": 4,
-    "新作ゲーム": 4,
     "車中泊DIY": 4,
     "自動車": 3,
     "芸能": 3,
     "軽バン・ミニバン": 3,
+    "プログラミング": 2,
     "Web開発": 1,
     "イベント": 1,
     "エッセイ": 1,
@@ -57,39 +57,39 @@
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 31,
+    "はてなブックマーク": 30,
+    "電ファミニコゲーマー": 28,
     "Web監視": 22,
-    "電ファミニコゲーマー": 21,
     "Gizmodo Japan": 20,
     "ライフハッカー・ジャパン": 16,
-    "映画.com": 14,
+    "映画.com": 15,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "ポッカキット": 10,
-    "BE-PAL": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
     "AUTOMATON": 8,
+    "BE-PAL": 8,
     "Gigazine": 8,
-    "ITmedia NEWS": 8,
-    "Qiita": 7,
     "Togetter": 7,
+    "ITmedia NEWS": 6,
     "Lmaga.jp": 6,
+    "Qiita": 5,
     "WIRED Japan": 4,
     "Impress Watch": 3,
     "オモコロ": 3,
-    "デイリーポータルZ": 3,
-    "窓の杜": 3,
     "SOTOBIRA キャンピングカー": 2,
+    "デイリーポータルZ": 2,
+    "窓の杜": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
     "PC Watch": 1
   },
   "importance_counts": {
     "1": 5,
-    "2": 65,
-    "3": 162,
-    "4": 42,
+    "2": 68,
+    "3": 157,
+    "4": 44,
     "5": 26
   },
   "daily_counts": {
@@ -147,40 +147,40 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-12-04": 1,
-    "2026-12-19": 105,
-    "2026-12-20": 132
+    "2026-12-19": 86,
+    "2026-12-20": 151
   },
   "top_tags": [
     {
-      "tag": "アウトドア",
+      "tag": "車中泊",
       "count": 43
     },
     {
-      "tag": "車中泊",
-      "count": 43
+      "tag": "アウトドア",
+      "count": 42
     },
     {
       "tag": "RVパーク",
       "count": 39
     },
     {
-      "tag": "話題",
-      "count": 36
+      "tag": "テクノロジー",
+      "count": 37
     },
     {
-      "tag": "テクノロジー",
+      "tag": "話題",
       "count": 35
     },
     {
       "tag": "アニメ",
-      "count": 25
+      "count": 31
     },
     {
-      "tag": "国際",
-      "count": 23
+      "tag": "エンタメ",
+      "count": 24
     },
     {
-      "tag": "政治",
+      "tag": "ゲーム",
       "count": 23
     }
   ],
@@ -191,15 +191,15 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 31
+      "count": 30
+    },
+    {
+      "source": "電ファミニコゲーマー",
+      "count": 28
     },
     {
       "source": "Web監視",
       "count": 22
-    },
-    {
-      "source": "電ファミニコゲーマー",
-      "count": 21
     },
     {
       "source": "Gizmodo Japan",
@@ -211,7 +211,7 @@
     },
     {
       "source": "映画.com",
-      "count": 14
+      "count": 15
     },
     {
       "source": "SOTOBIRA RVパーク",
@@ -219,6 +219,91 @@
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "『こち亀』×カイロソフトの新作ゲーム『両さんの商店街物語』新映像が公開。秋本治氏描き下ろしの新キャラクター「アイちゃん」も登場",
+      "link": "https://news.denfaminicogamer.jp/news/261220n",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/20 14:40",
+      "importance": 4,
+      "tags": [
+        "新作ゲーム",
+        "アニメ",
+        "テクノロジー"
+      ]
+    },
+    {
+      "title": "アニメ『ウィッチウォッチ』第2期が2027年10月から日曜夕方5時枠で放送決定。ティザーPVではニコといえばの珍魔法でミニチュアになるモリヒトなどが映され、乙木家の“いつもの日常”が帰ってくる",
+      "link": "https://news.denfaminicogamer.jp/news/261220b",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/20 14:30",
+      "importance": 4,
+      "tags": [
+        "アニメ"
+      ]
+    },
+    {
+      "title": "『SPY×FAMILY』劇場版第2弾は2027年冬に公開！原作者が描き下ろしたスーパーティザービジュアル解禁、“東側”のアーニャが西国ウェスタリスの少女・エルネと手を取り合う",
+      "link": "https://news.denfaminicogamer.jp/news/261220l",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/20 14:30",
+      "importance": 5,
+      "tags": [
+        "アニメ"
+      ]
+    },
+    {
+      "title": "GS美神作者さん、AI作の成年コミックに物申す",
+      "link": "https://alfalfalfa.com/articles/11153463.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/20 14:09",
+      "importance": 4,
+      "tags": [
+        "ゲーム",
+        "AI",
+        "話題"
+      ]
+    },
+    {
+      "title": "ヨーロッパ映画、公開本数は過去10年で最多なのに観客は減少",
+      "link": "https://eiga.com/news/20261220/7/",
+      "source": "映画.com",
+      "published_label": "2026/12/20 14:00",
+      "importance": 5,
+      "tags": [
+        "エンタメ",
+        "国際"
+      ]
+    },
+    {
+      "title": "『P5X』に『P3R』「エリザベス」（CV：沢城みゆき）が12月24日に参戦決定。エリザベスが「マサカド」を召喚する、コラボイベントのOPアニメーションムービーも公開",
+      "link": "https://news.denfaminicogamer.jp/news/261220h",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/20 13:48",
+      "importance": 4,
+      "tags": [
+        "アニメ"
+      ]
+    },
+    {
+      "title": "劇場版『ダンダダン』2028年公開決定！アニメーション制作はサイエンスSARU",
+      "link": "https://news.denfaminicogamer.jp/news/261220k",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/20 13:43",
+      "importance": 4,
+      "tags": [
+        "アニメ"
+      ]
+    },
+    {
+      "title": "アニメ『ダンダダン』第3期、2027年7月に放送決定。バモラ役は小原好美さん、カシマレイコ役は小林ゆうさんが担当",
+      "link": "https://news.denfaminicogamer.jp/news/261220g",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/20 13:40",
+      "importance": 4,
+      "tags": [
+        "アニメ"
+      ]
+    },
     {
       "title": "【リンチ殺人】松本駐屯地の衛生担当、現場に呼び出されていたと判明…もう「私的訓練」じゃないだろ",
       "link": "https://alfalfalfa.com/articles/11153446.html",
@@ -239,92 +324,6 @@
         "ゲーム",
         "科学・研究",
         "話題"
-      ]
-    },
-    {
-      "title": "TVアニメ『マッシュル-MASHLE-』第3期『三魔対争神覚者最終試験編』主題歌を使用した第2弾PVが公開。オープニングテーマはHANA、エンディングテーマはピラフ星人さんが担当",
-      "link": "https://news.denfaminicogamer.jp/news/261220e",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/20 13:15",
-      "importance": 5,
-      "tags": [
-        "アニメ",
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証",
-      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004211/",
-      "source": "ITmedia NEWS",
-      "published_label": "2026/12/20 13:00",
-      "importance": 4,
-      "tags": [
-        "グラビア",
-        "金融"
-      ]
-    },
-    {
-      "title": "“ヒロアカ”完全新作アニメ映画製作決定！製作総指揮は原作者・堀越耕平 描かれるのは「OFAが、残り火が、デクの中から完全に消えた瞬間」",
-      "link": "https://eiga.com/news/20261220/13/",
-      "source": "映画.com",
-      "published_label": "2026/12/20 13:00",
-      "importance": 5,
-      "tags": [
-        "アニメ",
-        "エンタメ",
-        "話題"
-      ]
-    },
-    {
-      "title": "アニメ『チェンソーマン 刺客篇』 2027年夏に放送開始！ 最新ティザーPV＆吉田ヒロフミ役の内田雄馬さんなど新キャストも解禁",
-      "link": "https://news.denfaminicogamer.jp/news/261220f",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/20 12:32",
-      "importance": 4,
-      "tags": [
-        "アニメ"
-      ]
-    },
-    {
-      "title": "『家庭教師ヒットマンREBORN!』新アニメプロジェクト始動！TVアニメ放送20周年を迎えた節目で発表、10年バズーカ×2回分",
-      "link": "https://news.denfaminicogamer.jp/news/261220d",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/20 12:15",
-      "importance": 4,
-      "tags": [
-        "アニメ",
-        "話題"
-      ]
-    },
-    {
-      "title": "「なんて便利なんだ」と感動していた洗面ボウルクリーナー、数ヶ月使っていたのに、今日になって中蓋を取っていなかったことが判明した",
-      "link": "https://togetter.com/li/2786477",
-      "source": "Togetter",
-      "published_label": "2026/12/20 12:01",
-      "importance": 4,
-      "tags": [
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "新作アニメRPG『ミリアサンズ』初の実機プレイ映像が公開。“パイレーツ風”のお姉さんが美人すぎる",
-      "link": "https://news.denfaminicogamer.jp/news/261220y",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/20 12:00",
-      "importance": 4,
-      "tags": [
-        "アニメ"
-      ]
-    },
-    {
-      "title": "「車の運転」が心臓に与える隠れた影響とは？",
-      "link": "https://gigazine.net/news/20261220-driving-car-hidden-effect-heart/",
-      "source": "Gigazine",
-      "published_label": "2026/12/20 12:00",
-      "importance": 4,
-      "tags": [
-        "科学・研究",
-        "自動車"
       ]
     }
   ],
@@ -59967,12 +59966,222 @@
         "かわいい",
         "話題"
       ]
+    },
+    "https://alfalfalfa.com/articles/11153085.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "上坂すみれ",
+        "画像",
+        "声優",
+        "話題"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220l": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "SPY×FAMILY",
+        "劇場版",
+        "アニメ",
+        "原作",
+        "ビジュアル"
+      ]
+    },
+    "https://mainichi.jp/articles/20261219/k00/00m/030/200000c": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "高市首相",
+        "トランプ大統領",
+        "日米首脳会談",
+        "G20サミット"
+      ]
+    },
+    "https://eiga.com/news/20261220/7/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "ヨーロッパ映画",
+        "映画公開本数",
+        "観客数減少",
+        "欧州視聴覚観測所",
+        "映像産業"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153463.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "コミック",
+        "椎名高志",
+        "SNS・ネット",
+        "話題"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/20/2000004211/": {
+      "category": "自動車",
+      "importance": 3,
+      "keywords": [
+        "EV",
+        "テスラ",
+        "モデル3",
+        "維持費",
+        "プリウス"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220n": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "こち亀",
+        "カイロソフト",
+        "両さんの商店街物語",
+        "秋本治"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220d": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "家庭教師ヒットマンREBORN!",
+        "新アニメプロジェクト",
+        "天野明",
+        "TVアニメ放送20周年"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/series/itsmo/2164373.html": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "カシオストア原宿",
+        "カシオウォッチ",
+        "チープカシオ",
+        "原宿"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153116.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "紹介状",
+        "患者",
+        "病院",
+        "ネットの反応"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153338.html": {
+      "category": "AI",
+      "importance": 2,
+      "keywords": [
+        "自律型AI",
+        "人類滅亡",
+        "テクノロジー",
+        "SNS・ネット"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220b": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ウィッチウォッチ",
+        "アニメ",
+        "第2期",
+        "放送決定",
+        "電ファミニコゲーマー"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220k": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ダンダダン",
+        "劇場版",
+        "アニメ化",
+        "サイエンスSARU"
+      ]
+    },
+    "https://posfie.com/@yonepo665/p/uTNjlYl": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "日本共産党",
+        "竹沢さやか",
+        "ハローキティ",
+        "SNS",
+        "政治家"
+      ]
+    },
+    "https://huyukiitoichi.hatenadiary.jp/entry/2026/12/20/070000": {
+      "category": "読書",
+      "importance": 3,
+      "keywords": [
+        "医療の常識",
+        "医学の失敗史",
+        "世界を不健康にした医学の常識",
+        "読書",
+        "医学"
+      ]
+    },
+    "https://www.lifehacker.jp/article/machi-ya-s51r-review-996741/": {
+      "category": "防災・避難",
+      "importance": 3,
+      "keywords": [
+        "懐中電灯",
+        "防災",
+        "アウトドア",
+        "乾電池",
+        "LED"
+      ]
+    },
+    "https://www.yomiuri.co.jp/local/kansai/news/20261219-GYO1T00001/": {
+      "category": "生活・社会",
+      "importance": 3,
+      "keywords": [
+        "スキマバイト",
+        "年金",
+        "人生100年時代",
+        "高齢者雇用",
+        "生活苦"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153335.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "NHK",
+        "格闘技イベント",
+        "拷問動画",
+        "放送",
+        "事件"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41596.html": {
+      "category": "グラビア",
+      "importance": 1,
+      "keywords": [
+        "海外",
+        "カップル",
+        "動画"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153282.html": {
+      "category": "金融",
+      "importance": 3,
+      "keywords": [
+        "ビットコイン",
+        "含み損",
+        "仮想通貨",
+        "投資家",
+        "Glassnode"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは アウトドア で、全体の約14%を占めています。",
-    "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 68 件で、全体の約23%です。",
+    "最も多いテーマは 車中泊 で、全体の約14%を占めています。",
+    "アウトドア 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 70 件で、全体の約23%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
