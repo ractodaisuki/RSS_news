@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-20T11:16:39.427367Z",
-  "generated_label": "2026/12/20 20:16",
+  "generated_at": "2026-12-20T11:56:26.283885Z",
+  "generated_label": "2026/12/20 20:56",
   "total_articles": 300,
   "tag_counts": {
     "アウトドア": 44,
     "車中泊": 43,
-    "テクノロジー": 42,
+    "テクノロジー": 41,
     "RVパーク": 39,
     "話題": 36,
     "アニメ": 28,
+    "生活・社会": 26,
+    "グラビア": 25,
     "エンタメ": 24,
-    "グラビア": 24,
+    "政治": 24,
     "SNS・ネット": 23,
-    "生活・社会": 23,
     "Web更新": 22,
-    "事件・事故": 22,
-    "政治": 22,
+    "事件・事故": 21,
     "アプリ": 20,
     "ゲーム": 20,
-    "読書": 19,
+    "読書": 20,
+    "グルメ": 18,
     "リリース": 18,
     "国際": 18,
-    "科学・研究": 18,
     "メディア": 17,
-    "グルメ": 16,
+    "科学・研究": 17,
     "キャンピングカー": 14,
     "ポータブル電源": 13,
     "AI": 12,
-    "ガジェット": 10,
+    "ガジェット": 11,
     "災害": 10,
+    "経済": 10,
     "防災・避難": 10,
-    "経済": 9,
     "防災": 8,
     "金融": 7,
-    "車中泊DIY": 6,
+    "スポーツ": 5,
     "プログラミング": 5,
     "健康": 5,
     "旅行": 5,
     "規制・法律": 5,
-    "スポーツ": 4,
+    "車中泊DIY": 5,
     "ビジネス": 4,
     "医療・薬": 4,
     "Web開発": 3,
@@ -57,14 +57,14 @@
     "文芸": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 46,
-    "はてなブックマーク": 32,
+    "alfalfalfa.com": 47,
+    "はてなブックマーク": 31,
     "電ファミニコゲーマー": 24,
     "Web監視": 22,
     "映画.com": 17,
-    "Qiita": 15,
+    "ライフハッカー・ジャパン": 15,
     "Gizmodo Japan": 14,
-    "ライフハッカー・ジャパン": 14,
+    "Qiita": 14,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "BE-PAL": 10,
@@ -89,8 +89,8 @@
   },
   "importance_counts": {
     "1": 4,
-    "2": 69,
-    "3": 160,
+    "2": 68,
+    "3": 161,
     "4": 37,
     "5": 30
   },
@@ -149,8 +149,8 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-12-04": 1,
-    "2026-12-19": 4,
-    "2026-12-20": 233
+    "2026-12-19": 2,
+    "2026-12-20": 235
   },
   "top_tags": [
     {
@@ -163,7 +163,7 @@
     },
     {
       "tag": "テクノロジー",
-      "count": 42
+      "count": 41
     },
     {
       "tag": "RVパーク",
@@ -178,22 +178,22 @@
       "count": 28
     },
     {
-      "tag": "エンタメ",
-      "count": 24
+      "tag": "生活・社会",
+      "count": 26
     },
     {
       "tag": "グラビア",
-      "count": 24
+      "count": 25
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 46
+      "count": 47
     },
     {
       "source": "はてなブックマーク",
-      "count": 32
+      "count": 31
     },
     {
       "source": "電ファミニコゲーマー",
@@ -208,7 +208,7 @@
       "count": 17
     },
     {
-      "source": "Qiita",
+      "source": "ライフハッカー・ジャパン",
       "count": 15
     },
     {
@@ -216,7 +216,7 @@
       "count": 14
     },
     {
-      "source": "ライフハッカー・ジャパン",
+      "source": "Qiita",
       "count": 14
     }
   ],
@@ -60422,12 +60422,277 @@
         "炎上",
         "顧客対応"
       ]
+    },
+    "https://eiga.com/news/20261220/11/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "エマ・ストーン",
+        "ユニバーサル・ピクチャーズ",
+        "ザ・キャッチ",
+        "ヒックとドラゴン2",
+        "映画"
+      ]
+    },
+    "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "iPhone Duo",
+        "折りたたみスマホ",
+        "Apple",
+        "A20 Pro",
+        "ベンチマーク"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220r": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "BLEACH",
+        "コミカライズ",
+        "少年ジャンプ+",
+        "成田良悟",
+        "松浦健人"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153522.html": {
+      "category": "経済",
+      "importance": 4,
+      "keywords": [
+        "確定申告",
+        "マイナンバー",
+        "扶養親族",
+        "税逃れ",
+        "不正防止"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220g": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ダンダダン",
+        "第3期",
+        "小原好美",
+        "小林ゆう",
+        "アニメ化"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220f": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "チェンソーマン",
+        "刺客篇",
+        "アニメ化",
+        "内田雄馬",
+        "2027年夏"
+      ]
+    },
+    "https://wired.jp/article/arctic-report-card-greening-wildfire-acidification/": {
+      "category": "科学・研究",
+      "importance": 3,
+      "keywords": [
+        "北極",
+        "環境変化",
+        "北極レポートカード",
+        "温暖化"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220p": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "Raft",
+        "The Deep",
+        "拡張コンテンツ",
+        "サバイバルゲーム"
+      ]
+    },
+    "https://www.nikkei.com/article/DGXZQOCD138CU0T11C26A1000000/": {
+      "category": "経済",
+      "importance": 4,
+      "keywords": [
+        "確定申告",
+        "マイナンバー",
+        "扶養親族",
+        "税金",
+        "日本経済新聞"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-best-headphones-earphones-2026-5-models/": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "イヤホン",
+        "ヘッドホン",
+        "愛用モデル",
+        "Bose",
+        "AirPods"
+      ]
+    },
+    "https://qiita.com/rihoyasui/items/e5fb694cb3a8f1332df4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "感性",
+        "ダンス",
+        "Qiita",
+        "テクノロジー"
+      ]
+    },
+    "https://qiita.com/makinono/items/174f0e9e3d780c0dd692?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AXエバンジェリスト講座",
+        "東京大学",
+        "松尾・岩澤研究室",
+        "CWBJ",
+        "Qiita"
+      ]
+    },
+    "https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Copilot",
+        "業務効率化",
+        "生成AI",
+        "Qiita",
+        "活用法"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2166280.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Google",
+        "LiteRT",
+        "Gemma 4",
+        "AI",
+        "NPU"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2164929.html": {
+      "category": "アプリ",
+      "importance": 3,
+      "keywords": [
+        "Pontaパス",
+        "じゃらんnet",
+        "KDDI",
+        "宿泊予約",
+        "ポイント還元"
+      ]
+    },
+    "https://qiita.com/taki-umi/items/436217d1038a1a724e71?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "Web開発",
+      "importance": 3,
+      "keywords": [
+        "React",
+        "react-hook-form",
+        "defaultValues",
+        "values",
+        "フロントエンド"
+      ]
+    },
+    "https://bunshun.jp/articles/-/94845": {
+      "category": "事件・事故",
+      "importance": 5,
+      "keywords": [
+        "陸上自衛隊",
+        "私的訓練",
+        "傷害",
+        "逮捕",
+        "文春オンライン"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41599.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "インフルエンサー",
+        "流出動画",
+        "台湾",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153102.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "毛沢東",
+        "INMUKING",
+        "動画",
+        "ネット話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153407.html": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "石破茂",
+        "高市早苗",
+        "台湾発言",
+        "政治",
+        "発言批判"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153392.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "黒人系アイドル",
+        "ディズニープリンセス",
+        "話題",
+        "アイドル"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153412.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "おにぎり屋さん",
+        "京都",
+        "ネット話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153532.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "自衛隊",
+        "SNS",
+        "話題",
+        "ネットの声"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166250.html": {
+      "category": "ポータブル電源",
+      "importance": 2,
+      "keywords": [
+        "Jackery",
+        "ポータブル電源",
+        "セール",
+        "Amazon"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153077.html": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "ウマ娘",
+        "中国",
+        "画像",
+        "話題"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは アウトドア で、全体の約15%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
     "重要度4以上の記事は 67 件で、全体の約22%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約15%を占めています。"
+    "alfalfalfa.com 由来の記事が最も多く、全体の約16%を占めています。"
   ]
 }
