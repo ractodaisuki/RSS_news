@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-20T14:31:42.159184Z",
-  "generated_label": "2026/12/20 23:31",
+  "generated_at": "2026-12-20T17:08:00.417038Z",
+  "generated_label": "2026/12/21 02:08",
   "total_articles": 300,
   "tag_counts": {
     "アウトドア": 44,
     "車中泊": 43,
-    "テクノロジー": 42,
     "RVパーク": 39,
-    "アニメ": 31,
+    "テクノロジー": 39,
+    "生活・社会": 33,
+    "アニメ": 32,
     "話題": 30,
-    "エンタメ": 29,
-    "生活・社会": 29,
-    "SNS・ネット": 28,
+    "エンタメ": 28,
+    "SNS・ネット": 27,
+    "ゲーム": 26,
     "事件・事故": 24,
     "グラビア": 23,
-    "Web更新": 22,
-    "ゲーム": 21,
-    "政治": 21,
-    "グルメ": 20,
-    "読書": 20,
+    "グルメ": 23,
+    "読書": 22,
+    "Web更新": 21,
+    "政治": 20,
     "リリース": 18,
     "メディア": 17,
     "アプリ": 16,
     "科学・研究": 15,
     "キャンピングカー": 14,
-    "国際": 14,
-    "AI": 13,
+    "ガジェット": 13,
     "ポータブル電源": 13,
-    "ガジェット": 11,
+    "国際": 13,
+    "経済": 13,
+    "AI": 11,
     "災害": 11,
-    "経済": 11,
     "防災・避難": 10,
-    "スポーツ": 8,
     "防災": 8,
+    "スポーツ": 7,
     "金融": 6,
-    "プログラミング": 5,
     "健康": 5,
-    "ビジネス": 4,
-    "旅行": 4,
+    "旅行": 5,
+    "プログラミング": 4,
+    "新作ゲーム": 4,
     "車中泊DIY": 4,
+    "ビジネス": 3,
     "医療・薬": 3,
-    "新作ゲーム": 3,
     "軽バン・ミニバン": 3,
     "Web開発": 2,
     "自動車": 2,
@@ -57,30 +57,31 @@
     "芸能": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 41,
-    "はてなブックマーク": 32,
-    "電ファミニコゲーマー": 24,
-    "Web監視": 22,
-    "映画.com": 20,
-    "Gizmodo Japan": 17,
+    "alfalfalfa.com": 43,
+    "はてなブックマーク": 36,
+    "電ファミニコゲーマー": 25,
+    "Web監視": 21,
+    "映画.com": 19,
     "ライフハッカー・ジャパン": 17,
+    "Gizmodo Japan": 16,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "Qiita": 11,
-    "BE-PAL": 10,
     "Gigazine": 10,
     "ポッカキット": 10,
+    "BE-PAL": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Togetter": 8,
-    "AUTOMATON": 7,
-    "Lmaga.jp": 7,
-    "WIRED Japan": 5,
-    "ITmedia NEWS": 3,
+    "Togetter": 9,
+    "AUTOMATON": 8,
+    "Qiita": 6,
+    "Lmaga.jp": 5,
+    "WIRED Japan": 4,
     "Impress Watch": 3,
+    "ケータイ Watch": 3,
+    "窓の杜": 3,
+    "ITmedia NEWS": 2,
+    "Publickey": 2,
     "SOTOBIRA キャンピングカー": 2,
-    "ケータイ Watch": 2,
-    "窓の杜": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
     "PC Watch": 1,
@@ -88,11 +89,11 @@
     "デイリーポータルZ": 1
   },
   "importance_counts": {
-    "1": 4,
+    "1": 5,
     "2": 66,
-    "3": 168,
-    "4": 35,
-    "5": 27
+    "3": 165,
+    "4": 38,
+    "5": 26
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -150,7 +151,8 @@
     "2026-11-18": 1,
     "2026-12-04": 1,
     "2026-12-19": 1,
-    "2026-12-20": 236
+    "2026-12-20": 223,
+    "2026-12-21": 13
   },
   "top_tags": [
     {
@@ -162,16 +164,20 @@
       "count": 43
     },
     {
-      "tag": "テクノロジー",
-      "count": 42
-    },
-    {
       "tag": "RVパーク",
       "count": 39
     },
     {
+      "tag": "テクノロジー",
+      "count": 39
+    },
+    {
+      "tag": "生活・社会",
+      "count": 33
+    },
+    {
       "tag": "アニメ",
-      "count": 31
+      "count": 32
     },
     {
       "tag": "話題",
@@ -179,41 +185,37 @@
     },
     {
       "tag": "エンタメ",
-      "count": 29
-    },
-    {
-      "tag": "生活・社会",
-      "count": 29
+      "count": 28
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 41
+      "count": 43
     },
     {
       "source": "はてなブックマーク",
-      "count": 32
+      "count": 36
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 24
+      "count": 25
     },
     {
       "source": "Web監視",
-      "count": 22
+      "count": 21
     },
     {
       "source": "映画.com",
-      "count": 20
-    },
-    {
-      "source": "Gizmodo Japan",
-      "count": 17
+      "count": 19
     },
     {
       "source": "ライフハッカー・ジャパン",
       "count": 17
+    },
+    {
+      "source": "Gizmodo Japan",
+      "count": 16
     },
     {
       "source": "SOTOBIRA RVパーク",
@@ -221,6 +223,28 @@
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "link": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "source": "Publickey",
+      "published_label": "2026/12/21 00:34",
+      "importance": 5,
+      "tags": [
+        "プログラミング",
+        "テクノロジー"
+      ]
+    },
+    {
+      "title": "[スタパ齋藤の「スタパトロニクスMobile」]写真のホコリ取りはAIに丸投げ!!!",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2165735.html",
+      "source": "ケータイ Watch",
+      "published_label": "2026/12/21 00:00",
+      "importance": 4,
+      "tags": [
+        "科学・研究",
+        "アプリ"
+      ]
+    },
     {
       "title": "富士通が快適で機能的なワークスペース作りにこだわったキーボード「FMV Keyboard X」とマウス「FMV Mouse X」実機レビュー",
       "link": "https://gigazine.net/news/20261220-fmv-keyboard-x-mouse-x/",
@@ -244,6 +268,16 @@
         "読書",
         "グルメ",
         "テクノロジー"
+      ]
+    },
+    {
+      "title": "すみません！フォロワー達の地域では正月にこれを食わないのでしょうか？ローカルなのが判明して動揺しています→「初めて見た」「何だコレ？何故合わせた？」",
+      "link": "https://togetter.com/li/2786785",
+      "source": "Togetter",
+      "published_label": "2026/12/20 22:15",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット"
       ]
     },
     {
@@ -305,41 +339,6 @@
         "読書",
         "グラビア",
         "グルメ"
-      ]
-    },
-    {
-      "title": "「転生魔女は滅びを告げる」27年にTVアニメ化 ティザービジュアル、メインスタッフ発表",
-      "link": "https://eiga.com/news/20261220/15/",
-      "source": "映画.com",
-      "published_label": "2026/12/20 20:00",
-      "importance": 5,
-      "tags": [
-        "アニメ",
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "「ラーメン赤猫」第2期、速水奨＆井澤詩織が新キャラ猫に 特番「リュウジと津田健次郎の赤猫キッチン」放送決定",
-      "link": "https://eiga.com/news/20261220/16/",
-      "source": "映画.com",
-      "published_label": "2026/12/20 20:00",
-      "importance": 5,
-      "tags": [
-        "グルメ",
-        "アニメ",
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "小説『義妹生活』のPC作業用ゲーム『義妹生活 Days with My Lo-Fi Sister』が2027年1月11日にSteamにて発売決定。綾瀬沙季（CV.中島由貴）と作業しながらのビデオ通話が楽しめる",
-      "link": "https://news.denfaminicogamer.jp/news/261220w",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/20 19:28",
-      "importance": 5,
-      "tags": [
-        "新作ゲーム",
-        "生活・社会",
-        "読書"
       ]
     }
   ],
@@ -60899,12 +60898,224 @@
         "清水エスパルス",
         "城福浩"
       ]
+    },
+    "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "JavaScript",
+        "State of JavaScript",
+        "AIコーディング",
+        "フレームワーク"
+      ]
+    },
+    "https://eiga.com/news/20261220/18/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "闇芝居",
+        "アニメ",
+        "Steam",
+        "無料配信",
+        "津田寛治"
+      ]
+    },
+    "http://dailycult.blogspot.com/2026/12/colabo.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "Colabo",
+        "女性支援団体",
+        "パワハラ",
+        "無断撮影",
+        "告発"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/column/stapa/2165735.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "スタパ齋藤",
+        "Retouch4me Dust",
+        "AI",
+        "写真編集",
+        "アプリ"
+      ]
+    },
+    "https://togetter.com/li/2786730": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "ニトリ",
+        "防犯カメラ",
+        "炎上",
+        "子育て",
+        "Togetter"
+      ]
+    },
+    "https://togetter.com/li/2786785": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "Togetter",
+        "ローカルフード",
+        "正月",
+        "食文化"
+      ]
+    },
+    "https://note.com/hyama5/n/n59d13682c031": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "音声合成",
+        "日本語",
+        "AI Lab",
+        "サイバーエージェント",
+        "研究"
+      ]
+    },
+    "https://newsdig.tbs.co.jp/articles/-/3169945": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "無銭飲食",
+        "詐欺",
+        "逮捕",
+        "北海道函館市",
+        "ラブホテル"
+      ]
+    },
+    "https://www.publickey1.jp/blog/26/ipa_2.html": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "IPA",
+        "セキュリティ対策",
+        "年末年始",
+        "企業経営者"
+      ]
+    },
+    "https://www.bepal.net/archives/745718": {
+      "category": "アウトドア",
+      "importance": 2,
+      "keywords": [
+        "UNIFLAME",
+        "ユニフレーム",
+        "焚き火鍋26cm",
+        "コッヘル",
+        "アウトドア"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-i-put-macos-on-top-of-windows-11-and-now-i-get-why-people-love-macs/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Windows 11",
+        "macOS",
+        "wacOS",
+        "カスタマイズ",
+        "シェル"
+      ]
+    },
+    "https://shonenjumpplus.com/episode/9253191258425837710": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "SPY×FAMILY",
+        "遠藤達哉",
+        "少年ジャンプ＋",
+        "マンガ"
+      ]
+    },
+    "https://shonenjumpplus.com/episode/9253191258425837751": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ラーメン赤猫",
+        "アンギャマン",
+        "少年ジャンプ＋",
+        "アニメ化"
+      ]
+    },
+    "https://www.ben54.jp/news/4209": {
+      "category": "事件・事故",
+      "importance": 5,
+      "keywords": [
+        "指導死",
+        "自死",
+        "中学生",
+        "LINE",
+        "弁護士JP"
+      ]
+    },
+    "https://eiga.com/news/20261220/19/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "コードギアス 星追いのアスパル",
+        "劇場上映",
+        "佐藤拓也",
+        "坂泰斗",
+        "能登麻美子"
+      ]
+    },
+    "https://eiga.com/news/20261220/8/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "尾守つみきと奇日常。",
+        "A-1 Pictures",
+        "TVアニメ化",
+        "橘めい",
+        "梅田修一朗"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1132797/": {
+      "category": "芸能",
+      "importance": 3,
+      "keywords": [
+        "M-1グランプリ",
+        "豪快キャプテン",
+        "お笑い",
+        "マンゲキ",
+        "優勝"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261220u": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ダークギャザリング",
+        "石田彰",
+        "京都・弑逆桔梗編",
+        "ティザーPV"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153369.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "キューバ",
+        "JK",
+        "画像",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153394.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "結婚",
+        "趣味",
+        "ランキング",
+        "ネット話題"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは アウトドア で、全体の約15%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 62 件で、全体の約21%です。",
+    "重要度4以上の記事は 64 件で、全体の約21%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約14%を占めています。"
   ]
 }
