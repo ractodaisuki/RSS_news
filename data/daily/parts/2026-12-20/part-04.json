@@ -3,11 +3,11 @@
   "part": 4,
   "file": "part-04.json",
   "sealed": false,
-  "count": 42,
+  "count": 54,
   "first_published": "2026-12-20T11:36:39Z",
-  "last_published": "2026-12-20T14:45:02Z",
-  "updated_at": "2026-12-20T17:08:00.414573Z",
-  "updated_label": "2026/12/21 02:08",
+  "last_published": "2026-12-20T14:42:06Z",
+  "updated_at": "2026-12-20T21:23:47.892134Z",
+  "updated_label": "2026/12/21 06:23",
   "items": [
     {
       "title": "「バレないようにネットのノリを差し込んできてる」M-1グランプリ、真空ジェシカの「キモ北沢」に様々な意見が集まる",
@@ -542,6 +542,154 @@
       "tags": [
         "ゲーム",
         "話題"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【非エンジニア向け】Slackの名前に休暇情報を自動で書く仕組み",
+      "link": "https://qiita.com/sh-kimura1106/items/96e2fb7c165b6fdb4e1c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T02:27:45Z",
+      "published_label": "2026/12/20 11:27",
+      "summary": "この記事には想定している読者が限られています。 非エンジニアのあなたと、あなたが使うAI(コーディングエージェント)です。 Google Workspacesや、そこに付随するGoogle Apps Scriptを使った業務効率化の記事は世に溢れていますが、基本はエンジニア...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "CopilotライセンスなしでWork IQ APIをPowerShellから叩いてみた",
+      "link": "https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T03:32:50Z",
+      "published_label": "2026/12/20 12:32",
+      "summary": "はじめに Microsoft 365 Copilotの従量課金（Copilot Credits）の仕組みを調べているうちに、Work IQ API というものを見つけました。 Work IQ APIは、メール・予定・ファイル・Teamsメッセージなど、Microsoft ...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Semantic Versioning is Dead",
+      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-20T03:44:01Z",
+      "published_label": "2026/12/20 12:44",
+      "summary": "Semantic Versioning is Dead 2026-12-18 Semantic Versioning (\"SemVer\") has been pretty good to us. As practiced over the past decade or so, SemVer is a set of practices to communic…",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "君たちはどうTRIMるか ― Amazon EBS Adaptive VolumesのTRIMと性能負荷を実機で測定してみた",
+      "link": "https://qiita.com/hachi3tsu/items/e865de8fd63838347d18?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T06:26:16Z",
+      "published_label": "2026/12/20 15:26",
+      "summary": "1. はじめに この記事は公共システムAdvent Calendar 2026の12月20日の回です。Gemini 4 Neon曰く、この記事は「全体を通読すると約45〜60分、結論だけなら3〜5分」くらいで読めます。 みなさんこんにちは、はちみつ（20）です。ハッピーホ...",
+      "tags": [
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Databricksのゴールドレイヤーでは何をするのか",
+      "link": "https://qiita.com/yomogi_enginner/items/c5c61619c0af35e0fd5f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T06:50:58Z",
+      "published_label": "2026/12/20 15:50",
+      "summary": "1. はじめに これまで、シルバーレイヤー、ブロンズレイヤーの順に書いてきました。最後となる今回は、ゴールドレイヤーを取り上げます。 ゴールドには何を置くのか、何に注意するべきなのかを整理し、それをAIに見せて気づいた見落としもあわせてまとめます。 2. メダリオンアー...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "手書きでプログラミングしてみた",
+      "link": "https://qiita.com/k-morita412/items/e63b6984d01d67fef67a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T06:59:32Z",
+      "published_label": "2026/12/20 15:59",
+      "summary": "手書きでプログラミングをしていた時代があったらしい かつてコンピュータの世界には、紙に手書きでプログラムを書いていた時代がありました。 「コーディングシート」と呼ばれる専用の方眼紙にプログラムを記入し、それをパンチカードに穴を開けてコンピュータに読み込ませていたそうです。...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "@Murai_Gen のポスト on X（2026-12-20 14:02） / X",
+      "link": "https://x.com/Murai_Gen/status/2134514681289273816",
+      "source": "はてなブックマーク",
+      "published": "2026-12-20T07:23:46Z",
+      "published_label": "2026/12/20 16:23",
+      "summary": "@Murai_Gen のポスト on X（2026-12-20 14:02） / X",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【Oracle AI Database@マルチクラウド】3つの認定で比較したクラウドとの繋ぎ方",
+      "link": "https://qiita.com/KyoyaNishida/items/ba8cb9222d6af6dfed5f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T07:57:42Z",
+      "published_label": "2026/12/20 16:57",
+      "summary": "はじめに 前回の記事では、OCIのArchitect、Networking、Securityの3つの試験で戸惑ったことを書きました。 今回は、その続きです。 「Oracle AI Database@AWS」 「Oracle AI Database@Azure」 「Orac...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Power BIの「担当者が異動すると更新が止まる」問題をWorkspace Identityで解決したい",
+      "link": "https://qiita.com/k_maki/items/c9956e6ec42a3b26b91b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T08:58:27Z",
+      "published_label": "2026/12/20 17:58",
+      "summary": "Power BIのセマンティックモデルの運用について、データソースの認証を個人の組織アカウントに紐づけることが多いだろう。しかし、個人アカウントへの紐づけは、その人の異動や退職により、認証が失敗しデータの更新が止まることがしばしば。この場合、認証を再度作り直すしかない。 こ...",
+      "tags": [
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "高市内閣支持率、2ポイント低下の58% 消費税減税「効果ない」64% - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUA181000Y6A211C2000000/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-20T11:42:32Z",
+      "published_label": "2026/12/20 20:42",
+      "summary": "日本経済新聞社とテレビ東京は18〜20日に世論調査をした。高市早苗内閣の支持率は58%と11月の前回調査を2ポイント下回った。不支持率は35%と1ポイント上がった。食料品の消費税減税は物価高対策に「効果があるとは思わない」が64%に上った。内閣を「支持する」との回答は自民党支持層で84%だった。前回と比べ2ポイント下...",
+      "tags": [
+        "経済",
+        "生活・社会",
+        "政治",
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "なぜ日本のロボゲーは海外の一般層に受け入れられにくいのか【オリーさんのロボゲーコラム】 | Game*Spark - 国内・海外ゲーム情報サイト",
+      "link": "https://www.gamespark.jp/article/2026/12/20/176348.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-20T14:04:12Z",
+      "published_label": "2026/12/20 23:04",
+      "summary": "画像出典：Glitchwaveこれまで、海外におけるロボゲーの成功や、ヒロイックなアクションゲームよりもミリタリー色の強いシューティングゲームに重点が置かれていることについて解説してきました。しかし、日本のロボゲーが特に海外で苦戦する背景には、もう一つ、より根深く厄介な理由があります。 以前のコラムで、ロボ...",
+      "tags": [
+        "ゲーム",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『Wake Up, Girls!』アイドルの下着が見える描写が「ノイズ」に感じられるが、一方、「直視できないパンツ」という解釈もあり賛否両論に",
+      "link": "https://togetter.com/li/2786818",
+      "source": "Togetter",
+      "published": "2026-12-20T14:42:06Z",
+      "published_label": "2026/12/20 23:42",
+      "summary": "『Wake Up, Girls!』アイドルの下着が見える描写が「ノイズ」に感じられるが、一方、「直視できないパンツ」という解釈もあり賛否両論に",
+      "tags": [
+        "グラビア"
       ],
       "importance": 2
     }
