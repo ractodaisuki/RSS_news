@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-21T14:31:27.188057Z",
-  "generated_label": "2026/12/21 23:31",
+  "generated_at": "2026-12-21T14:51:27.125989Z",
+  "generated_label": "2026/12/21 23:51",
   "total_articles": 300,
   "tag_counts": {
     "アプリ": 43,
     "車中泊": 43,
     "アウトドア": 40,
     "RVパーク": 39,
-    "エンタメ": 38,
+    "エンタメ": 37,
     "テクノロジー": 36,
-    "SNS・ネット": 29,
+    "SNS・ネット": 28,
     "事件・事故": 25,
     "話題": 25,
-    "アニメ": 21,
+    "アニメ": 22,
     "Web更新": 20,
-    "生活・社会": 19,
+    "国際": 20,
+    "生活・社会": 20,
+    "政治": 19,
     "リリース": 18,
-    "国際": 18,
+    "経済": 18,
+    "グルメ": 17,
     "メディア": 17,
-    "政治": 17,
-    "経済": 17,
     "読書": 17,
     "金融": 17,
     "グラビア": 16,
-    "グルメ": 15,
     "セキュリティ": 15,
     "AI": 14,
     "キャンピングカー": 14,
     "災害": 13,
-    "ゲーム": 12,
     "ポータブル電源": 12,
+    "ゲーム": 11,
+    "新作ゲーム": 10,
     "科学・研究": 10,
-    "新作ゲーム": 9,
     "防災・避難": 9,
     "防災": 8,
     "ガジェット": 7,
@@ -44,10 +44,10 @@
     "自動車": 3,
     "規制・法律": 3,
     "軽バン・ミニバン": 3,
-    "その他": 2,
     "ビジネス": 2,
     "IT": 1,
     "ことば": 1,
+    "その他": 1,
     "イベント": 1,
     "インタビュー": 1,
     "ニュース": 1,
@@ -57,14 +57,14 @@
     "車中泊DIY": 1
   },
   "source_counts": {
-    "はてなブックマーク": 29,
-    "alfalfalfa.com": 27,
+    "はてなブックマーク": 30,
+    "alfalfalfa.com": 28,
     "電ファミニコゲーマー": 22,
     "Gizmodo Japan": 20,
     "Web監視": 20,
     "Gigazine": 18,
-    "映画.com": 18,
-    "Impress Watch": 17,
+    "映画.com": 17,
+    "Impress Watch": 16,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "Togetter": 10,
@@ -89,8 +89,8 @@
   },
   "importance_counts": {
     "1": 4,
-    "2": 78,
-    "3": 148,
+    "2": 77,
+    "3": 149,
     "4": 34,
     "5": 36
   },
@@ -171,7 +171,7 @@
     },
     {
       "tag": "エンタメ",
-      "count": 38
+      "count": 37
     },
     {
       "tag": "テクノロジー",
@@ -179,7 +179,7 @@
     },
     {
       "tag": "SNS・ネット",
-      "count": 29
+      "count": 28
     },
     {
       "tag": "事件・事故",
@@ -189,11 +189,11 @@
   "top_sources": [
     {
       "source": "はてなブックマーク",
-      "count": 29
+      "count": 30
     },
     {
       "source": "alfalfalfa.com",
-      "count": 27
+      "count": 28
     },
     {
       "source": "電ファミニコゲーマー",
@@ -213,11 +213,11 @@
     },
     {
       "source": "映画.com",
-      "count": 18
+      "count": 17
     },
     {
       "source": "Impress Watch",
-      "count": 17
+      "count": 16
     }
   ],
   "recent_high_importance": [
@@ -230,6 +230,18 @@
       "tags": [
         "プログラミング",
         "テクノロジー"
+      ]
+    },
+    {
+      "title": "【無料】TVアニメ『家庭教師ヒットマンREBORN!』日常編・ヴァリアー編が本日12月21日よりYouTubeにて配信開始。全65話を期間限定で順次公開へ",
+      "link": "https://news.denfaminicogamer.jp/news/2612212d",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/21 23:31",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット",
+        "新作ゲーム",
+        "アニメ"
       ]
     },
     {
@@ -264,6 +276,19 @@
       "importance": 5,
       "tags": [
         "エンタメ"
+      ]
+    },
+    {
+      "title": "辺野古基地移設反対は「同志社教育の体現」 転覆事故で学校が独自の検証報告書、内容判明",
+      "link": "https://www.sankei.com/article/20261221-TX3AFCO57RMYTMUHYO6ELAXDIA/",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/21 22:06",
+      "importance": 5,
+      "tags": [
+        "事件・事故",
+        "生活・社会",
+        "政治",
+        "国際"
       ]
     },
     {
@@ -309,29 +334,6 @@
         "セキュリティ",
         "アプリ",
         "金融"
-      ]
-    },
-    {
-      "title": "K-POPさん、知名度のわりに音楽著作権料、2年連続で世界11位…日本は5位で3.5倍の差",
-      "link": "https://alfalfalfa.com/articles/11153903.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/21 21:11",
-      "importance": 4,
-      "tags": [
-        "エンタメ",
-        "規制・法律",
-        "国際"
-      ]
-    },
-    {
-      "title": "航空局によるAIツール導入が航空管制官を混乱させ航空機の安全性を脅かしていると内部告発者が証言",
-      "link": "https://gigazine.net/news/20261221-faa-ai-threats/",
-      "source": "Gigazine",
-      "published_label": "2026/12/21 21:00",
-      "importance": 5,
-      "tags": [
-        "旅行",
-        "国際"
       ]
     }
   ],
@@ -62820,6 +62822,177 @@
         "容量不足",
         "スマホ",
         "バックアップ"
+      ]
+    },
+    "https://gigazine.net/news/20261221-blackthunder-infinity-sugar-milk-endless-salty-milk/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "ブラックサンダー",
+        "有楽製菓",
+        "セブンイレブン",
+        "新商品"
+      ]
+    },
+    "https://eiga.com/news/20261221/24/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ダンダダン",
+        "劇場アニメ",
+        "ズマ編",
+        "2028年公開"
+      ]
+    },
+    "https://www.sankei.com/article/20261221-TX3AFCO57RMYTMUHYO6ELAXDIA/": {
+      "category": "事件・事故",
+      "importance": 4,
+      "keywords": [
+        "辺野古基地移設",
+        "同志社国際高校",
+        "転覆事故",
+        "検証報告書"
+      ]
+    },
+    "https://gigazine.net/news/20261221-headline/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ONE PIECE",
+        "FILM GOD VALLEY",
+        "劇場版アニメ",
+        "特報映像"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2166608.html": {
+      "category": "金融",
+      "importance": 3,
+      "keywords": [
+        "SBI証券",
+        "パスキー",
+        "セキュリティ",
+        "相談会",
+        "SBI新生銀行"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2166523.html": {
+      "category": "金融",
+      "importance": 3,
+      "keywords": [
+        "Sony Bank WALLET",
+        "ソニー銀行",
+        "デビットカード",
+        "ガソリンスタンド",
+        "ファミリーデビット"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11153893.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "ノジマ",
+        "不正アクセス",
+        "情報漏えい",
+        "顧客情報"
+      ]
+    },
+    "https://www.47news.jp/15412725.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "三井住友信託銀行",
+        "不正アクセス",
+        "情報流出",
+        "暗証番号",
+        "セキュリティ"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-connect-joplin-claude-code-productivity-boost/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Claude Code",
+        "ノートアプリ",
+        "Joplin",
+        "生産性",
+        "ワークフロー"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/21/2000004254/": {
+      "category": "アプリ",
+      "importance": 4,
+      "keywords": [
+        "三井住友銀行",
+        "アプリ",
+        "iOS 18",
+        "サポート終了",
+        "セキュリティ"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/21/2000004227/": {
+      "category": "金融",
+      "importance": 4,
+      "keywords": [
+        "三井住友銀行",
+        "アプリ",
+        "不正出金",
+        "不具合",
+        "SNS"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2166678.html": {
+      "category": "スポーツ",
+      "importance": 3,
+      "keywords": [
+        "京急川崎駅",
+        "川崎ブレイブサンダース",
+        "新アリーナ",
+        "京浜急行電鉄",
+        "バスケットボール"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2166619.html": {
+      "category": "アプリ",
+      "importance": 3,
+      "keywords": [
+        "Wesmo!",
+        "JR西日本",
+        "キャッシュレス決済",
+        "アプリアップデート",
+        "QRコード送金"
+      ]
+    },
+    "https://eiga.com/news/20261221/23/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "アベンジャーズ",
+        "映画ランキング",
+        "興行成績",
+        "週末興行",
+        "新作映画"
+      ]
+    },
+    "https://eiga.com/news/20261221/22/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "アベンジャーズ",
+        "全米映画ランキング",
+        "興行収入",
+        "映画",
+        "デューン"
+      ]
+    },
+    "https://news.livedoor.com/article/detail/33113059/": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "動物愛護団体",
+        "PETA",
+        "サンタクロース",
+        "トナカイ",
+        "NORAD"
       ]
     }
   },
