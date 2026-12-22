@@ -2,12 +2,12 @@
   "date": "2026-12-22",
   "part": 1,
   "file": "part-01.json",
-  "sealed": false,
-  "count": 86,
+  "sealed": true,
+  "count": 95,
   "first_published": "2026-12-21T15:05:17Z",
-  "last_published": "2026-12-22T00:00:00Z",
-  "updated_at": "2026-12-22T00:02:43.577917Z",
-  "updated_label": "2026/12/22 09:02",
+  "last_published": "2026-12-22T00:00:22Z",
+  "updated_at": "2026-12-22T06:05:17.121684Z",
+  "updated_label": "2026/12/22 15:05",
   "items": [
     {
       "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
@@ -1110,6 +1110,128 @@
         "グラビア"
       ],
       "importance": 5
+    },
+    {
+      "title": "【独自】｢失神した自衛官に蘇生措置」松本駐屯地の衛生担当、松本市の｢訓練｣現場で｜信濃毎日新聞デジタル 信州・長野県のニュースサイト",
+      "link": "https://www.shinmai.co.jp/news/article/gf01dckjphkqj6e1ga89dak0",
+      "source": "はてなブックマーク",
+      "published": "2026-12-21T21:34:30Z",
+      "published_label": "2026/12/22 06:34",
+      "summary": "■松本駐屯地の容疑者から呼び出し 松本市内田の山中で9月に開かれた私的「訓練」に参加した陸上自衛隊の20代男性3等陸尉が後日死亡し、「指導役」を務めた隊員ら5人が傷害容疑で逮捕された事件で、現場に呼び出された松本駐屯地（松本市）所属で衛生担当の隊員が、暴行を受けて失神している3尉を目撃し、蘇生措置を取っ...",
+      "tags": [
+        "テクノロジー",
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「何かをやりだしたら怖い」と思っていたが…陸自「私的訓練」死亡事件で露呈した、小泉進次郎防衛相「何もしないことの怖さ」 | 文春オンライン",
+      "link": "https://bunshun.jp/articles/-/94900",
+      "source": "はてなブックマーク",
+      "published": "2026-12-21T21:37:18Z",
+      "published_label": "2026/12/22 06:37",
+      "summary": "しかし、その「文民」の代表が小泉進次郎であったことの不用意さも、改めて考えるべきではないか。 小泉氏は当初、「格闘技イベント」に参加した隊員が亡くなったと認識しており、詳しい報告を受けていれば対応は違っていたと説明していた。ところが、実は3度も報告を受け、警察の捜査についても知らされていたことが判...",
+      "tags": [
+        "事件・事故",
+        "経済",
+        "政治",
+        "スポーツ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「IQが30違うと会話が成り立たない」は本当か",
+      "link": "https://blog.tinect.jp/?p=91686",
+      "source": "はてなブックマーク",
+      "published": "2026-12-21T23:34:54Z",
+      "published_label": "2026/12/22 08:34",
+      "summary": "先日、ある場所で「IQが30ほど違うと会話が成立しない」云々について、私の見解を読んでみたいというリクエストをいただいた。 これは、世間でも関心を持っている人がいそうな話題だと思うので、books&appsにアップロードしていただこうと思う。 なお、今回のリクエストのきっかけになったのは以下のポストだ。 「IQが20...",
+      "tags": [
+        "テクノロジー",
+        "科学・研究",
+        "生活・社会",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "link": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "source": "はてなブックマーク",
+      "published": "2026-12-21T23:41:27Z",
+      "published_label": "2026/12/22 08:41",
+      "summary": "はじめに DPoP（Demonstrating Proof of Possession，RFC 9449）は，OAuth 2.0 のトークンを「持っているだけでは使えない」ようにする拡張です。Auth0 などの IdP や認可サーバー製品にも，対応が広がってきました。 では，すでに IdP を使っている SPA で，DPoP を有効にすると何がどれだけ良く…",
+      "tags": [
+        "アプリ",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "お客様との会話中に『だもんで』と言ったら「なに、アンタ中部出身なの？」と急に怪訝な顔をされ、キョトンとしていたらそこから急に態度が硬化してしまった",
+      "link": "https://togetter.com/li/2787458",
+      "source": "Togetter",
+      "published": "2026-12-21T23:48:08Z",
+      "published_label": "2026/12/22 08:48",
+      "summary": "お客様との会話中に『だもんで』と言ったら「なに、アンタ中部出身なの？」と急に怪訝な顔をされ、キョトンとしていたらそこから急に態度が硬化してしまった",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "人を雇う代わりに“知能”を買う時代へ AIがもたらす「ノウハウの商品化」は日本企業の追い風になるか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000003975/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T00:00:00Z",
+      "published_label": "2026/12/22 09:00",
+      "summary": "人を雇い、設備やソフトウェアを買う。企業はそうやって仕事を動かしてきた。だがAIエージェントが「働く」ようになり、その前提が揺らぎ始めている。人件費の次に、企業は何を買うのか。そして自社のどんな知識が、他社にとっての商品になるのか。生成AIブームの先に見えてきた「AIトークン経済社会」の輪郭を、企業の支出と売上の両面から描く。",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "経済",
+        "生活・社会"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "【from Impress】iPhoneの最新機能から「Duo」まで網羅 “iPhone芸人”超絶便利テク",
+      "link": "https://www.watch.impress.co.jp/docs/pa/impress/2165298.html",
+      "source": "Impress Watch",
+      "published": "2026-12-22T00:00:00Z",
+      "published_label": "2026/12/22 09:00",
+      "summary": "『iPhone芸人かじがや卓哉のスゴいiPhone 18 超絶便利なテクニック136 18 Pro/18 Pro Max/Duo対応』(インプレス刊)が、12月22日に発売されました。本書は累計16万部を超えた「iPhone芸人かじがや卓哉のスゴいiPhone」の第10弾です。",
+      "tags": [
+        "アプリ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "CREATIVE HACK AWARD 2026グランプリ作品──今宿未悠の《Breath Press》",
+      "link": "https://wired.jp/article/creative-hack-awards-2026-grand-prix/",
+      "source": "WIRED Japan",
+      "published": "2026-12-22T00:00:00Z",
+      "published_label": "2026/12/22 09:00",
+      "summary": "「CREATIVE HACK AWARD 2026」でグランプリを受賞したアーティスト・今宿未悠の《Breath Press》は、圧縮袋に入った参加者の呼吸をセンシングし、その息で自分や他者の身体を圧迫する体験型の作品だ。",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【悲報】小島瑠璃子、グルメYouTuberにディスられる",
+      "link": "https://alfalfalfa.com/articles/11153996.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-22T00:00:22Z",
+      "published_label": "2026/12/22 09:00",
+      "summary": "11月18日に東京・恵比寿でオープンした朝食専門店「茶と食 雫香」をめぐり、YouTube上のレビュー動画が大きな話題を集めている。タレントの小島瑠璃子（32）がお茶と朝食のプロデュースを手がける同店に、人気YouTuber「びわ湖くん」が足を運び、シビアな評価を下したのだ。...",
+      "tags": [
+        "グルメ",
+        "話題",
+        "SNS・ネット",
+        "読書"
+      ],
+      "importance": 3
     }
   ]
 }
