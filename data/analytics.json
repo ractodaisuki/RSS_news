@@ -1,52 +1,53 @@
 {
-  "generated_at": "2026-12-23T14:31:46.597379Z",
-  "generated_label": "2026/12/23 23:31",
+  "generated_at": "2026-12-23T20:32:40.980235Z",
+  "generated_label": "2026/12/24 05:32",
   "total_articles": 300,
   "tag_counts": {
-    "アウトドア": 44,
+    "アウトドア": 45,
     "車中泊": 43,
     "RVパーク": 39,
-    "テクノロジー": 34,
-    "エンタメ": 33,
+    "話題": 33,
     "SNS・ネット": 32,
-    "話題": 30,
-    "生活・社会": 29,
-    "アニメ": 24,
-    "アプリ": 23,
+    "エンタメ": 31,
+    "テクノロジー": 30,
+    "生活・社会": 23,
+    "アプリ": 22,
     "Web更新": 20,
-    "グラビア": 20,
-    "グルメ": 18,
+    "アニメ": 20,
+    "グルメ": 19,
+    "ゲーム": 18,
     "リリース": 18,
-    "ゲーム": 17,
+    "ガジェット": 17,
     "メディア": 17,
-    "国際": 17,
-    "ガジェット": 15,
+    "事件・事故": 16,
+    "国際": 16,
+    "政治": 16,
     "キャンピングカー": 15,
-    "政治": 14,
+    "グラビア": 15,
     "旅行": 14,
-    "読書": 14,
-    "AI": 13,
     "科学・研究": 13,
+    "読書": 13,
+    "AI": 12,
     "ポータブル電源": 12,
-    "事件・事故": 11,
-    "新作ゲーム": 11,
     "経済": 11,
+    "新作ゲーム": 10,
     "セキュリティ": 9,
+    "災害": 9,
     "防災・避難": 9,
-    "災害": 8,
     "規制・法律": 8,
     "防災": 8,
     "スポーツ": 6,
+    "健康": 5,
     "車中泊DIY": 5,
+    "芸能": 4,
+    "金融": 4,
     "ゲームハード": 3,
     "ビジネス": 3,
-    "芸能": 3,
     "軽バン・ミニバン": 3,
-    "金融": 3,
     "ゲームイベント": 2,
-    "健康": 2,
     "医療・薬": 2,
     "IT": 1,
+    "その他": 1,
     "イベント": 1,
     "インタビュー": 1,
     "エッセイ": 1,
@@ -56,43 +57,43 @@
     "自動車": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 28,
-    "電ファミニコゲーマー": 27,
-    "Gigazine": 22,
-    "はてなブックマーク": 22,
+    "alfalfalfa.com": 37,
+    "はてなブックマーク": 32,
+    "電ファミニコゲーマー": 22,
     "Web監視": 20,
-    "ライフハッカー・ジャパン": 19,
-    "映画.com": 17,
-    "Gizmodo Japan": 16,
+    "Gigazine": 18,
+    "ライフハッカー・ジャパン": 17,
+    "映画.com": 15,
+    "Gizmodo Japan": 13,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "AUTOMATON": 11,
-    "BE-PAL": 10,
-    "ポッカキット": 10,
+    "ケータイ Watch": 12,
+    "BE-PAL": 11,
+    "AUTOMATON": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "ケータイ Watch": 9,
-    "Impress Watch": 8,
+    "ポッカキット": 8,
     "Lmaga.jp": 7,
     "Togetter": 7,
-    "窓の杜": 7,
+    "Impress Watch": 6,
+    "窓の杜": 5,
     "ITmedia NEWS": 3,
     "PC Watch": 3,
+    "オモコロ": 3,
     "SOTOBIRA キャンピングカー": 2,
     "WIRED Japan": 2,
-    "オモコロ": 2,
     "デイリーポータルZ": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
     "Publickey": 1,
-    "Qiita": 1
+    "Steam News Hub": 1
   },
   "importance_counts": {
     "1": 4,
-    "2": 73,
-    "3": 145,
-    "4": 50,
-    "5": 28
+    "2": 76,
+    "3": 151,
+    "4": 43,
+    "5": 26
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -149,13 +150,13 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-12-04": 1,
-    "2026-12-23": 236,
-    "2026-12-24": 1
+    "2026-12-23": 208,
+    "2026-12-24": 29
   },
   "top_tags": [
     {
       "tag": "アウトドア",
-      "count": 44
+      "count": 45
     },
     {
       "tag": "車中泊",
@@ -166,11 +167,7 @@
       "count": 39
     },
     {
-      "tag": "テクノロジー",
-      "count": 34
-    },
-    {
-      "tag": "エンタメ",
+      "tag": "話題",
       "count": 33
     },
     {
@@ -178,29 +175,29 @@
       "count": 32
     },
     {
-      "tag": "話題",
+      "tag": "エンタメ",
+      "count": 31
+    },
+    {
+      "tag": "テクノロジー",
       "count": 30
     },
     {
       "tag": "生活・社会",
-      "count": 29
+      "count": 23
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 28
-    },
-    {
-      "source": "電ファミニコゲーマー",
-      "count": 27
-    },
-    {
-      "source": "Gigazine",
-      "count": 22
+      "count": 37
     },
     {
       "source": "はてなブックマーク",
+      "count": 32
+    },
+    {
+      "source": "電ファミニコゲーマー",
       "count": 22
     },
     {
@@ -208,16 +205,20 @@
       "count": 20
     },
     {
-      "source": "ライフハッカー・ジャパン",
-      "count": 19
+      "source": "Gigazine",
+      "count": 18
     },
     {
-      "source": "映画.com",
+      "source": "ライフハッカー・ジャパン",
       "count": 17
     },
     {
+      "source": "映画.com",
+      "count": 15
+    },
+    {
       "source": "Gizmodo Japan",
-      "count": 16
+      "count": 13
     }
   ],
   "recent_high_importance": [
@@ -231,6 +232,28 @@
         "AI",
         "経済",
         "科学・研究"
+      ]
+    },
+    {
+      "title": "グーグル、AIエージェントの操作をリアルタイムで監視 「Gemini」アプリなどに導入",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167359.html",
+      "source": "ケータイ Watch",
+      "published_label": "2026/12/24 00:00",
+      "importance": 5,
+      "tags": [
+        "AI",
+        "アプリ"
+      ]
+    },
+    {
+      "title": "「ドワーフ」を融合し、鉱石を掘るローグライトゲーム『Short Kings』発表。漁師や獣使いなど、登場するドワーフの種類は100以上",
+      "link": "https://news.denfaminicogamer.jp/news/2612233a",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/23 23:50",
+      "importance": 5,
+      "tags": [
+        "新作ゲーム",
+        "アプリ"
       ]
     },
     {
@@ -278,6 +301,30 @@
       ]
     },
     {
+      "title": "Anthropic、すでに社内AIの制御が難しくなっている恐れ METRが指摘",
+      "link": "https://japan.cnet.com/article/35256899/",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/23 21:56",
+      "importance": 4,
+      "tags": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "title": "「私は医師になって20年が経ちまして10,000人以上の方の肛門を見てきました」医療従事者は患者の体を見ていちいち感想を抱かないという話題「恥ずかしさより早めの受診を」",
+      "link": "https://togetter.com/li/2788322",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/23 21:16",
+      "importance": 4,
+      "tags": [
+        "医療・薬",
+        "話題",
+        "健康",
+        "SNS・ネット"
+      ]
+    },
+    {
       "title": "【速報】ジャックスで免許証やマイナカード画像流出",
       "link": "https://www.47news.jp/15423359.html",
       "source": "はてなブックマーク",
@@ -288,51 +335,6 @@
         "テクノロジー",
         "政治",
         "生活・社会"
-      ]
-    },
-    {
-      "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
-      "link": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
-      "source": "Gigazine",
-      "published_label": "2026/12/23 21:00",
-      "importance": 5,
-      "tags": [
-        "グラビア",
-        "AI"
-      ]
-    },
-    {
-      "title": "TVアニメ『ザ・ファブル』第1期全話がYouTubeにて期間限定で無料公開中。第2期は2027年1月9日より放送開始",
-      "link": "https://news.denfaminicogamer.jp/news/2612232x",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/23 20:51",
-      "importance": 5,
-      "tags": [
-        "アニメ",
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "【速報】米軍新庁舎建設関連費2250億円負担へ",
-      "link": "https://www.47news.jp/15423161.html",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/23 20:20",
-      "importance": 4,
-      "tags": [
-        "政治",
-        "国際",
-        "規制・法律"
-      ]
-    },
-    {
-      "title": "定数削減、維新が答弁を一転 立法事実めぐり説明ゆらぐ、野党は反発：朝日新聞",
-      "link": "https://www.asahi.com/articles/ASVDR3CFCVDRUTFK019M.html",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/23 20:15",
-      "importance": 4,
-      "tags": [
-        "政治",
-        "規制・法律"
       ]
     }
   ],
@@ -68615,12 +68617,191 @@
         "価格",
         "大学教授"
       ]
+    },
+    "https://store.steampowered.com/news/300785/": {
+      "category": "新作ゲーム",
+      "importance": 2,
+      "keywords": [
+        "Team Fortress 2",
+        "Steam",
+        "Update",
+        "ゲーム"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154034.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "ベンツ",
+        "納車式",
+        "話題",
+        "SNS"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154336.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "中学生",
+        "暴行事件",
+        "同級生",
+        "傷害",
+        "SNS・ネット"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154035.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "辻希美",
+        "希空",
+        "メイク",
+        "娘"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154033.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "画像",
+        "ネット",
+        "まとめ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154360.html": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "クレアチン",
+        "情報処理能力",
+        "労働者",
+        "サプリメント",
+        "脳機能"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612233a": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "Short Kings",
+        "ローグライトゲーム",
+        "ドワーフ",
+        "Steam",
+        "新作ゲーム"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2167359.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "グーグル",
+        "AIエージェント",
+        "Gemini",
+        "セキュリティ",
+        "アプリ"
+      ]
+    },
+    "https://gigazine.net/news/20261223-brain-adapts-to-robotic-third-thumb/": {
+      "category": "科学・研究",
+      "importance": 3,
+      "keywords": [
+        "ロボット",
+        "第3の親指",
+        "脳",
+        "ケンブリッジ大学"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-zelda-movie-trailer/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "ゼルダの伝説",
+        "実写映画",
+        "予告編",
+        "任天堂"
+      ]
+    },
+    "https://japan.cnet.com/article/35256899/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Anthropic",
+        "METR",
+        "AI制御",
+        "人工知能",
+        "安全性"
+      ]
+    },
+    "https://gigazine.net/news/20261223-mistral-discovery/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Mistral",
+        "Mistral Discovery",
+        "AI開発",
+        "オープンソース",
+        "科学研究"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612232s": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "佐藤竜雄",
+        "サウンドトラック",
+        "サブスク解禁",
+        "期間限定無料公開",
+        "アニメ"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612232f": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "ガイアポリス 黄金鷹の剣",
+        "アケアカ",
+        "KONAMI",
+        "アクションゲーム",
+        "配信開始"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154549.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI漫画",
+        "ジャンプ＋",
+        "連載争奪ランキング",
+        "炎上",
+        "SNS"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612232k": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "マッシュル",
+        "ABEMA",
+        "アニメ",
+        "無料配信"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2167340.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Claude 3D Builds",
+        "Anthropic",
+        "3D設計",
+        "物理シミュレーション",
+        "AI"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは アウトドア で、全体の約15%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 78 件で、全体の約26%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約9%を占めています。"
+    "重要度4以上の記事は 69 件で、全体の約23%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約12%を占めています。"
   ]
 }
