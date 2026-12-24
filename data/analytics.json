@@ -1,51 +1,52 @@
 {
-  "generated_at": "2026-12-24T14:31:35.968294Z",
-  "generated_label": "2026/12/24 23:31",
+  "generated_at": "2026-12-24T18:37:12.257142Z",
+  "generated_label": "2026/12/25 03:37",
   "total_articles": 300,
   "tag_counts": {
     "アウトドア": 46,
     "車中泊": 44,
     "RVパーク": 40,
-    "テクノロジー": 33,
-    "SNS・ネット": 31,
-    "アプリ": 31,
-    "エンタメ": 30,
-    "話題": 25,
-    "生活・社会": 24,
+    "テクノロジー": 36,
+    "SNS・ネット": 32,
+    "エンタメ": 31,
+    "アプリ": 29,
     "Web更新": 22,
-    "グラビア": 22,
-    "事件・事故": 20,
+    "生活・社会": 22,
+    "話題": 22,
+    "事件・事故": 21,
+    "国際": 20,
+    "ゲーム": 19,
     "リリース": 19,
-    "読書": 19,
-    "AI": 18,
-    "グルメ": 18,
+    "グラビア": 18,
     "メディア": 18,
     "政治": 18,
-    "ゲーム": 17,
-    "国際": 16,
+    "AI": 17,
+    "読書": 17,
+    "グルメ": 16,
     "キャンピングカー": 14,
-    "科学・研究": 14,
     "ガジェット": 13,
+    "経済": 13,
     "ポータブル電源": 12,
-    "新作ゲーム": 10,
-    "旅行": 10,
+    "アニメ": 11,
+    "科学・研究": 11,
     "防災・避難": 10,
-    "アニメ": 9,
+    "スポーツ": 9,
+    "旅行": 9,
     "災害": 9,
-    "経済": 9,
     "防災": 9,
-    "スポーツ": 8,
-    "規制・法律": 8,
-    "ゲームハード": 6,
+    "新作ゲーム": 8,
+    "規制・法律": 7,
     "ビジネス": 6,
     "車中泊DIY": 5,
-    "金融": 5,
-    "セキュリティ": 4,
-    "健康": 4,
+    "ゲームハード": 4,
+    "セキュリティ": 3,
     "プログラミング": 3,
     "軽バン・ミニバン": 3,
-    "IT": 1,
+    "金融": 3,
+    "健康": 2,
+    "芸能": 2,
     "Web開発": 1,
+    "その他": 1,
     "イベント": 1,
     "ゲームイベント": 1,
     "医療・薬": 1,
@@ -53,31 +54,31 @@
     "自動車": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 26,
-    "Gigazine": 23,
+    "alfalfalfa.com": 32,
+    "はてなブックマーク": 32,
     "Web監視": 22,
-    "はてなブックマーク": 21,
-    "電ファミニコゲーマー": 21,
-    "映画.com": 18,
-    "Gizmodo Japan": 16,
-    "AUTOMATON": 15,
-    "ライフハッカー・ジャパン": 15,
+    "Gigazine": 18,
+    "映画.com": 17,
+    "電ファミニコゲーマー": 17,
+    "AUTOMATON": 14,
+    "Gizmodo Japan": 14,
+    "ケータイ Watch": 14,
+    "ライフハッカー・ジャパン": 13,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "ケータイ Watch": 12,
-    "ポッカキット": 10,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
+    "ポッカキット": 9,
     "Togetter": 8,
-    "窓の杜": 8,
     "BE-PAL": 7,
     "Impress Watch": 7,
-    "Lmaga.jp": 7,
-    "PC Watch": 5,
-    "ITmedia NEWS": 4,
+    "窓の杜": 7,
+    "Lmaga.jp": 6,
+    "PC Watch": 4,
     "デイリーポータルZ": 4,
+    "ITmedia NEWS": 3,
+    "オモコロ": 3,
     "SOTOBIRA キャンピングカー": 2,
-    "オモコロ": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
     "Publickey": 1,
@@ -86,10 +87,10 @@
   },
   "importance_counts": {
     "1": 2,
-    "2": 76,
-    "3": 153,
-    "4": 40,
-    "5": 29
+    "2": 80,
+    "3": 158,
+    "4": 34,
+    "5": 26
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -146,7 +147,8 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-12-04": 1,
-    "2026-12-24": 237
+    "2026-12-24": 218,
+    "2026-12-25": 19
   },
   "top_tags": [
     {
@@ -163,60 +165,70 @@
     },
     {
       "tag": "テクノロジー",
-      "count": 33
+      "count": 36
     },
     {
       "tag": "SNS・ネット",
+      "count": 32
+    },
+    {
+      "tag": "エンタメ",
       "count": 31
     },
     {
       "tag": "アプリ",
-      "count": 31
+      "count": 29
     },
     {
-      "tag": "エンタメ",
-      "count": 30
-    },
-    {
-      "tag": "話題",
-      "count": 25
+      "tag": "Web更新",
+      "count": 22
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 26
+      "count": 32
     },
     {
-      "source": "Gigazine",
-      "count": 23
+      "source": "はてなブックマーク",
+      "count": 32
     },
     {
       "source": "Web監視",
       "count": 22
     },
     {
-      "source": "はてなブックマーク",
-      "count": 21
-    },
-    {
-      "source": "電ファミニコゲーマー",
-      "count": 21
-    },
-    {
-      "source": "映画.com",
+      "source": "Gigazine",
       "count": 18
     },
     {
-      "source": "Gizmodo Japan",
-      "count": 16
+      "source": "映画.com",
+      "count": 17
+    },
+    {
+      "source": "電ファミニコゲーマー",
+      "count": 17
     },
     {
       "source": "AUTOMATON",
-      "count": 15
+      "count": 14
+    },
+    {
+      "source": "Gizmodo Japan",
+      "count": 14
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "【39】かまみく「もしも60万円払ったあとにサービス休止が発表されたら」",
+      "link": "https://omocoro.jp/radio/603846/",
+      "source": "オモコロ",
+      "published_label": "2026/12/25 00:00",
+      "importance": 5,
+      "tags": [
+        "アプリ"
+      ]
+    },
     {
       "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
       "link": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
@@ -245,6 +257,16 @@
       "source": "電ファミニコゲーマー",
       "published_label": "2026/12/24 22:59",
       "importance": 4,
+      "tags": [
+        "ゲーム"
+      ]
+    },
+    {
+      "title": "傑作STG『雷電』初期三部作が蘇る『雷電I・II・DX COLLECTION（仮称）』発表。海外版も詰め込んだ「9バージョン」収録、便利機能なども搭載へ",
+      "link": "https://automaton-media.com/articles/newsjp/20261224-487016/",
+      "source": "AUTOMATON",
+      "published_label": "2026/12/24 22:49",
+      "importance": 5,
       "tags": [
         "ゲーム"
       ]
@@ -304,29 +326,6 @@
       "tags": [
         "グラビア",
         "科学・研究"
-      ]
-    },
-    {
-      "title": "『ヘブンバーンズレッド』のメインストーリー最終章が2027年3月に開幕決定。ティザーPVも公開",
-      "link": "https://news.denfaminicogamer.jp/news/2612242i",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/24 21:40",
-      "importance": 4,
-      "tags": [
-        "新作ゲーム",
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概要判明 | NHKニュース",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97176",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/24 21:31",
-      "importance": 5,
-      "tags": [
-        "事件・事故",
-        "経済",
-        "政治"
       ]
     }
   ],
@@ -70015,12 +70014,201 @@
         "フィギュア",
         "グッズ"
       ]
+    },
+    "https://alfalfalfa.com/articles/11154632.html": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "ワンピース",
+        "漫画",
+        "読者の声",
+        "エンタメ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154633.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "中2女子",
+        "ホビット煽り",
+        "暴行事件",
+        "介護が必要",
+        "同級生"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154922.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "毎日新聞",
+        "ネットミーム",
+        "差別",
+        "インターネット"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154660.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "広瀬すず",
+        "かわいい",
+        "画像",
+        "芸能人"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154662.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "磯山さやか",
+        "画像",
+        "衣装",
+        "芸能"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261224s": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "vα-liv",
+        "Kep1er",
+        "アイドル",
+        "コラボ楽曲",
+        "アイマス"
+      ]
+    },
+    "https://omocoro.jp/radio/603846/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "オモコロ",
+        "かまみく",
+        "ラジオ",
+        "みくのしん"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/20261224-487016/": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "雷電",
+        "モス",
+        "シューティングゲーム",
+        "Steam"
+      ]
+    },
+    "https://news.web.nhk/newsweb/na/nd-20261224de97176": {
+      "category": "事件・事故",
+      "importance": 4,
+      "keywords": [
+        "陸上自衛隊",
+        "防衛省",
+        "特別防衛監察",
+        "事件",
+        "報告"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612242a": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "雷電",
+        "アーケードゲーム",
+        "コレクション",
+        "電ファミニコゲーマー"
+      ]
+    },
+    "https://gigazine.net/news/20261224-what-is-airport-theory-tiktok/": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "TikTok",
+        "空港理論",
+        "トレンド",
+        "旅行",
+        "SNS"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612242m": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "経営RPG",
+        "不問当",
+        "インディーゲーム",
+        "電ファミニコゲーマー",
+        "新作ゲーム"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/bookwatch/techlibnew/2167403.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Python",
+        "MCP",
+        "AIエージェント",
+        "技術書籍",
+        "読み放題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154731.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "読解力",
+        "教育",
+        "国際調査",
+        "生徒"
+      ]
+    },
+    "https://www.47news.jp/15428288.html": {
+      "category": "政治",
+      "importance": 4,
+      "keywords": [
+        "ウィシュマさん訴訟",
+        "国",
+        "控訴",
+        "入管施設",
+        "名古屋地裁"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612242f": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "アルタ",
+        "Nintendo Switch",
+        "PS5",
+        "パッケージ版",
+        "インディーゲーム"
+      ]
+    },
+    "https://gigazine.net/news/20261224-people-forget-how-to-ride-bike/": {
+      "category": "科学・研究",
+      "importance": 3,
+      "keywords": [
+        "自転車",
+        "科学研究",
+        "Scientific Reports",
+        "記憶"
+      ]
+    },
+    "https://eiga.com/news/20261224/15/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "トニ・セルビッロ",
+        "グラッツィア",
+        "パオロ・ソレンティーノ",
+        "映画"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは アウトドア で、全体の約15%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 69 件で、全体の約23%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約9%を占めています。"
+    "重要度4以上の記事は 60 件で、全体の約20%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約11%を占めています。"
   ]
 }
