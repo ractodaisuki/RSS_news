@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-24T10:02:26.759500Z",
-  "generated_label": "2026/12/24 19:02",
+  "generated_at": "2026-12-24T11:16:21.872615Z",
+  "generated_label": "2026/12/24 20:16",
   "total_articles": 300,
   "tag_counts": {
     "アウトドア": 49,
     "車中泊": 43,
     "RVパーク": 40,
-    "テクノロジー": 37,
-    "SNS・ネット": 31,
-    "エンタメ": 31,
-    "アプリ": 29,
-    "Web更新": 21,
-    "話題": 21,
+    "SNS・ネット": 35,
+    "エンタメ": 34,
+    "テクノロジー": 32,
+    "アプリ": 28,
+    "話題": 24,
+    "Web更新": 22,
     "グラビア": 20,
-    "ゲーム": 19,
+    "読書": 20,
     "リリース": 19,
-    "読書": 19,
     "グルメ": 18,
+    "ゲーム": 18,
     "メディア": 18,
     "生活・社会": 18,
     "国際": 17,
-    "AI": 16,
+    "政治": 16,
     "ガジェット": 15,
     "事件・事故": 15,
+    "AI": 14,
     "キャンピングカー": 14,
-    "政治": 14,
+    "科学・研究": 14,
     "ポータブル電源": 12,
-    "科学・研究": 12,
     "アニメ": 11,
-    "旅行": 11,
-    "規制・法律": 11,
     "新作ゲーム": 10,
-    "セキュリティ": 9,
+    "旅行": 10,
+    "規制・法律": 10,
+    "防災・避難": 10,
     "災害": 9,
     "防災": 9,
-    "防災・避難": 9,
     "スポーツ": 8,
-    "金融": 8,
-    "経済": 7,
-    "ゲームハード": 5,
-    "ビジネス": 5,
+    "ビジネス": 7,
+    "金融": 7,
+    "ゲームハード": 6,
+    "セキュリティ": 6,
+    "経済": 5,
     "健康": 4,
     "車中泊DIY": 4,
+    "プログラミング": 3,
     "軽バン・ミニバン": 3,
-    "プログラミング": 2,
     "IT": 1,
     "Web開発": 1,
     "イベント": 1,
@@ -53,42 +53,42 @@
     "自動車": 1
   },
   "source_counts": {
-    "Gigazine": 28,
+    "Gigazine": 25,
     "電ファミニコゲーマー": 24,
-    "はてなブックマーク": 23,
-    "Web監視": 21,
+    "Web監視": 22,
     "alfalfalfa.com": 20,
+    "はてなブックマーク": 18,
+    "映画.com": 18,
     "ケータイ Watch": 16,
-    "映画.com": 16,
-    "Gizmodo Japan": 15,
-    "AUTOMATON": 12,
-    "BE-PAL": 12,
+    "AUTOMATON": 15,
+    "Gizmodo Japan": 13,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
+    "BE-PAL": 11,
     "Impress Watch": 11,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
+    "ライフハッカー・ジャパン": 9,
     "窓の杜": 9,
-    "ポッカキット": 7,
-    "ライフハッカー・ジャパン": 7,
-    "Lmaga.jp": 6,
-    "PC Watch": 6,
-    "Togetter": 6,
-    "ITmedia NEWS": 5,
+    "ポッカキット": 8,
+    "Lmaga.jp": 7,
+    "Togetter": 7,
+    "PC Watch": 5,
+    "ITmedia NEWS": 4,
+    "デイリーポータルZ": 4,
     "オモコロ": 3,
-    "デイリーポータルZ": 3,
+    "J-CASTトレンド": 2,
     "Qiita": 2,
     "SOTOBIRA キャンピングカー": 2,
     "WIRED Japan": 2,
-    "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1
   },
   "importance_counts": {
     "1": 2,
-    "2": 71,
-    "3": 153,
-    "4": 39,
-    "5": 35
+    "2": 73,
+    "3": 156,
+    "4": 36,
+    "5": 33
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -162,61 +162,95 @@
       "count": 40
     },
     {
-      "tag": "テクノロジー",
-      "count": 37
-    },
-    {
       "tag": "SNS・ネット",
-      "count": 31
+      "count": 35
     },
     {
       "tag": "エンタメ",
-      "count": 31
+      "count": 34
+    },
+    {
+      "tag": "テクノロジー",
+      "count": 32
     },
     {
       "tag": "アプリ",
-      "count": 29
+      "count": 28
     },
     {
-      "tag": "Web更新",
-      "count": 21
+      "tag": "話題",
+      "count": 24
     }
   ],
   "top_sources": [
     {
       "source": "Gigazine",
-      "count": 28
+      "count": 25
     },
     {
       "source": "電ファミニコゲーマー",
       "count": 24
     },
     {
-      "source": "はてなブックマーク",
-      "count": 23
-    },
-    {
       "source": "Web監視",
-      "count": 21
+      "count": 22
     },
     {
       "source": "alfalfalfa.com",
       "count": 20
     },
     {
+      "source": "はてなブックマーク",
+      "count": 18
+    },
+    {
+      "source": "映画.com",
+      "count": 18
+    },
+    {
       "source": "ケータイ Watch",
       "count": 16
     },
     {
-      "source": "映画.com",
-      "count": 16
-    },
-    {
-      "source": "Gizmodo Japan",
+      "source": "AUTOMATON",
       "count": 15
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」",
+      "link": "https://gigazine.net/news/20261224-blood-language/",
+      "source": "Gigazine",
+      "published_label": "2026/12/24 20:00",
+      "importance": 4,
+      "tags": [
+        "プログラミング",
+        "テクノロジー",
+        "エンタメ",
+        "アプリ"
+      ]
+    },
+    {
+      "title": "『まのさば』Acaciaの新作『魔法少女ノ因習村』『配信少女ノ裏垢迷宮』の配信・二次創作ガイドラインが公開",
+      "link": "https://news.denfaminicogamer.jp/news/2612242j",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/24 19:22",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット",
+        "新作ゲーム"
+      ]
+    },
+    {
+      "title": "2026年12月24日のヘッドラインニュース",
+      "link": "https://gigazine.net/news/20261224-headline/",
+      "source": "Gigazine",
+      "published_label": "2026/12/24 19:18",
+      "importance": 4,
+      "tags": [
+        "アニメ"
+      ]
+    },
     {
       "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
       "link": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
@@ -294,39 +328,6 @@
       "importance": 5,
       "tags": [
         "エンタメ"
-      ]
-    },
-    {
-      "title": "日本語入力「Mozkey」v1.4.0が公開 ～候補ウィンドウ刷新、配色プリセットは26種類／3度の更新で完成度が高まる。打鍵音の再生やローマ字テーブルのプリセット切り替えも",
-      "link": "https://forest.watch.impress.co.jp/docs/news/2167774.html",
-      "source": "窓の杜",
-      "published_label": "2026/12/24 17:57",
-      "importance": 5,
-      "tags": [
-        "新作ゲーム",
-        "アプリ"
-      ]
-    },
-    {
-      "title": "ケモミミ少女のパン屋経営×ダンジョン探索アクションゲーム『アルタ』Nintendo Switch、PS5向けパッケージ版が発売開始。80ページにおよぶ設定資料集やサントラCDを同梱したコレクターズBOXも同時発売",
-      "link": "https://news.denfaminicogamer.jp/news/2612242f",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/24 17:54",
-      "importance": 4,
-      "tags": [
-        "ゲームハード",
-        "話題"
-      ]
-    },
-    {
-      "title": "【速報】ウィシュマさん訴訟で国が控訴",
-      "link": "https://www.47news.jp/15428288.html",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/24 17:54",
-      "importance": 4,
-      "tags": [
-        "規制・法律",
-        "事件・事故"
       ]
     }
   ],
@@ -69654,12 +69655,204 @@
         "不正アクセス",
         "情報セキュリティ"
       ]
+    },
+    "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "暗号技術",
+        "耐量子暗号",
+        "AI"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/20261224-486867/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "NURO光",
+        "ゲーミングルーター",
+        "ソニーネットワークコミュニケーションズ",
+        "光回線",
+        "通信"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/24/2000004376/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "ジェミニ",
+        "韓国",
+        "小学生",
+        "事件"
+      ]
+    },
+    "https://eiga.com/news/20261224/16/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "沖縄環太平洋国際映画祭",
+        "映画祭",
+        "ガリン・ヌグロホ",
+        "那覇市"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261224n": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "野原ひろし",
+        "昼メシの流儀",
+        "フィギュア",
+        "電ファミニコゲーマー"
+      ]
+    },
+    "https://newsdig.tbs.co.jp/articles/-/3182172": {
+      "category": "政治",
+      "importance": 4,
+      "keywords": [
+        "民主改革の会",
+        "小川淳也",
+        "解党",
+        "離党届"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2167689.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "ドスパラ",
+        "じゃんぱら",
+        "情報漏えい",
+        "不正アクセス",
+        "個人情報"
+      ]
+    },
+    "https://eiga.com/news/20261224/23/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "ナ・ホンジン",
+        "特集上映",
+        "シネマート新宿",
+        "韓国映画"
+      ]
+    },
+    "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "オープンモデル",
+        "ノートPC",
+        "Epoch AI",
+        "Claude"
+      ]
+    },
+    "https://gigazine.net/news/20261224-desktop-mate-ninomae-inanis-dlc/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "ホロライブ",
+        "一伊那尓栖",
+        "Desktop Mate",
+        "VTuber",
+        "DLC"
+      ]
+    },
+    "https://gigazine.net/news/20261224-china-rare-earth-export/": {
+      "category": "国際",
+      "importance": 4,
+      "keywords": [
+        "中国",
+        "レアアース",
+        "輸出制限",
+        "半導体",
+        "アメリカ"
+      ]
+    },
+    "https://gigazine.net/news/20261224-chinese-cyber-espionage-operation/": {
+      "category": "事件・事故",
+      "importance": 4,
+      "keywords": [
+        "スパイ活動",
+        "中国",
+        "Signal",
+        "サイバーセキュリティ",
+        "調査報道"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612242p": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "仮面ライダー",
+        "THE 仮面ライダークロニクル",
+        "映画",
+        "新作発表"
+      ]
+    },
+    "https://eiga.com/news/20261224/40/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "ラーマーヤナ",
+        "映画",
+        "インド映画",
+        "アクション",
+        "興行収入"
+      ]
+    },
+    "https://eiga.com/news/20261224/12/": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "仮面ライダー",
+        "THE 仮面ライダークロニクル",
+        "特撮",
+        "新レーベル"
+      ]
+    },
+    "https://togetter.com/li/2788606": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "梅沢富美男",
+        "雑巾",
+        "障がい者",
+        "SNS",
+        "炎上"
+      ]
+    },
+    "https://gigazine.net/news/20261224-claude-generate-lyrics/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Claude",
+        "AI",
+        "著作権",
+        "プロンプト",
+        "生成AI"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2167624.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "競輪",
+        "不正アクセス",
+        "基幹システム",
+        "個人情報漏えい",
+        "JKA"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは アウトドア で、全体の約16%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 74 件で、全体の約25%です。",
-    "Gigazine 由来の記事が最も多く、全体の約9%を占めています。"
+    "重要度4以上の記事は 69 件で、全体の約23%です。",
+    "Gigazine 由来の記事が最も多く、全体の約8%を占めています。"
   ]
 }
