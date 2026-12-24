@@ -2,12 +2,12 @@
   "date": "2026-12-24",
   "part": 2,
   "file": "part-02.json",
-  "sealed": false,
-  "count": 26,
+  "sealed": true,
+  "count": 94,
   "first_published": "2026-12-24T00:00:00Z",
-  "last_published": "2026-12-24T01:14:00Z",
-  "updated_at": "2026-12-24T01:19:01.114048Z",
-  "updated_label": "2026/12/24 10:19",
+  "last_published": "2026-12-24T03:00:00Z",
+  "updated_at": "2026-12-24T06:01:51.322610Z",
+  "updated_label": "2026/12/24 15:01",
   "items": [
     {
       "title": "数学者たちが20年かけてつくり上げた「サンドイッチ」の正体",
@@ -332,6 +332,894 @@
         "ゲーム"
       ],
       "importance": 4
+    },
+    {
+      "title": "タイ人をロシア軍のよう兵として戦闘強制か 訴え相次ぐ | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96578",
+      "source": "はてなブックマーク",
+      "published": "2026-12-23T21:19:35Z",
+      "published_label": "2026/12/24 06:19",
+      "summary": "ロシアによるウクライナへの軍事侵攻が長期化するなか、東南アジアのタイでは、偽の求人で勧誘され、強制的にロシア軍のよう兵として前線に送られたなどという訴えが相次いでいて、タイ政府はロシア側に対して実態の…",
+      "tags": [
+        "国際",
+        "政治",
+        "経済",
+        "規制・法律"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「アプリもOS機能も自分でバイブコーディング」できる99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2026/12/24/6128.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-23T22:33:04Z",
+      "published_label": "2026/12/24 07:33",
+      "summary": "Immortal Protocolsは、オープンソースのスマートフォン「Violet Phone」を米国で発表しました。価格は99ドル（約1万6000円）。 Violet Phoneは、Androidや他のLinuxベースのOSではなく、seL4マイクロカーネル上で動作する独自の「VioletOS」を搭載しています。VioletOSはMITライセンスで公開…",
+      "tags": [
+        "アプリ",
+        "ガジェット",
+        "国際",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ドスパラ、727万人超の個人情報流出か 銀行口座情報も",
+      "link": "https://japan.cnet.com/article/35256902/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-23T22:45:05Z",
+      "published_label": "2026/12/24 07:45",
+      "summary": "流出した恐れがあるのは、氏名、住所、生年月日、電話番号、メールアドレス、会員番号、銀行口座情報、見積もりや購入に関する情報など。法人の場合は法人名や部署名なども含まれる。具体的な項目は利用したサービスや登録内容によって異なる。 一方、クレジットカード情報や会員のログインパスワード、本人確認書類は含...",
+      "tags": [
+        "金融",
+        "テクノロジー",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "負荷試験って何やればいいの？ - freee Developers Hub",
+      "link": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T00:15:06Z",
+      "published_label": "2026/12/24 09:15",
+      "summary": "この記事は freee Developers Advent Calendar 2026 の 24 日目の記事です。 はじめまして。権限管理基盤チームでエンジニアをしている sei です。クリスマスイブですが、今日は負荷試験の話をします。 「負荷試験をやることになったけど、何をやればいいの？」 初めて負荷試験を担当したとき、私はまさにこの状態でした...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "なぜ正本という表現は好ましくないか",
+      "link": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T00:27:42Z",
+      "published_label": "2026/12/24 09:27",
+      "summary": "生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 最初は「AI特有の言い回しだし、人間側が慣れればいいか」と思うかもしれません。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考えて...",
+      "tags": [
+        "テクノロジー",
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "エキスパート・ジェネラリスト - Martin Fowler's Bliki (ja)",
+      "link": "https://bliki-ja.github.io/ExpertGeneralist",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T00:56:58Z",
+      "published_label": "2026/12/24 09:56",
+      "summary": "コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」と呼び、専門分野のスキルと同格に扱うべき第一...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "仕事を任せてもらえる、信頼される人になるには——櫛井優介さんインタビュー",
+      "link": "https://agend.jp/media/trusted941san/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T01:11:53Z",
+      "published_label": "2026/12/24 10:11",
+      "summary": "「働くしんどさ」とどう付き合っていくか———『エンジニアのための自己管理入門』著者、小田中育生さんインタビュー",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "『刃牙』シリーズのSNSなどでの二次利用が公認にッッ!!!!! 今後は「オイオイオイ」「死ぬわアイツ」などのコマを堂々と使ってよしッ!!! | ゲーム・エンタメ最新情報のファミ通.com",
+      "link": "https://www.famitsu.com/article/202612/98406",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T01:14:25Z",
+      "published_label": "2026/12/24 10:14",
+      "summary": "株式会社KADOKAWA（本社：東京都千代田区）は、当社が提供する二次利用の管理・収益分配サービス「CSP（クリエイターサポートプログラム／呼称：シーエスピー）」が、株式会社 秋田書店（本社：東京都文京区）の格闘マンガの金字塔「刃牙」シリーズが、KADOKAWAが提供する二次利用の管理・収益分配サービス「CSP（クリエ...",
+      "tags": [
+        "ゲーム",
+        "SNS・ネット",
+        "エンタメ",
+        "規制・法律"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2167512.html",
+      "source": "窓の杜",
+      "published": "2026-12-24T01:15:00Z",
+      "published_label": "2026/12/24 10:15",
+      "summary": "PDF加工ソフト「pdf_as」が12月11日、v2.00へとメジャーアップデートされた。12月20日にはv2.01も公開されている。新版は「Rust」言語とアプリフレームワーク「Tauri 2」で全面的に作り直された。",
+      "tags": [
+        "プログラミング",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「文庫この新刊！」評者・岩井圭也さんが選ぶ 文庫、今年の３点 想像の橋、旅人のように他人のように",
+      "link": "https://book.asahi.com/article/17148997",
+      "source": "Web監視",
+      "published": "2026-12-24T01:19:01.555436Z",
+      "published_label": "2026/12/24 10:19",
+      "summary": "好書好日の新着記事を検知しました。",
+      "tags": [
+        "Web更新",
+        "読書",
+        "文庫この新刊！"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "サボテン店の初売りに400人の行列ができた…池袋の百貨店の屋上を｢多肉植物の聖地｣に変えた3代目のアイデア",
+      "link": "https://president.jp/articles/-/124790",
+      "source": "Web監視",
+      "published": "2026-12-24T01:19:02.456218Z",
+      "published_label": "2026/12/24 10:19",
+      "summary": "同業者に笑われた1枚の写真",
+      "tags": [
+        "Web更新",
+        "ビジネス"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【無料配布】客のカバンに骨董品をパズルのように詰めて売るローグライク『Fortune Seller』Epic Games Storeにて無料で配布中。12月25日午前1時まで",
+      "link": "https://news.denfaminicogamer.jp/news/261224e",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-24T01:19:25Z",
+      "published_label": "2026/12/24 10:19",
+      "summary": "毎週値上がりする家賃を、骨董品を売って払い続ける。カバンのマスをすべて埋めれば売り上げにボーナスが付く。12月25日午前1時まで",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【本日みつけたお買い得品】ASUSのRTX 5060 Ti搭載ビデオカードが約1万5千円引き",
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167522.html",
+      "source": "PC Watch",
+      "published": "2026-12-24T01:21:37Z",
+      "published_label": "2026/12/24 10:21",
+      "summary": "Amazonにおいて、ASUSのビデオカード「PRIME GeForce RTX 5060 Ti 8GB GDDR7 OC Edition」が 11月30日の価格から1万5,660円引きで、10万6,567円 にて購入可能だ。",
+      "tags": [
+        "ガジェット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
+      "link": "https://levtech.jp/media/detail_999/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T01:22:33Z",
+      "published_label": "2026/12/24 10:22",
+      "summary": "CrystalMark株式会社 代表取締役／ソフトウェア開発者 hiyohiyo（宮崎 典行） 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「CrystalDisk…",
+      "tags": [
+        "テクノロジー",
+        "健康",
+        "個人開発",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "中国製高性能AIモデル「GLM-5.4」がオープンウェイトモデルとして無償公開される",
+      "link": "https://gigazine.net/news/20261224-glm-5-4-open-weight/",
+      "source": "Gigazine",
+      "published": "2026-12-24T01:30:00Z",
+      "published_label": "2026/12/24 10:30",
+      "summary": "中国企業のZ.aがAIモデル「GLM-5.4」をオープンウェイトモデルとして公開しました。続きを読む...",
+      "tags": [
+        "国際",
+        "グラビア"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "頑張らない日のごちそう。レンチンで土鍋ごはんとおかずが作れる「かとはん」",
+      "link": "https://www.lifehacker.jp/article/machi-ya-katohan-end-996804/",
+      "source": "ライフハッカー・ジャパン",
+      "published": "2026-12-24T01:30:00Z",
+      "published_label": "2026/12/24 10:30",
+      "summary": "有田焼の土鍋どんぶり「かとはん」は電子レンジで1合のごはんを炊ける調理器具。専用の中皿でおかずの同時調理ができるほか直火調理や冷蔵保存にも対応し毎日の自炊を手軽にします。",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "サイバー被害の駆け込み先がパンク。AI攻撃でアメリカの対応現場がパンク",
+      "link": "https://www.gizmodo.jp/article/us-cyber-insurance-claims-surge-due-to-ai/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-24T01:30:00Z",
+      "published_label": "2026/12/24 10:30",
+      "summary": "米大手保険ブローカーMarshでのサイバー保険請求が、12月のある週で通常の10倍となる141件に急増。AIによる自動化された攻撃の激化により、対応にあたる専門家や弁護士の人手不足が深刻化し、企業のサポート体制がパンク状態にある。",
+      "tags": [
+        "国際",
+        "金融"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【朗報】美少女JKさん、手作りコスプレを披露した結果ｗｗｗ",
+      "link": "https://alfalfalfa.com/articles/11154668.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-24T01:30:35Z",
+      "published_label": "2026/12/24 10:30",
+      "summary": "1https://video.twimg.com/ext_tw_video/1659162823887564801/pu/vid/540x960/bsGNmRMvydxSdsZI.mp4 document.write('' + ''); 関連記事 【画像】「#今年も残りわずかなので今年一番伸びたコスプレを貼る」に力作が続々集まる ...",
+      "tags": [
+        "グラビア"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【本日みつけたお買い得品】ビッグサイズのカルビー「ピザポテト」×12袋が473円引き。ポリンキーもお買い得！",
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167535.html",
+      "source": "PC Watch",
+      "published": "2026-12-24T01:41:14Z",
+      "published_label": "2026/12/24 10:41",
+      "summary": "Amazonにおいて、スナック菓子がお買い得だ。カルビー「ピザポテトBIG」(126g)×12袋セットは、 12月21日の価格から263円引きと210円引きクーポンで、3,329円 にて購入できる。チーズとトマト、スパイスの複雑な味わいが楽しめるという、ピザ風ポテトチップス。満足感ある126g入りのビッグサイズだ。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "HPの学校向けPCが発熱事故。しかも日本とアメリカで発生",
+      "link": "https://www.gizmodo.jp/article/2612-hp-chromebook-overheating-issue/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-24T01:45:00Z",
+      "published_label": "2026/12/24 10:45",
+      "summary": "HP製Chromebook2機種で日米で発熱事故が発生。日本では児童がやけどを負いました。",
+      "tags": [
+        "国際",
+        "事件・事故",
+        "生活・社会"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "寒い季節のスマホ操作に便利！エレコムのタッチペンがAmazonでセール中【本日みつけたお買い得情報】",
+      "link": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167538.html",
+      "source": "窓の杜",
+      "published": "2026-12-24T01:45:04Z",
+      "published_label": "2026/12/24 10:45",
+      "summary": "Amazon.co.jpのエレコムのストアでは各種周辺機器のセールが行われており、タッチペンが割引価格で販売されています。",
+      "tags": [
+        "ガジェット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG",
+      "link": "https://tech.iimon.co.jp/entry/2026/12/24",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T01:47:51Z",
+      "published_label": "2026/12/24 10:47",
+      "summary": "こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ソニーのゲーミングイヤホン＆ヘッドセット「INZONE」が安い！Amazonでセール中【本日みつけたお買い得情報】",
+      "link": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167557.html",
+      "source": "窓の杜",
+      "published": "2026-12-24T01:50:55Z",
+      "published_label": "2026/12/24 10:50",
+      "summary": "Amazon.co.jpのソニー（SONY）のストアでは現在、ゲーミングイヤホン・ヘッドセット「INZONE」シリーズのセールが行われています。",
+      "tags": [
+        "ガジェット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "AnthropicがOSSの脆弱性をスキャンして2万1000件以上の修正パッチを提出したことを報告",
+      "link": "https://gigazine.net/news/20261224-oss-scanner-report/",
+      "source": "Gigazine",
+      "published": "2026-12-24T01:51:00Z",
+      "published_label": "2026/12/24 10:51",
+      "summary": "Anthropicが提供している無料AIセキュリティスキャンサービスの「OSS Scanner」が、リリースから2カ月で594のプロジェクトに使われたことが分かりました。合計で2万1337件のパッチ適用に役立ったそうです。続きを読む...",
+      "tags": [
+        "セキュリティ",
+        "新作ゲーム",
+        "アプリ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24T01:51:08Z",
+      "published_label": "2026/12/24 10:51",
+      "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した。",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "国際"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "五十嵐孝司氏と小島文美氏がふたたびタッグ！新作『Bloodstained: The Scarlet Engagement』キービジュアルが美しすぎる。W主人公「レオ」「アレックス」の美しい容姿が、美麗なタッチで描かれる",
+      "link": "https://news.denfaminicogamer.jp/news/261224h",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-24T01:51:09Z",
+      "published_label": "2026/12/24 10:51",
+      "summary": "2027年発売予定のゴシックホラー・アクションRPG。W主人公「レオ」「アレックス」の美しい容姿が、美麗なタッチで描かれる",
+      "tags": [
+        "新作ゲーム"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "「マルウェア入りMod」相次ぐSteamワークショップ、人気ポテトローグライク『Brotato』も被害に。新規投稿を一時凍結、 今後のModは“審査制”に移行",
+      "link": "https://automaton-media.com/articles/newsjp/brotato-20261224-486833/",
+      "source": "AUTOMATON",
+      "published": "2026-12-24T01:53:01Z",
+      "published_label": "2026/12/24 10:53",
+      "summary": "Evil Empireは12月23日、『Brotato』について、Steamワークショップが一時的に停止されていると発表した。いわゆる“マルウェア入りMod”の増加によるもので、今後は審査制を採るようだ。",
+      "tags": [
+        "セキュリティ",
+        "話題"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【動画】美人店員のラーメン屋、うまそうｗｗｗｗｗｗｗ【Pickup23081816】",
+      "link": "https://alfalfalfa.com/articles/11154376.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-24T01:59:10Z",
+      "published_label": "2026/12/24 10:59",
+      "summary": "document.addEventListener(\"DOMContentLoaded\",function(){var ua=navigator.userAgent;if(/iPhone|iPod|Android.*Mobile|Windows Phone/i.test(ua)){var link=document.createElement(\"link\"…",
+      "tags": [
+        "グルメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2167537.html",
+      "source": "PC Watch",
+      "published": "2026-12-24T02:00:00Z",
+      "published_label": "2026/12/24 11:00",
+      "summary": "マウスコンピューターは12月24日、iiyamaブランドから、最大240Hz表示に対応した27型フルHD(1,920×1,080ドット)湾曲ゲーミングモニター「G-MASTER GCB2784HSU-B1A」を発売した。価格は2万7,940円。",
+      "tags": [
+        "ガジェット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]",
+      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2166215.html",
+      "source": "PC Watch",
+      "published": "2026-12-24T02:00:00Z",
+      "published_label": "2026/12/24 11:00",
+      "summary": "開発のきっかけは、Strataで大規模なLLMを動かせるPCが欲しいというユーザーの声だった。これを受けてパソコン工房を運営するユニットコムが用意したのは、同一GPU 2基構成から、異なるGPUを組み合わせたものまで、全8構成のAI PCだった。「SOLUTION∞ Workstation」ブランドの製品で、直販価格は59万9,800円からだ。",
+      "tags": [
+        "AI",
+        "テクノロジー"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「ソブリンAI」とは何か？──AIスタックから各国の戦略、日本の安全保障まで",
+      "link": "https://wired.jp/article/vol60-the-anatomy-of-sovereign-ai/",
+      "source": "WIRED Japan",
+      "published": "2026-12-24T02:00:00Z",
+      "published_label": "2026/12/24 11:00",
+      "summary": "いま世界各国が関心を寄せる「ソブリンAI」の基礎を押さえながら、日本がAI主権を確保するための道筋を考える。",
+      "tags": [
+        "AI",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Valkey Orbのキーキャップがカッコよすぎるので、中国に見に行ってきました",
+      "link": "https://www.gizmodo.jp/article/fde1c19e-2d50-49e6-ae0a-fedafd6f5059/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-24T02:00:00Z",
+      "published_label": "2026/12/24 11:00",
+      "summary": "デフォルトキーマップがとてもいい。自作キーボードショップ「遊舎工房」とKeychronが共同開発を手がけるキーボード、「Keychron Valkey Orb（キークロン バルキー オーブ）」。1月27日にGIZMARTにてクラファン開始が…",
+      "tags": [
+        "国際",
+        "ガジェット",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "全然味に集中できないカウンター",
+      "link": "https://dailyportalz.jp/kiji/aji-syuchu-dekinai-counter",
+      "source": "デイリーポータルZ",
+      "published": "2026-12-24T02:00:00Z",
+      "published_label": "2026/12/24 11:00",
+      "summary": "先日、一蘭の通販サイトで味集中カウンターのキットが付いてくるラーメンセットが発売されたと知った。えっ！そんなの絶対ほしいじゃん。そして改造もしたいじゃん。",
+      "tags": [
+        "グルメ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "その酒は赤くて甘い！ 熊本の赤酒を飲む",
+      "link": "https://dailyportalz.jp/kiji/kumamoto-akazake",
+      "source": "デイリーポータルZ",
+      "published": "2026-12-24T02:00:00Z",
+      "published_label": "2026/12/24 11:00",
+      "summary": "熊本県で古くから飲まれてきたお酒、赤酒が甘くて非常に美味しい。そのまま飲んでもいいし、料理に使ってもいいという、万能な感じだ。",
+      "tags": [
+        "グルメ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "ドウェイン・ジョンソンらが「ジュマンジ」最終章を語る ジャック・ブラック「これはお別れ公演」【会見レポート】",
+      "link": "https://eiga.com/news/20261224/10/",
+      "source": "映画.com",
+      "published": "2026-12-24T02:00:00Z",
+      "published_label": "2026/12/24 11:00",
+      "summary": "人気シリーズ最終章となる映画「ジュマンジ オープンワールド」（12月25日公開）のグローバル記者会見が、このほどメキシコのリビエラ・マヤで開催された。登壇したのは、ドウェイン・ジョンソン、ケビン...",
+      "tags": [
+        "話題",
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "スリムクラブ真栄田、ブチ切れ",
+      "link": "https://alfalfalfa.com/articles/11154670.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-24T02:00:01Z",
+      "published_label": "2026/12/24 11:00",
+      "summary": "1スリムクラブ真栄田 @slimmaeken 生活が上手くいっていない素人で性格悪いやつがネットで1人が何回も叫んでいるだけだろ。面白かっただろ。 — (@slimmaeken) [引用元] Yahoo!ニュース @YahooNewsTopics 【今年のM-1グランプリ 酷評の背景】 https://news.yah...",
+      "tags": [
+        "生活・社会",
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "高齢化すすむ団地の商店街の夜市に3万人！ 若い世代が店を出し始めたワケとは？ 49年続いた町中華は食堂とスタジオに 落合団地・多摩ニュータウン",
+      "link": "https://suumo.jp/journal/2026/12/24/222967/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T02:00:11Z",
+      "published_label": "2026/12/24 11:00",
+      "summary": "不動産・住宅サイト SUUMO > SUUMOジャーナル > 街・地域 > 高齢化すすむ団地の商店街の夜市に3万人！ 若い世代が店を出し始めたワケとは？ 49年続いた町中華は食堂とスタジオに 落合団地・多摩ニュータウン",
+      "tags": [
+        "アニメ",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "梅沢富美男さんが障害を持つ人が縫ったという雑巾を購入したと報告→障害児の親だという人が「複雑」とコメント、さまざまな反応が寄せられる",
+      "link": "https://togetter.com/li/2788606",
+      "source": "Togetter",
+      "published": "2026-12-24T02:02:48Z",
+      "published_label": "2026/12/24 11:02",
+      "summary": "梅沢富美男さんが障害を持つ人が縫ったという雑巾を購入したと報告→障害児の親だという人が「複雑」とコメント、さまざまな反応が寄せられる",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
+      "link": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
+      "source": "Gigazine",
+      "published": "2026-12-24T02:07:00Z",
+      "published_label": "2026/12/24 11:07",
+      "summary": "OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。続きを読む...",
+      "tags": [
+        "AI",
+        "科学・研究"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "OpenAIがIntel搭載MacでのChatGPTとCodexのサポートを終了",
+      "link": "https://gigazine.net/news/20261224-intel-mac-support-chatgpt-codex-end/",
+      "source": "Gigazine",
+      "published": "2026-12-24T02:13:00Z",
+      "published_label": "2026/12/24 11:13",
+      "summary": "OpenAIがIntel搭載MacにおけるChatGPTのデスクトップアプリおよびCodex CLI、Codex IDE拡張機能のサポートを終了すると発表しました。続きを読む...",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "アプリ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "「市長もそうくんじゃけん」岡山県総社市長が保護した捨て猫「そうくん」、その爆睡する様子を映した動画が今一番熱いカップルみたい",
+      "link": "https://togetter.com/li/2788613",
+      "source": "Togetter",
+      "published": "2026-12-24T02:16:10Z",
+      "published_label": "2026/12/24 11:16",
+      "summary": "「市長もそうくんじゃけん」岡山県総社市長が保護した捨て猫「そうくん」、その爆睡する様子を映した動画が今一番熱いカップルみたい",
+      "tags": [
+        "政治"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【速報】中国大使館に🔪私的突入した自衛隊幹部の村田晃大、執行猶予の判決で即日釈放",
+      "link": "https://www.47news.jp/15425663.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T02:19:15Z",
+      "published_label": "2026/12/24 11:19",
+      "summary": "在日中国大使館に侵入したなどとして、建造物侵入や銃刀法違反、脅迫の罪に問われた陸上自衛隊えびの駐屯地所属だった元3等陸尉村田晃大被告（24）に、東京地裁は24日、拘禁刑1年6月、保護観察付き執行猶予4年の判決を言い渡した。",
+      "tags": [
+        "国際",
+        "規制・法律",
+        "事件・事故"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24T02:21:00Z",
+      "published_label": "2026/12/24 11:21",
+      "summary": "氏名や住所、銀行口座情報、購入情報などが含まれる一方、クレジットカード情報は含まれていないという。",
+      "tags": [
+        "セキュリティ",
+        "金融"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "DDR5値引きでも売れず、スポット価格が12月に16%下落。NANDは底打ちか",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2167542.html",
+      "source": "PC Watch",
+      "published": "2026-12-24T02:24:24Z",
+      "published_label": "2026/12/24 11:24",
+      "summary": "DDR5メモリは値引きしても買い手の反応が鈍く、12月に入って価格の下落が鮮明になってきた。TrendForceは12月23日(台湾時間)、メモリのスポット価格に関する週報を発表。これによれば、DDR5 2Gx8チップの価格が12月初旬から22日までに16%下落した。",
+      "tags": [
+        "ガジェット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "「マス目にネコを詰めていくゲーム」に“ネコ切る機能”を入れて…→開発者がファンの声に「断固NO」で動画アンサーし大注目集まる",
+      "link": "https://news.denfaminicogamer.jp/news/261224d",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-24T02:29:44Z",
+      "published_label": "2026/12/24 11:29",
+      "summary": "「傷つけません。なでるんです！」と愛情爆発。“ネコファースト”な姿勢にユーザーから称賛の声相次ぐ。癒し系パズルゲーム『Catomino』が開発中",
+      "tags": [
+        "ゲーム",
+        "テクノロジー",
+        "話題"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【文春】陸自OB阿部亮容疑者「塀の中でも訓練を続けられる」",
+      "link": "https://alfalfalfa.com/articles/11154678.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-24T02:30:45Z",
+      "published_label": "2026/12/24 11:30",
+      "summary": "4日間のリンチを受けた2日後、命を落とした3等陸尉。この“6日間”で、容疑者らはどんな隠蔽工作を行ったのか。そして小泉防衛相はなぜ、死亡把握から“75日間”も事件を放置し続けたのか。徹底取材で深層に迫る。 ▶被害者に「身体の傷を隠せ」 共犯者には「ケータイを...",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Windows標準搭載の「フォト」をAIエージェントで高速化・高機能化した際に得た教訓をMicrosoftが解説",
+      "link": "https://gigazine.net/news/20261224-microsoft-photos-ai/",
+      "source": "Gigazine",
+      "published": "2026-12-24T02:35:00Z",
+      "published_label": "2026/12/24 11:35",
+      "summary": "MicrosoftはAIエージェントを活用してWindowsの写真管理アプリ「フォト」のフロントエンドをゼロから書き直したことを2026年11月に発表しました。AIエージェントを活用した開発過程で得られた知見について、Microsoftが公式ブログ「Command Line」で解説しています。続きを読む...",
+      "tags": [
+        "テクノロジー",
+        "アプリ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "世界184か国で外国人観光客が減ってる唯一の国はどこでしょう？",
+      "link": "https://www.gizmodo.jp/article/2612-us-decline-in-foreign-tourists/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-24T02:35:00Z",
+      "published_label": "2026/12/24 11:35",
+      "summary": "2025年、世界184か国の観光業の経済効果を調べた結果、海外からの旅行客による消費が減ることが予想されたのは、この国でした。",
+      "tags": [
+        "旅行",
+        "経済"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "10数年楽しんできたONE PIECE、不快さの許容値を超えたという投稿に共感の声…理由は少年心で楽しめない、作風の変化、魅力を感じないキャラの量産、女性キャラの描かれ方",
+      "link": "https://togetter.com/li/2788605",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T02:37:01Z",
+      "published_label": "2026/12/24 11:37",
+      "summary": "フル宮 @FullMiya0123 十数年ワンピほぼ黙って楽しんでたけど不快さの許容値を超えたから船降ります。理由は4つ、1つ目は少年心で楽しめる内容ではなくなったこと2つ目は作風の変化3つ目は魅力を感じないキャラの量産4つ目は女性キャラの描かれ方 #今週のワンピ 2026-12-21 12:26:37 フル宮 @FullMiya0123 昔ワンピース...",
+      "tags": [
+        "ゲーム",
+        "読書",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "キャンプサイトをすっきりと！ 便利なラック＆収納ギア６選",
+      "link": "https://www.bepal.net/archives/764469",
+      "source": "BE-PAL",
+      "published": "2026-12-24T02:39:12Z",
+      "published_label": "2026/12/24 11:39",
+      "summary": "使い勝手も見栄えもアップ！ キャンプサイトの収納ギア 調味料やランタン、小物など、気がつけばテーブルの上は道具でいっぱいに。ラックを取り入れて縦の空間を有効活用すれば、食事や調理のスペースを広く確保できます。お気に入りのギアを並べる楽しさも。生活感が出がちなゴミ箱にもこだわりたいところです。 かさばる道具もひとまとめに！ 大容量の収納バッグ 車への積み込み…",
+      "tags": [
+        "車中泊DIY",
+        "アウトドア",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG",
+      "link": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T02:40:41Z",
+      "published_label": "2026/12/24 11:40",
+      "summary": "※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは、Housiiでエンジニアをしている田中一城です。Speeeにエンジニアとして入社して、約2年が経ちました。 1年目は、実装やコードレビューを中心に、時には設計にも苦戦しながら、事業として必要な開発物をリリースすることを通じ...",
+      "tags": [
+        "テクノロジー",
+        "新作ゲーム",
+        "読書",
+        "グルメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開",
+      "link": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
+      "source": "Gigazine",
+      "published": "2026-12-24T02:41:00Z",
+      "published_label": "2026/12/24 11:41",
+      "summary": "日本のAI企業であるSakana AIが日本語音声合成モデル「LongTail-TTS」を公開しました。「吾輩」「麻布十番」「〆切」といった書き言葉を正しく読めるのが特徴です。続きを読む...",
+      "tags": [
+        "グラビア"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "実用性も遊び心も防災用にも！ キャンプで使いたいLEDライト7選",
+      "link": "https://www.bepal.net/archives/764471",
+      "source": "BE-PAL",
+      "published": "2026-12-24T02:41:43Z",
+      "published_label": "2026/12/24 11:41",
+      "summary": "小さくても頼れる！ コンパクトなLEDランタン ひとつ持っていると何かと重宝するコンパクトなLEDランタン。テーブルに置いたり、テント内につるしたりと、さまざまなシーンで活躍してくれます。小型ながら光量調節や複数の点灯モードを備えた、機能性に優れたモデルにも注目です。 持ち歩きにも便利！ コンパクトライト 夜間にトイレへ行くときや、車に荷物を取りに行くとき…",
+      "tags": [
+        "アウトドア",
+        "生活・社会",
+        "防災・避難",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "キャンプご飯がもっと楽しくなる！ 家でも外でも活躍する調理器具8選",
+      "link": "https://www.bepal.net/archives/764473",
+      "source": "BE-PAL",
+      "published": "2026-12-24T02:44:17Z",
+      "published_label": "2026/12/24 11:44",
+      "summary": "キャンプ飯のレパートリーが広がる！ フライパン＆鉄板 豪快な肉料理から、ちょっとおしゃれな朝ごはんまで。ひとつあるとさまざまな料理が楽しめる調理器具を集めました。自宅でも出番が多くなりそうなアイテムばかりです。 コンパクトに持ち運べる！ アウトドアクッカー 何かと荷物が多くなりがちなキャンプでは、収納性も調理器具選びのポイント。複数の調理器具をひとまとめに…",
+      "tags": [
+        "アウトドア",
+        "車中泊DIY",
+        "グルメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "来年、富士フイルムから固定レンズの1インチカメラが出る？",
+      "link": "https://www.gizmodo.jp/article/2612-fujifilm-1-inch-fixed-lens-camera-rumor/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-24T02:45:00Z",
+      "published_label": "2026/12/24 11:45",
+      "summary": "富士フイルムから2027年3月に金属ボディの1インチセンサー搭載カメラが登場するという噂が出ています。X100の小型版なら熱い！",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "人気のHARIOやベルモントもお買い得！ 家でも外でも楽しめるコーヒーギア10選",
+      "link": "https://www.bepal.net/archives/764475",
+      "source": "BE-PAL",
+      "published": "2026-12-24T02:47:06Z",
+      "published_label": "2026/12/24 11:47",
+      "summary": "豆を挽く時間も楽しみたい！ 手挽きコーヒーミル せっかくなら、コーヒー豆を挽くところから楽しんでみませんか？ 電源不要の手挽きミルなら、キャンプやピクニックなどにも気軽に持ち出せます。 お気に入りのスタイルで楽しむ！ コーヒードリッパー＆抽出器具 コンパクトなドリッパーから、本格的なエスプレッソを楽しめるアイテムまで。いつもとは違う抽出方法にチャレンジして…",
+      "tags": [
+        "話題",
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "家でも使いたくなるアウトドアチェア8選",
+      "link": "https://www.bepal.net/archives/764478",
+      "source": "BE-PAL",
+      "published": "2026-12-24T02:49:52Z",
+      "published_label": "2026/12/24 11:49",
+      "summary": "ゆったりと身体を預けられるリラックスチェア キャンプでは、何もせずにのんびり過ごす時間も楽しみたいですよね。背もたれの角度を調整できるタイプや、身体を包み込むような座り心地のチェアを集めました。 地面に近い目線で楽しむロースタイルチェア 座面が低く、足を伸ばしてくつろぎやすいローチェア。焚き火を囲むときや、ローテーブルと組み合わせて使うのにもおすすめです。…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "フォントそのものにOSを組み込んでコマンドを実行できる「Shellvetica」が登場",
+      "link": "https://gigazine.net/news/20261224-shellvetica/",
+      "source": "Gigazine",
+      "published": "2026-12-24T02:50:00Z",
+      "published_label": "2026/12/24 11:50",
+      "summary": "文字の見た目を変更するために使われるフォントにUNIXライクなOSを丸ごと組み込んだ「Shellvetica」が登場しました。Shellveticaをインストールしてテキストエディターでフォントを切り替えるだけでコマンドの実行やテキストの編集などが可能です。続きを読む...",
+      "tags": [
+        "テクノロジー",
+        "アプリ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "冬のお出かけに欠かせない！ アウトドアブランドのあったか小物7選",
+      "link": "https://www.bepal.net/archives/764481",
+      "source": "BE-PAL",
+      "published": "2026-12-24T02:52:16Z",
+      "published_label": "2026/12/24 11:52",
+      "summary": "冷えやすい手元をあたたかく！ 防寒グローブ 通勤や通学、自転車での移動など、冬の外出時に冷えが気になる手元。せっかくなら、あたたかさだけでなく使い勝手にもこだわりたいですね。着用したままスマートフォンを操作できるタイプや、きれいめな服装にも合わせやすいグローブをピックアップしました。 冬のおしゃれも楽しみたい！ ニット帽＆防寒キャップ アウターが主役になり…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "NASAボイジャー1号の復旧に成功、解決の鍵は45年前の記録",
+      "link": "https://www.cnn.co.jp/fringe/35256930.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T02:53:10Z",
+      "published_label": "2026/12/24 11:53",
+      "summary": "1977年に打ち上げられたNASAの探査機ボイジャー1号と2号は現在、恒星間空間を航行している/NASA/JPL-Caltech （CNN） 地球から最も遠く離れた宇宙空間を飛行している米航空宇宙局（NASA）の探査機「ボイジャー1号」が、1カ月以上も続いた障害を経て、科学データの送信を再開した。 49年前に打ち上げられたボイジャー1号...",
+      "tags": [
+        "科学・研究",
+        "テクノロジー",
+        "経済",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "野鳥観察からライブ、子どもの応援まで！ 楽しみが広がる双眼鏡6選",
+      "link": "https://www.bepal.net/archives/764483",
+      "source": "BE-PAL",
+      "published": "2026-12-24T02:54:38Z",
+      "published_label": "2026/12/24 11:54",
+      "summary": "気軽に持ち歩きたい！ コンパクトな双眼鏡 運動会や部活動の試合では、観客席からわが子の姿を見つけるのに苦労することも。双眼鏡があれば、離れた場所からでも子どもたちの表情や頑張る姿を見ることができます。普段から気軽に持ち歩くなら、軽量でコンパクトなタイプが便利です。 自然のなかで新たな発見を！ アウトドア向け双眼鏡 ハイキング中に聞こえてきた鳥のさえずりや、…",
+      "tags": [
+        "エンタメ",
+        "アウトドア",
+        "健康",
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "povo、浅草寺と住吉大社でおみくじ開催 新規登録でデータ使い放題10回分も",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167604.html",
+      "source": "ケータイ Watch",
+      "published": "2026-12-24T02:55:34Z",
+      "published_label": "2026/12/24 11:55",
+      "summary": "KDDI、沖縄セルラー、KDDI Digital Lifeの3社は、オンライン専用ブランド「povo2.0」で「ギガ開運！新規登録キャンペーン」を実施する。31日から浅草寺（東京都台東区）と住吉大社正面参道（大阪市住吉区）でオリジナルおみくじを引ける無料イベントを開催する。開催期間は、浅草寺宝蔵門横が31日～2027年1月8日、住吉大社正面参道が31日～2…",
+      "tags": [
+        "ガジェット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ソフトバンク、「Starlink Mobile V2」活用へ――スマホ直接通信で高速データ通信・音声通話",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167580.html",
+      "source": "ケータイ Watch",
+      "published": "2026-12-24T02:55:41Z",
+      "published_label": "2026/12/24 11:55",
+      "summary": "ソフトバンクは24日、衛星とスマホの直接通信サービスのさらなる展開に向け、次世代衛星「Starlink Mobile V2」の活用に関する契約をスペースXと締結したと発表した。",
+      "tags": [
+        "ガジェット",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ソロキャンプからファミリーキャンプまで、おすすめのテント7選",
+      "link": "https://www.bepal.net/archives/764485",
+      "source": "BE-PAL",
+      "published": "2026-12-24T02:57:21Z",
+      "published_label": "2026/12/24 11:57",
+      "summary": "自分のキャンプスタイルに合うテントは？ 形状別の特徴をチェック！ ひと口にテントといっても、形状によって設営方法や居住性は異なります。まずは代表的な4つのタイプの特徴を押さえておきましょう。 ・ドーム型ポールを交差させて立ち上げるタイプが一般的。比較的扱いやすいモデルが多く、キャンプ初心者にも取り入れやすい形状です。 ・ワンポール型中央にポールを立てるシン…",
+      "tags": [
+        "アウトドア",
+        "スポーツ",
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」",
+      "link": "https://gigazine.net/news/20261224-present-winter-2026/",
+      "source": "Gigazine",
+      "published": "2026-12-24T03:00:00Z",
+      "published_label": "2026/12/24 12:00",
+      "summary": "アンケートに答えるだけ！GIGAZINEからのクリスマスプレゼントが当たるかもしれない大放出企画が始まります。今回のプレゼントは全部で42品目。GIGAZINEでレビューした機器、取材先で手に入れたグッズなどをプレゼントします。「GIGAZINE読者は一体何者なのか？」というリサーチも兼ねているので、「プレゼントはいらないけどアンケートには協力してもイイヨ…",
+      "tags": [
+        "テクノロジー",
+        "ゲーム",
+        "読書",
+        "グルメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「1人でいたい。でも、世界は広げたい」そんな願いを叶える図書館が広尾にあった",
+      "link": "https://www.lifehacker.jp/article/2612-moso-library-serendipity/",
+      "source": "ライフハッカー・ジャパン",
+      "published": "2026-12-24T03:00:00Z",
+      "published_label": "2026/12/24 12:00",
+      "summary": "1人で過ごしたいけれど、新しい出会いや発見もほしい。東京・広尾の「妄想図書室」は、本を通じて人とゆるやかにつながれる私設図書館です。図書館に救われた経験を持つ発起人に、無理に交流しなくても世界が広がる場所のつくり方と、自分の「やってみたい」を形にするヒントを聞きました。",
+      "tags": [
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "居心地のいいキャンプサイトをつくるタープ＆シェルター6選",
+      "link": "https://www.bepal.net/archives/755649",
+      "source": "BE-PAL",
+      "published": "2026-12-24T03:00:00Z",
+      "published_label": "2026/12/24 12:00",
+      "summary": "キャンプスタイルに合わせて選びたいタープ＆シェルター タープにはさまざまな形状があり、それぞれに異なる魅力があります。使用する人数やキャンプ場の区画の広さ、どんなふうに過ごしたいかを考えながら選んでみましょう。 ・ヘキサタープ六角形のタープ。曲線を描く美しいシルエットが特徴で、開放感のあるサイトづくりを楽しめます。 ・レクタタープ長方形のタープ。広い日陰を…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "冬こそ焚き火が楽しい！ 焚き火台＆便利ギア7選",
+      "link": "https://www.bepal.net/archives/752516",
+      "source": "BE-PAL",
+      "published": "2026-12-24T03:00:00Z",
+      "published_label": "2026/12/24 12:00",
+      "summary": "家族や仲間と炎を囲もう！ 本格派の焚き火台 寒い夜に焚き火を囲んで過ごす時間は格別です。以前から気になっていた、ちょっぴり値の張る焚き火台も、セール価格なら手が届くかも!? ソロキャンプにも！ 個性豊かなコンパクト焚き火台 小さな焚き火をじっくり楽しむのもいいもの。ソロキャンプやツーリングなど、荷物をコンパクトにまとめたいときにも便利なモデルを集めました。…",
+      "tags": [
+        "アウトドア",
+        "グラビア"
+      ],
+      "importance": 3
     }
   ]
 }
