@@ -1,85 +1,87 @@
 {
-  "generated_at": "2026-12-25T00:01:48.888672Z",
-  "generated_label": "2026/12/25 09:01",
+  "generated_at": "2026-12-25T01:14:38.876394Z",
+  "generated_label": "2026/12/25 10:14",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 44,
-    "アウトドア": 43,
+    "アウトドア": 42,
+    "テクノロジー": 41,
     "RVパーク": 40,
-    "テクノロジー": 40,
-    "SNS・ネット": 32,
-    "話題": 32,
-    "エンタメ": 29,
-    "アプリ": 24,
-    "グラビア": 24,
-    "生活・社会": 23,
-    "Web更新": 22,
+    "SNS・ネット": 38,
+    "話題": 34,
+    "エンタメ": 33,
+    "生活・社会": 24,
+    "Web更新": 23,
+    "グラビア": 23,
+    "アプリ": 22,
+    "AI": 19,
     "リリース": 19,
-    "事件・事故": 19,
-    "ゲーム": 18,
+    "読書": 19,
     "メディア": 18,
     "グルメ": 17,
-    "国際": 17,
-    "AI": 16,
-    "読書": 16,
+    "ゲーム": 17,
+    "事件・事故": 16,
     "アニメ": 15,
-    "政治": 15,
+    "ガジェット": 15,
+    "科学・研究": 15,
     "キャンピングカー": 14,
-    "科学・研究": 14,
-    "ガジェット": 12,
+    "国際": 14,
     "ポータブル電源": 12,
-    "旅行": 11,
-    "経済": 11,
     "防災・避難": 10,
+    "政治": 9,
+    "旅行": 9,
     "災害": 9,
+    "経済": 9,
     "防災": 9,
-    "スポーツ": 7,
-    "ビジネス": 7,
-    "新作ゲーム": 7,
+    "スポーツ": 8,
+    "新作ゲーム": 8,
+    "ビジネス": 6,
+    "規制・法律": 6,
     "車中泊DIY": 5,
     "プログラミング": 4,
-    "規制・法律": 4,
-    "ゲームハード": 3,
+    "セキュリティ": 3,
     "芸能": 3,
     "軽バン・ミニバン": 3,
-    "その他": 2,
-    "医療・薬": 2,
+    "ゲームハード": 2,
     "IT": 1,
     "イベント": 1,
     "インディーゲーム": 1,
+    "エッセイ": 1,
     "ゲームイベント": 1,
-    "セキュリティ": 1,
+    "チケットの裏に 作家と巡るアートとカルチャー": 1,
     "健康": 1,
+    "医療・薬": 1,
     "広報誌": 1,
-    "自動車": 1,
-    "金融": 1
+    "文芸": 1,
+    "考える": 1,
+    "自動車": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 38,
-    "はてなブックマーク": 29,
-    "Web監視": 22,
+    "alfalfalfa.com": 37,
+    "はてなブックマーク": 31,
+    "Web監視": 23,
     "電ファミニコゲーマー": 19,
     "映画.com": 16,
-    "Gigazine": 15,
-    "Gizmodo Japan": 13,
-    "ライフハッカー・ジャパン": 13,
+    "ライフハッカー・ジャパン": 14,
+    "Gizmodo Japan": 12,
     "PC Watch": 12,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "ケータイ Watch": 11,
-    "AUTOMATON": 10,
+    "Gigazine": 11,
+    "Togetter": 10,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
+    "ケータイ Watch": 9,
     "ポッカキット": 9,
-    "Lmaga.jp": 7,
-    "Togetter": 7,
-    "窓の杜": 7,
+    "AUTOMATON": 8,
+    "窓の杜": 8,
+    "ITmedia NEWS": 7,
+    "Lmaga.jp": 6,
     "BE-PAL": 5,
-    "ITmedia NEWS": 5,
-    "Impress Watch": 5,
-    "WIRED Japan": 3,
+    "Impress Watch": 4,
+    "WIRED Japan": 4,
+    "デイリーポータルZ": 4,
     "オモコロ": 3,
-    "デイリーポータルZ": 3,
     "SOTOBIRA キャンピングカー": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
@@ -87,11 +89,11 @@
     "Qiita": 1
   },
   "importance_counts": {
-    "1": 3,
-    "2": 84,
-    "3": 156,
+    "1": 4,
+    "2": 85,
+    "3": 155,
     "4": 32,
-    "5": 25
+    "5": 24
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -148,8 +150,8 @@
     "2026-11-06": 1,
     "2026-11-18": 1,
     "2026-12-04": 1,
-    "2026-12-24": 147,
-    "2026-12-25": 90
+    "2026-12-24": 119,
+    "2026-12-25": 118
   },
   "top_tags": [
     {
@@ -158,45 +160,45 @@
     },
     {
       "tag": "アウトドア",
-      "count": 43
+      "count": 42
+    },
+    {
+      "tag": "テクノロジー",
+      "count": 41
     },
     {
       "tag": "RVパーク",
       "count": 40
     },
     {
-      "tag": "テクノロジー",
-      "count": 40
-    },
-    {
       "tag": "SNS・ネット",
-      "count": 32
+      "count": 38
     },
     {
       "tag": "話題",
-      "count": 32
+      "count": 34
     },
     {
       "tag": "エンタメ",
-      "count": 29
+      "count": 33
     },
     {
-      "tag": "アプリ",
+      "tag": "生活・社会",
       "count": 24
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 38
+      "count": 37
     },
     {
       "source": "はてなブックマーク",
-      "count": 29
+      "count": 31
     },
     {
       "source": "Web監視",
-      "count": 22
+      "count": 23
     },
     {
       "source": "電ファミニコゲーマー",
@@ -207,19 +209,64 @@
       "count": 16
     },
     {
-      "source": "Gigazine",
-      "count": 15
+      "source": "ライフハッカー・ジャパン",
+      "count": 14
     },
     {
       "source": "Gizmodo Japan",
-      "count": 13
+      "count": 12
     },
     {
-      "source": "ライフハッカー・ジャパン",
-      "count": 13
+      "source": "PC Watch",
+      "count": 12
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "Amazonプライムビデオが2027年1月の新着作品を発表。『フルハウス』全8シーズンや映画『フルメタル・ジャケット』、『ルパン三世』のテレビスペシャル9作品がラインナップ",
+      "link": "https://news.denfaminicogamer.jp/news/2612252g",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/25 10:00",
+      "importance": 4,
+      "tags": [
+        "エンタメ",
+        "生活・社会",
+        "国際"
+      ]
+    },
+    {
+      "title": "世界190万人動のTWICEツアーファイナルがスクリーンに！ 「TWICE: THIS IS FOR...YOU」2月公開【メインビジュアル解禁】",
+      "link": "https://eiga.com/news/20261225/5/",
+      "source": "映画.com",
+      "published_label": "2026/12/25 10:00",
+      "importance": 5,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "海外勢「聖書アニメで日本を改宗できる」→約30年遅れと判明",
+      "link": "https://alfalfalfa.com/articles/11155001.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/25 09:30",
+      "importance": 5,
+      "tags": [
+        "アニメ",
+        "AI",
+        "政治",
+        "規制・法律"
+      ]
+    },
+    {
+      "title": "不正取引被害の「お名前.com」FX用VPS終了 ユーザー領域内に不正プログラム、データ返却不能",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
+      "source": "ITmedia NEWS",
+      "published_label": "2026/12/25 09:13",
+      "importance": 4,
+      "tags": [
+        "セキュリティ"
+      ]
+    },
     {
       "title": "【悲報】「面倒くさい」を頻繁に言うと認知症のサインか",
       "link": "https://alfalfalfa.com/articles/11154947.html",
@@ -239,6 +286,18 @@
       "importance": 5,
       "tags": [
         "テクノロジー"
+      ]
+    },
+    {
+      "title": "AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ",
+      "link": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/25 08:20",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "AI",
+        "プログラミング"
       ]
     },
     {
@@ -270,59 +329,6 @@
       "importance": 4,
       "tags": [
         "国際"
-      ]
-    },
-    {
-      "title": "父なしで姉の自分も働いてるカツカツな家計なのに中学1年生の弟がキャリア決済でTikTokに20万円程度課金していたことが判明…返金の連絡をはじめアドバイスが集まる",
-      "link": "https://togetter.com/li/2789118",
-      "source": "Togetter",
-      "published_label": "2026/12/25 07:56",
-      "importance": 5,
-      "tags": [
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-      "source": "ITmedia NEWS",
-      "published_label": "2026/12/25 07:42",
-      "importance": 5,
-      "tags": [
-        "AI",
-        "グラビア"
-      ]
-    },
-    {
-      "title": "TVアニメ『CLANNAD』全22話の再放送が決定！“人生”とも称される不朽の名作が「HDマスター版」で地上波初登場",
-      "link": "https://news.denfaminicogamer.jp/news/261225b",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/25 07:10",
-      "importance": 5,
-      "tags": [
-        "アニメ",
-        "生活・社会"
-      ]
-    },
-    {
-      "title": "AV1より圧縮効率が約30％高い動画コーデック「AV2」のオープンソースエンコーダー「SVT-AV2」の開発版が公開される",
-      "link": "https://gigazine.net/news/20261225-svt-av2/",
-      "source": "Gigazine",
-      "published_label": "2026/12/25 07:00",
-      "importance": 5,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "title": "画像を描かせながらAIに原稿相談、VRAM 32GBのRadeon AI PRO R9700ならできます [Sponsored]",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2165357.html",
-      "source": "PC Watch",
-      "published_label": "2026/12/25 06:30",
-      "importance": 4,
-      "tags": [
-        "AI",
-        "グラビア"
       ]
     }
   ],
@@ -70453,12 +70459,518 @@
         "質疑",
         "政治改革"
       ]
+    },
+    "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167915.html": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "iPhone Air",
+        "Amazon",
+        "セール",
+        "スマートフォン",
+        "割引"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155015.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "情報漏洩",
+        "大丸松坂屋",
+        "外商顧客",
+        "闇バイト",
+        "トクリュウ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154658.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "浜辺美波",
+        "画像",
+        "ウエスト",
+        "話題"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/25/2000004397/": {
+      "category": "規制・法律",
+      "importance": 5,
+      "keywords": [
+        "Meta",
+        "AIグラス",
+        "GDPR",
+        "プライバシー侵害",
+        "オランダ裁判所"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2167880.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Hermes Agent",
+        "AIエージェント",
+        "Nous Research",
+        "動画編集"
+      ]
+    },
+    "https://eiga.com/news/20261225/5/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "TWICE",
+        "ワールドツアー",
+        "コンサート",
+        "ドキュメンタリー",
+        "映画"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155001.html": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "聖書アニメ",
+        "日本",
+        "海外",
+        "話題"
+      ]
+    },
+    "https://www.yomiuri.co.jp/politics/20261225-GYT1T00023/": {
+      "category": "事件・事故",
+      "importance": 5,
+      "keywords": [
+        "陸上自衛隊",
+        "私的訓練",
+        "死亡事件",
+        "特別防衛監察",
+        "防衛省"
+      ]
+    },
+    "https://zenn.dev/route06/articles/ada3490bde22a4": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "コーディング",
+        "開発環境",
+        "ワークフロー"
+      ]
+    },
+    "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIエージェント",
+        "CLI",
+        "Go",
+        "ソフトウェア設計",
+        "エンジニア"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612252g": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "Amazonプライムビデオ",
+        "フルハウス",
+        "フルメタル・ジャケット",
+        "ルパン三世",
+        "新着作品"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/25/2000004312/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "生成AI",
+        "新入社員",
+        "ITmedia",
+        "漫画"
+      ]
+    },
+    "https://gigazine.net/news/20261225-catfish-transmissible-cancer/": {
+      "category": "科学・研究",
+      "importance": 4,
+      "keywords": [
+        "感染するがん",
+        "ナマズ",
+        "がん細胞",
+        "バーモント大学",
+        "研究チーム"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/series/suzukij/2167736.html": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "Suica",
+        "ウォークスルー改札",
+        "AirAuth",
+        "UWB",
+        "JR東日本"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/25/2000004396/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "お名前.com",
+        "FX",
+        "VPS",
+        "不正取引",
+        "セキュリティ"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612242g": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "人形の影",
+        "アクションRPG",
+        "魔女の泉",
+        "新作ゲーム",
+        "ゲームプレイトレーラー"
+      ]
+    },
+    "https://omocoro.jp/bros/kiji/603801/": {
+      "category": "読書",
+      "importance": 2,
+      "keywords": [
+        "オモコロ",
+        "本",
+        "読書",
+        "年末年始",
+        "おすすめ本"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-ai-startup-experiment-deficit/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "Claude Opus",
+        "AIエージェント",
+        "起業",
+        "実験"
+      ]
+    },
+    "https://wired.jp/review/akai-mpc-sample/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "AKAI",
+        "MPC Sample",
+        "サンプラー",
+        "ビートメイク",
+        "レビュー"
+      ]
+    },
+    "https://president.jp/articles/-/117182": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "BYD",
+        "中国EV",
+        "隠れ負債",
+        "EV戦争",
+        "自動車"
+      ]
+    },
+    "https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "GitHub Copilot",
+        "Agent Skills",
+        "VS Code",
+        "Qiita",
+        "開発"
+      ]
+    },
+    "https://www.gizmodo.jp/article/infobar-zero-review/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "INFOBAR ZERO",
+        "ガラケー",
+        "Gizmodo Japan",
+        "携帯電話"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1132985/": {
+      "category": "グルメ",
+      "importance": 3,
+      "keywords": [
+        "551蓬莱",
+        "新大阪駅",
+        "豚まん",
+        "行列緩和"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2167821.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "LG",
+        "ノートPC",
+        "Core Ultra",
+        "Ryzen AI",
+        "LG gram Pro"
+      ]
+    },
+    "https://www.m3tech.blog/entry/lean-quine": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Lean",
+        "Quine",
+        "エムスリー",
+        "テックブログ",
+        "定理証明"
+      ]
+    },
+    "https://note.com/yarlens_dei/n/nf6bf5eb9738e": {
+      "category": "芸能",
+      "importance": 3,
+      "keywords": [
+        "M-1グランプリ",
+        "ヤーレンズ",
+        "出井隼之介",
+        "お笑い"
+      ]
+    },
+    "https://www.gizmodo.jp/article/nasa_imap_heliosphere_boundary/": {
+      "category": "科学・研究",
+      "importance": 3,
+      "keywords": [
+        "NASA",
+        "太陽圏",
+        "探査機IMAP",
+        "宇宙観測"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2167780.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Nextorage",
+        "モバイルモニター",
+        "半固体バッテリ",
+        "アクセサリ",
+        "N/U"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-alt-tab-terminator-review/": {
+      "category": "アプリ",
+      "importance": 3,
+      "keywords": [
+        "Windows",
+        "ショートカット",
+        "Alt＋Tab",
+        "無料アプリ",
+        "Alt-Tab Terminator"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/column/teppan/2167468.html": {
+      "category": "アプリ",
+      "importance": 3,
+      "keywords": [
+        "アプリ",
+        "通知検索",
+        "Saksi",
+        "スマートフォン",
+        "ケータイ Watch"
+      ]
+    },
+    "https://togetter.com/li/2788864": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "クリスマス商戦",
+        "消費の二極化",
+        "小売",
+        "飲食",
+        "景気"
+      ]
+    },
+    "https://togetter.com/li/2788999": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "ワコール",
+        "男性用下着",
+        "SNS",
+        "話題"
+      ]
+    },
+    "https://eiga.com/news/20261224/41/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "アベンジャーズ ドゥームズデイ",
+        "SCREENX",
+        "4DX",
+        "映画",
+        "興行収入"
+      ]
+    },
+    "https://news.yahoo.co.jp/articles/7e9d5953c71b833910d1882fba38fb5f7b060c35": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "シカ",
+        "コーヒー店",
+        "埼玉県東松山市",
+        "侵入"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2167789.html": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "水曜日のダウンタウン",
+        "名探偵津田",
+        "TVer",
+        "見逃し配信"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1133501/": {
+      "category": "グルメ",
+      "importance": 3,
+      "keywords": [
+        "五感",
+        "おせち",
+        "大阪",
+        "洋菓子",
+        "店頭販売"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1133201/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "551蓬莱",
+        "コラボグッズ",
+        "阪急うめだ本店",
+        "丸山敬太"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1134027/": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "ブラッサム",
+        "錦戸亮",
+        "NHK朝ドラ",
+        "石橋静河"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154829.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "VTuber",
+        "体調不良",
+        "クリスマス",
+        "ネット話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154657.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "女子アナ",
+        "福岡",
+        "ビジュアル",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154592.html": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "Yahoo!知恵袋",
+        "LINEヤフー",
+        "質問",
+        "削除"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41671.html": {
+      "category": "エンタメ",
+      "importance": 1,
+      "keywords": [
+        "キャバ嬢",
+        "流出事件",
+        "動画",
+        "話題"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41675.html": {
+      "category": "事件・事故",
+      "importance": 2,
+      "keywords": [
+        "ポッカキット",
+        "グロ動画",
+        "メキシコ",
+        "閲覧注意"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11154755.html": {
+      "category": "政治",
+      "importance": 4,
+      "keywords": [
+        "民主改革",
+        "小川代表",
+        "解党",
+        "政治ニュース"
+      ]
+    },
+    "https://www.47news.jp/15430054.html": {
+      "category": "政治",
+      "importance": 5,
+      "keywords": [
+        "特別防衛監察",
+        "防衛相",
+        "陸上自衛隊",
+        "小泉進次郎",
+        "情報"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41672.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "工場",
+        "ベトナム人",
+        "事故",
+        "ベルトコンベア",
+        "死亡"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41668.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "動画",
+        "アフリカ",
+        "コンゴ",
+        "話題"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41670.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "美人女医",
+        "ロシア",
+        "医療",
+        "話題"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 車中泊 で、全体の約15%を占めています。",
     "アウトドア 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 57 件で、全体の約19%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約13%を占めています。"
+    "重要度4以上の記事は 56 件で、全体の約19%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約12%を占めています。"
   ]
 }
