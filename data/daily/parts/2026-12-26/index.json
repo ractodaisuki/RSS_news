@@ -1,22 +1,34 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T01:01:41.172253Z",
-  "updated_label": "2026/12/26 10:01",
-  "count": 90,
-  "part_count": 1,
+  "updated_at": "2026-12-26T06:03:14.430763Z",
+  "updated_label": "2026/12/26 15:03",
+  "count": 151,
+  "part_count": 2,
   "byte_budget": 71680,
   "parts": [
     {
       "part": 1,
       "file": "part-01.json",
       "path": "data/daily/parts/2026-12-26/part-01.json",
-      "count": 90,
-      "bytes": 68965,
-      "sealed": false,
+      "count": 92,
+      "bytes": 70755,
+      "sealed": true,
       "first_published": "2026-12-25T15:00:00Z",
-      "last_published": "2026-12-26T01:00:00Z",
+      "last_published": "2026-12-25T17:30:31Z",
       "first_label": "2026/12/26 00:00",
-      "last_label": "2026/12/26 10:00"
+      "last_label": "2026/12/26 02:30"
+    },
+    {
+      "part": 2,
+      "file": "part-02.json",
+      "path": "data/daily/parts/2026-12-26/part-02.json",
+      "count": 59,
+      "bytes": 44172,
+      "sealed": false,
+      "first_published": "2026-12-25T21:46:09Z",
+      "last_published": "2026-12-26T06:00:00Z",
+      "first_label": "2026/12/26 06:46",
+      "last_label": "2026/12/26 15:00"
     }
   ]
 }
