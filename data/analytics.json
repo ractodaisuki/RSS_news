@@ -1,79 +1,79 @@
 {
-  "generated_at": "2026-12-27T11:16:23.402185Z",
-  "generated_label": "2026/12/27 20:16",
+  "generated_at": "2026-12-27T12:59:01.799940Z",
+  "generated_label": "2026/12/27 21:59",
   "total_articles": 300,
   "tag_counts": {
-    "アウトドア": 47,
-    "エンタメ": 43,
+    "アウトドア": 45,
     "車中泊": 43,
+    "テクノロジー": 42,
     "RVパーク": 40,
-    "テクノロジー": 36,
-    "SNS・ネット": 32,
-    "生活・社会": 32,
-    "話題": 29,
+    "エンタメ": 39,
+    "生活・社会": 31,
+    "SNS・ネット": 30,
+    "話題": 28,
     "Web更新": 22,
     "読書": 22,
     "事件・事故": 21,
-    "国際": 21,
-    "ゲーム": 20,
+    "国際": 20,
     "リリース": 19,
-    "グルメ": 18,
+    "ゲーム": 18,
     "メディア": 18,
+    "グルメ": 17,
+    "アプリ": 15,
     "キャンピングカー": 15,
     "AI": 14,
-    "アプリ": 13,
-    "アニメ": 12,
+    "政治": 14,
+    "アニメ": 13,
+    "ガジェット": 12,
     "ポータブル電源": 12,
     "災害": 12,
-    "ガジェット": 10,
-    "グラビア": 10,
-    "プログラミング": 10,
-    "政治": 10,
-    "科学・研究": 10,
+    "経済": 12,
+    "グラビア": 11,
+    "科学・研究": 11,
     "防災・避難": 10,
-    "旅行": 9,
-    "経済": 9,
     "防災": 9,
+    "プログラミング": 7,
+    "旅行": 7,
     "スポーツ": 5,
+    "健康": 5,
     "ビジネス": 4,
-    "健康": 4,
-    "医療・薬": 3,
+    "金融": 4,
+    "Web開発": 3,
     "新作ゲーム": 3,
+    "芸能": 3,
     "規制・法律": 3,
     "軽バン・ミニバン": 3,
-    "金融": 3,
-    "Web開発": 2,
     "ゲームハード": 2,
-    "自動車": 2,
-    "芸能": 2,
+    "セキュリティ": 2,
+    "医療・薬": 2,
     "車中泊DIY": 2,
     "イベント": 1,
-    "セキュリティ": 1,
     "作家の読書道": 1,
     "個人開発": 1,
     "広報誌": 1,
     "愛でる": 1,
     "教育": 1,
-    "文芸": 1
+    "文芸": 1,
+    "自動車": 1
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 34,
+    "はてなブックマーク": 36,
     "Web監視": 22,
     "Gizmodo Japan": 20,
+    "ライフハッカー・ジャパン": 17,
     "電ファミニコゲーマー": 16,
-    "ライフハッカー・ジャパン": 15,
     "映画.com": 15,
-    "BE-PAL": 12,
-    "Qiita": 12,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
+    "BE-PAL": 10,
+    "Qiita": 10,
     "ポッカキット": 10,
     "AUTOMATON": 9,
+    "Gigazine": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Gigazine": 8,
-    "Togetter": 8,
+    "Togetter": 7,
     "Lmaga.jp": 5,
     "Impress Watch": 4,
     "ケータイ Watch": 4,
@@ -88,10 +88,10 @@
   },
   "importance_counts": {
     "1": 3,
-    "2": 64,
-    "3": 189,
+    "2": 68,
+    "3": 182,
     "4": 33,
-    "5": 11
+    "5": 14
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -150,41 +150,41 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 36,
-    "2026-12-27": 199
+    "2026-12-26": 26,
+    "2026-12-27": 209
   },
   "top_tags": [
     {
       "tag": "アウトドア",
-      "count": 47
-    },
-    {
-      "tag": "エンタメ",
-      "count": 43
+      "count": 45
     },
     {
       "tag": "車中泊",
       "count": 43
     },
     {
+      "tag": "テクノロジー",
+      "count": 42
+    },
+    {
       "tag": "RVパーク",
       "count": 40
     },
     {
-      "tag": "テクノロジー",
-      "count": 36
-    },
-    {
-      "tag": "SNS・ネット",
-      "count": 32
+      "tag": "エンタメ",
+      "count": 39
     },
     {
       "tag": "生活・社会",
-      "count": 32
+      "count": 31
+    },
+    {
+      "tag": "SNS・ネット",
+      "count": 30
     },
     {
       "tag": "話題",
-      "count": 29
+      "count": 28
     }
   ],
   "top_sources": [
@@ -194,7 +194,7 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 34
+      "count": 36
     },
     {
       "source": "Web監視",
@@ -205,23 +205,45 @@
       "count": 20
     },
     {
-      "source": "電ファミニコゲーマー",
-      "count": 16
+      "source": "ライフハッカー・ジャパン",
+      "count": 17
     },
     {
-      "source": "ライフハッカー・ジャパン",
-      "count": 15
+      "source": "電ファミニコゲーマー",
+      "count": 16
     },
     {
       "source": "映画.com",
       "count": 15
     },
     {
-      "source": "BE-PAL",
+      "source": "SOTOBIRA RVパーク",
       "count": 12
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "KDDIグループ企業 「AIに質問するだけのエンジニアに価値はない」",
+      "link": "https://alfalfalfa.com/articles/11155906.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/27 21:41",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "AI"
+      ]
+    },
+    {
+      "title": "SKハイニックスが8層32GBの「HBM4E」量産を前倒しで開始",
+      "link": "https://gigazine.net/news/20261227-sk-hynix-begins-mass-production-of-hbm4e/",
+      "source": "Gigazine",
+      "published_label": "2026/12/27 21:31",
+      "importance": 5,
+      "tags": [
+        "テクノロジー",
+        "経済"
+      ]
+    },
     {
       "title": "【悲報】米国、11月はAIを理由に2万992人が解雇 2027年「AI失業元年」か",
       "link": "https://alfalfalfa.com/articles/11155873.html",
@@ -235,7 +257,7 @@
       ]
     },
     {
-      "title": "『NIKKE』新SSRニケ「ドロシー：ゴッデス（CV:斎藤千和）」が実装決定！",
+      "title": "『NIKKE』新SSRニケ「ドロシー：ゴッデス（CV:斎藤千和）」が実装決定！新たなコラボ予告PVが公開、ゴッデス部隊が主役のコミカライズ作品『OVER ZONE』が2027年1月27日より「電撃マオウ」にて連載開始",
       "link": "https://news.denfaminicogamer.jp/news/261227h",
       "source": "電ファミニコゲーマー",
       "published_label": "2026/12/27 19:11",
@@ -270,6 +292,19 @@
       ]
     },
     {
+      "title": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
+      "link": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/27 17:46",
+      "importance": 4,
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "政治",
+        "SNS・ネット"
+      ]
+    },
+    {
       "title": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ！「ミアミント（CV:大橋彩香）」のイラストも先行公開",
       "link": "https://news.denfaminicogamer.jp/news/261227e",
       "source": "電ファミニコゲーマー",
@@ -290,50 +325,16 @@
       ]
     },
     {
-      "title": "「くら寿司で何故学ばないのか」年末に『鬼滅の刃』コラボがあった丸亀製麺、従業員がグッズを不正転売したことが公式から発表される",
-      "link": "https://togetter.com/li/2790529",
-      "source": "Togetter",
-      "published_label": "2026/12/27 16:25",
-      "importance": 4,
-      "tags": [
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心",
-      "link": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
+      "title": "米銀行、AIの台頭で直面する「時間との戦い」 サイバー攻撃の高速化から預金守る",
+      "link": "https://www.cnn.co.jp/tech/35257074.html",
       "source": "はてなブックマーク",
-      "published_label": "2026/12/27 16:24",
+      "published_label": "2026/12/27 17:31",
       "importance": 4,
       "tags": [
+        "金融",
+        "セキュリティ",
         "テクノロジー",
-        "生活・社会",
         "AI"
-      ]
-    },
-    {
-      "title": "折りたたみ式バイクで駆け付ける「１人運転代行」登場…課題多く「法の見直し必要」指摘も",
-      "link": "https://www.yomiuri.co.jp/national/20261227-GYT1T00046/",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/27 16:02",
-      "importance": 4,
-      "tags": [
-        "生活・社会",
-        "規制・法律",
-        "アプリ"
-      ]
-    },
-    {
-      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
-      "link": "https://gigazine.net/news/20261227-sculta/",
-      "source": "Gigazine",
-      "published_label": "2026/12/27 15:00",
-      "importance": 4,
-      "tags": [
-        "プログラミング",
-        "テクノロジー",
-        "読書",
-        "アニメ"
       ]
     }
   ],
@@ -75645,12 +75646,170 @@
         "国力",
         "調査結果"
       ]
+    },
+    "https://alfalfalfa.com/articles/11155723.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "橋本環奈",
+        "握手会",
+        "話題",
+        "画像"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41717.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "ジャガー",
+        "襲撃",
+        "怪我",
+        "南米"
+      ]
+    },
+    "https://note.com/syotaw18/n/n48eb06507f4c": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "日販",
+        "出版業界",
+        "取次",
+        "卸価格",
+        "出版流通"
+      ]
+    },
+    "https://nazology.kusuguru.co.jp/archives/220528": {
+      "category": "科学・研究",
+      "importance": 3,
+      "keywords": [
+        "子ども時代",
+        "悲しみ",
+        "恋愛",
+        "満足度",
+        "心理学"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155906.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "KDDI",
+        "アイレット",
+        "AI研修",
+        "エンジニア",
+        "AI時代"
+      ]
+    },
+    "https://www.gizmodo.jp/article/binance-hack-north-korea-fake-interview/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "北朝鮮ハッカー",
+        "暗号資産",
+        "不正流出",
+        "マルウェア",
+        "セキュリティ"
+      ]
+    },
+    "https://www.yomiuri.co.jp/national/20261227-GYT1T00046/": {
+      "category": "規制・法律",
+      "importance": 4,
+      "keywords": [
+        "運転代行",
+        "折りたたみ式バイク",
+        "法改正",
+        "規制"
+      ]
+    },
+    "https://www.sankei.com/article/20261228-5JU5XTZKMRDEDF2FZ4ECNVTTP4/?outputType=asynd": {
+      "category": "規制・法律",
+      "importance": 4,
+      "keywords": [
+        "日本維新の会",
+        "不同意性交罪",
+        "刑法改正",
+        "嘉田由紀子",
+        "法制度見直し"
+      ]
+    },
+    "https://zenn.dev/datahashi/articles/1bbe3af5961383": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "AI",
+        "SQL",
+        "データベース",
+        "セキュリティ",
+        "権限管理"
+      ]
+    },
+    "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "データフローダイアグラム",
+        "DFD",
+        "ガイドライン",
+        "システム設計",
+        "アーキテクチャ"
+      ]
+    },
+    "https://www.bepal.net/archives/748191": {
+      "category": "アウトドア",
+      "importance": 2,
+      "keywords": [
+        "DOD",
+        "シェラケトルアゲムシ",
+        "キャンプ",
+        "アウトドア"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-iphone-screen-mirroring-google-tv/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Google TV",
+        "AirPlay",
+        "画面ミラーリング",
+        "活用法"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155823.html": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "みのもんた",
+        "相続税",
+        "財務省",
+        "延納",
+        "遺産"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155364.html": {
+      "category": "グラビア",
+      "importance": 1,
+      "keywords": [
+        "卓球女子",
+        "画像",
+        "可愛い",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155726.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "予言者",
+        "芸能界",
+        "話題",
+        "予想"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは アウトドア で、全体の約16%を占めています。",
-    "エンタメ 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 44 件で、全体の約15%です。",
+    "最も多いテーマは アウトドア で、全体の約15%を占めています。",
+    "車中泊 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 47 件で、全体の約16%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
