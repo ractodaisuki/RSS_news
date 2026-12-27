@@ -2,12 +2,12 @@
   "date": "2026-12-27",
   "part": 2,
   "file": "part-02.json",
-  "sealed": false,
-  "count": 47,
+  "sealed": true,
+  "count": 93,
   "first_published": "2026-12-27T02:00:38Z",
-  "last_published": "2026-12-27T06:00:00Z",
-  "updated_at": "2026-12-27T06:01:22.636917Z",
-  "updated_label": "2026/12/27 15:01",
+  "last_published": "2026-12-27T07:59:39Z",
+  "updated_at": "2026-12-27T11:16:19.641571Z",
+  "updated_label": "2026/12/27 20:16",
   "items": [
     {
       "title": "【速報】SMAP解散、フジ月9低迷を当てた予言者、今年も降臨",
@@ -610,6 +610,597 @@
         "事件・事故"
       ],
       "importance": 3
+    },
+    {
+      "title": "AI駆動でFreeBSD用ツールを作ってみた話",
+      "link": "https://qiita.com/yshdsnd/items/2af1af6b0430dceff300?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-26T15:34:12Z",
+      "published_label": "2026/12/27 00:34",
+      "summary": "1. はじめに ― せっかく Antigravity CLI が動くならコードを書かせたい 先日、FreeBSD の Linuxulator 上で Google の Antigravity CLI（agy）を動かした話を書きました。 https://qiita.com/y...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【第6回】3COINSの「スマホ用サブモニター」をお天気モニターにしてみた〜ESP32を使ってiPhone/Mac無しで表示 | Touch Lab - タッチ ラボ",
+      "link": "https://touchlab.jp/2026/12/3coins-sub-monitor-weather/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-26T16:07:34Z",
+      "published_label": "2026/12/27 01:07",
+      "summary": "3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、天気予報を表示する「お天気モニター」にしてみました。 自作の天気予報に許可は必要か 通称「スリコモニター」の、自撮り以外の使い道を探すシリーズの第6回。今回は定番中の定番、天気予報です。 きっかけは、AppleがiPhoneの「天気」で気象庁の許可を取得...",
+      "tags": [
+        "ガジェット",
+        "生活・社会",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "𝓗𝓪𝓹𝓹𝔂 𝓜𝓮𝓻𝓻𝔂 𝓒𝓱𝓻𝓲𝓼𝓽𝓶𝓪𝓼... 𝟚𝟘𝟚𝟞",
+      "link": "https://qiita.com/ver1000000/items/2002f762786e61932a15?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-26T18:01:47Z",
+      "published_label": "2026/12/27 03:01",
+      "summary": "本記事はAngular Advent Calendar 2026の24日目の記事です❗ 23日目は @Seyyyy さんで、25日目は @lacolaco さんです❗ ハッピーメリークリスマス！ ……でした！ 人生初インフルで高熱を出して寝ておりました。 大遅刻です。 すみ...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「人が書きました」っていいよね",
+      "link": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-27T00:18:53Z",
+      "published_label": "2026/12/27 09:18",
+      "summary": "はじめに 昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。 「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結局3〜4時間かけてしまいました。 まあ、...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "古文やってたんだけど、ヤリチン(既婚)が可愛い女の子見かけて毎晩セックスしまくってたら最初嫌々だった女の子の方も「なんか好きになってきちゃったかも？」ってなり始めたっていうゴミみたいな文章を読んだ→「女のケータイ小説も千年経てばこの通りよ」",
+      "link": "https://posfie.com/@mumimushunyu/p/Ll1YEEj",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T00:46:19Z",
+      "published_label": "2026/12/27 09:46",
+      "summary": "怠惰er @lazier_beam 古文やってたんだけど、ヤリチン(既婚)が可愛い女の子見かけて毎晩セックスしまくってたら最初嫌々だった女の子の方も「なんか好きになってきちゃったかも？」ってなり始めたっていうゴミみたいな文章を読んだ 2026-12-26 18:28:32",
+      "tags": [
+        "読書"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「Error: Argument of type 'unknown' is not assignable to parameter of type 'string | Uint8Array'.」の解決方法",
+      "link": "https://qiita.com/keikeigo/items/51aacc434bd92ead7060?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-27T01:12:43Z",
+      "published_label": "2026/12/27 10:12",
+      "summary": "はじめに TypeScriptでRSSフィードを取得し、fast-xml-parserでパースしようとした際に型エラーが発生しました。 問題 元のコード import { XMLParser } from \"fast-xml-parser\"; const parser...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "link": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-27T01:25:29Z",
+      "published_label": "2026/12/27 10:25",
+      "summary": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ...",
+      "tags": [
+        "個人開発",
+        "テクノロジー",
+        "AI",
+        "アプリ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "ランチ、300円未満が最多ってニュース見たけど 300円でなにが買えるんや？",
+      "link": "https://anond.hatelabo.jp/20261224194637",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T02:15:50Z",
+      "published_label": "2026/12/27 11:15",
+      "summary": "ランチ、300円未満が最多ってニュース見たけど 300円でなにが買えるんや？",
+      "tags": [
+        "生活・社会",
+        "グルメ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "東方二次創作“肉弾幕ごっこ”対戦アクション『東方肉弾幕』無料版が公開。小高和剛氏率いるトゥーキョーゲームスが、“クトゥルフ系の新作ゲーム”を手がける模様。今週の見逃せないゲーム記事7選",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487331/",
+      "source": "AUTOMATON",
+      "published": "2026-12-27T02:41:51Z",
+      "published_label": "2026/12/27 11:41",
+      "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『東方肉弾幕』のほか、『Untangle The Internet』などが話題となった。",
+      "tags": [
+        "新作ゲーム",
+        "話題"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "【辺野古転覆事故】玉城デニー氏の悔恨「遺族と話すべきだった」 面談のタイミング逸した理由は｜京都新聞デジタル 京都・滋賀のニュースサイト",
+      "link": "https://www.kyoto-np.co.jp/articles/-/1851754",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T03:09:39Z",
+      "published_label": "2026/12/27 12:09",
+      "summary": "沖縄県名護市辺野古沖で同志社国際高（京都府京田辺市）の研修旅行の平和学習中にボートが転覆し、２年武石知華さん＝当時（１７）＝ら２人が死亡した事故を巡り、事故発生時の知事だった玉城デニー氏が京都新聞社の取材に応じ、事故への対応について振り返った。 事故は３月１６日に発生し、武石さんの両親は事故から７...",
+      "tags": [
+        "事件・事故",
+        "テクノロジー",
+        "政治",
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【独自】「私的訓練」後に容疑者が受講隊員を脅迫 「しゃべったら同じ目にあう」 3等陸尉死亡事件｜FNNプライムオンライン",
+      "link": "https://www.fnn.jp/articles/-/1179664",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T04:31:11Z",
+      "published_label": "2026/12/27 13:31",
+      "summary": "「私的訓練」と称する集まりに参加した陸上自衛隊員が暴行を受け、その後、死亡した事件で、逮捕された容疑者が「訓練」後に受講者の隊員に口外しないよう脅していたことが分かりました。 「私的訓練」に参加した3等陸尉が暴行を受け、その後、死亡した事件で、陸自OBの阿部亮容疑者と現役隊員4人が傷害の疑いで逮捕・送...",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『ペルソナ３ リロード』が70％オフで約2300円。『サイレントヒル2』リメイク版は72％オフの約2400円といずれも最安値級。今週の高割引率PCゲーム",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487343/",
+      "source": "AUTOMATON",
+      "published": "2026-12-27T04:42:34Z",
+      "published_label": "2026/12/27 13:42",
+      "summary": "本稿ではSteamにてここ1週間でセールが開始されたタイトルを紹介しているが、今週は「Steamウィンターセール」の開幕翌週。そのため観測範囲を先週にまで広げている。",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "維新、不同意性交罪の見直し着手 保護と公平性両立、嘉田由紀子氏「女尊男卑に走りがち」",
+      "link": "https://www.sankei.com/article/20261228-5JU5XTZKMRDEDF2FZ4ECNVTTP4/?outputType=asynd",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T05:10:34Z",
+      "published_label": "2026/12/27 14:10",
+      "summary": "日本維新の会は令和5年の刑法改正で新設された不同意性交罪の見直しに向け、議論を本格化させる。男女関係法制改革タスクフォース（TF）の座長を務める嘉田由紀子参院議員は、性交渉に際しての同意の有無を立証する難しさや、示談金目的で法制度が悪用される恐れを問題視しており、令和9年3月上旬の意見書提出を目指す。...",
+      "tags": [
+        "規制・法律",
+        "生活・社会"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "eバイクに電動スクーター、関連する負傷者の増加止まらず 医師が知っておいてほしいこと",
+      "link": "https://www.cnn.co.jp/fringe/35257072.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T05:11:58Z",
+      "published_label": "2026/12/27 14:11",
+      "summary": "eバイクや電動スクーターに関連する負傷者数が、過去3年間で着実に増加している/Elena Popova/Moment RF/Getty Images via CNN Newsource （CNN） eバイク（電動アシスト付きスポーツ自転車）や電動スクーターは、子どもから大人まで人気が高まっている。ある予測によれば、世界の市場規模は2026年に460億ドル（…",
+      "tags": [
+        "経済",
+        "政治",
+        "事件・事故",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "DFDガイドライン",
+      "link": "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T05:13:26Z",
+      "published_label": "2026/12/27 14:13",
+      "summary": "本ガイドラインは、データフローダイアグラム（DFD）を作成する際の記法をまとめる。 位置づけ・免責事項は Introduction を参照。 DFDの目的 ​システムは、データを受け取って加工し、データを出力するプロセスの集まりに分割できる。あるプロセスの出力が別のプロセスの入力になっていれば、2つのプロセスには依存があ...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
+      "link": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T05:32:27Z",
+      "published_label": "2026/12/27 14:32",
+      "summary": "年の瀬ですね。 あらためて今年を振り返ってみると、2026年は、本当に「AIについて何か話をして欲しい」と頼まれる機会の多い一年でした。 僕は特にAIの専門家というわけでもないのですが、なぜなのかな？ということを考えるに、濁流のような勢いになっている「AIの社会実装で未来は大きく変わる」という声に対して、カ...",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "生活・社会"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "「ありがとう」と「対話」でつくる心理的安全性 ― 受け止めると受け入れるは違う、現場リーダーの実践",
+      "link": "https://qiita.com/teppei19980914/items/77de60fa4e731ca9edf7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-27T05:34:38Z",
+      "published_label": "2026/12/27 14:34",
+      "summary": "この記事は約11分で読めます。 「ありがとう」を言えば心理的安全性が高まる、という話ではありません。感謝すべきことと指摘すべきことを切り分けること、そして「受け止める」と「受け入れる」を混同しないこと。この2点を外すと、感謝も対話も形だけのものになってしまいます。 本記...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "エアコンの配達が10分遅れたことに母親が激怒…通販会社に電話で怒鳴り込んで返品を宣言、その後到着して謝罪した配送員に対して、玄関先で商品の持ち帰りを迫り困らせた話",
+      "link": "https://togetter.com/li/2790468",
+      "source": "Togetter",
+      "published": "2026-12-27T05:41:27Z",
+      "published_label": "2026/12/27 14:41",
+      "summary": "エアコンの配達が10分遅れたことに母親が激怒…通販会社に電話で怒鳴り込んで返品を宣言、その後到着して謝罪した配送員に対して、玄関先で商品の持ち帰りを迫り困らせた話",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
+      "link": "https://gigazine.net/news/20261227-sculta/",
+      "source": "Gigazine",
+      "published": "2026-12-27T06:00:00Z",
+      "published_label": "2026/12/27 15:00",
+      "summary": "「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3Dメッシュモデリング・ブーリアン演算・スタジオプレビューワークフローを、宣言型のパイプ言語・セマンティックセレクター・厳…",
+      "tags": [
+        "プログラミング",
+        "テクノロジー",
+        "読書",
+        "アニメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "森にあるキャンプ場で自然を満喫！関東・関西ほか全国の人気キャンプ場でリラックスしよう",
+      "link": "https://www.bepal.net/archives/724231",
+      "source": "BE-PAL",
+      "published": "2026-12-27T06:00:00Z",
+      "published_label": "2026/12/27 15:00",
+      "summary": "【関東】森にあるおすすめキャンプ場 森を整備したキャンプ場や、森林サイトのある関東のキャンプ場を紹介。ワイルドな野営スタイルが満喫できるところや、ファミリーキャンプにうれしい、森でのアクティビティが楽しめるキャンプ場もおすすめだ。 （BE-PAL 2023年10月～2025年9月号より） 茨城県｜しもはじ埴輪キャンプ場 適度な人の営みが介入して生物多様性を…",
+      "tags": [
+        "アウトドア",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Chromeの恐竜ゲームを現実世界で再現した猛者、現る。サボテンにぶつかると吹っ飛ぶ",
+      "link": "https://www.gizmodo.jp/article/chrome_dino-game_real-life-recreation/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-27T06:00:00Z",
+      "published_label": "2026/12/27 15:00",
+      "summary": "YouTubeチャンネルEngineezyのジェイ氏が3Dプリンターやモーターを駆使し、Google Chromeの恐竜ゲームを現実世界で自作再現した。",
+      "tags": [
+        "ゲーム",
+        "SNS・ネット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "吉野家のドラクエコラボのどんぶりが届いたがちいさなメダルが歪んでるし赤い汚れもあって連絡したが「不良品に該当しない」との回答…後日、再度連絡すると誠実対応される",
+      "link": "https://togetter.com/li/2790477",
+      "source": "Togetter",
+      "published": "2026-12-27T06:00:27Z",
+      "published_label": "2026/12/27 15:00",
+      "summary": "吉野家のドラクエコラボのどんぶりが届いたがちいさなメダルが歪んでるし赤い汚れもあって連絡したが「不良品に該当しない」との回答…後日、再度連絡すると誠実対応される",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【画像】スリムクラブ真栄田さん、松本人志らと幸せな夜を過ごす",
+      "link": "https://alfalfalfa.com/articles/11155802.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-27T06:00:58Z",
+      "published_label": "2026/12/27 15:00",
+      "summary": "1View post on imgur.com document.write('' + ''); 関連記事 スリムクラブ真栄田、ブチ切れ 【悲報】スリムクラブ真栄田、とんでもない爆弾を投下ｗｗｗｗｗｗｗｗｗｗｗｗｗｗ ...",
+      "tags": [
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "雪の降る夜、少年たちは学校に火を放つ。記憶のかけらが繋がって、ふたりの“危うい関係”が描かれる短編ノベルゲーム『A Personal Winter』をもう遊んだか",
+      "link": "https://automaton-media.com/articles/special-column/20261227-487352/",
+      "source": "AUTOMATON",
+      "published": "2026-12-27T06:05:58Z",
+      "published_label": "2026/12/27 15:05",
+      "summary": "『A Personal Winter』は物語が時系列に沿って展開されていくわけではない。描かれた断片的なエピソードの中では、少年たちの抱える危うさや、親密さなどが描かれている。",
+      "tags": [
+        "ゲーム",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『勝利の女神：NIKKE』公式PCランチャーが「管理外のドメイン」につながる現象発生、運営はさっそく調査対応へ。現時点では、セキュリティ上の脅威は確認されず",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487361/",
+      "source": "AUTOMATON",
+      "published": "2026-12-27T06:23:36Z",
+      "published_label": "2026/12/27 15:23",
+      "summary": "『勝利の女神：NIKKE』の公式PCランチャーにおいて、一部機能で使用しているドメインのひとつが、運営の管理下にないと明らかになった。なお現時点では、セキュリティ上の脅威は確認されていないという。",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【悲報】アメリカ人の5割「中国の国力はアメリカ以上」",
+      "link": "https://alfalfalfa.com/articles/11155807.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-27T06:30:13Z",
+      "published_label": "2026/12/27 15:30",
+      "summary": "中国の国力は米国と対等かすでに上回っている――。そう考える米国人が5割に上るとの調査結果が明らかになった。専門家の一人は、客観的なデータでは米国が優位を保っており、中国の台頭への不安だけでなく、米国自身への失望が反映されていると分析する。 ブルッキングス...",
+      "tags": [
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【動画】逆レ●プされた男性、チ●コに触ってもないのに射精し痙攣し始めてしまうｗｗｗｗｗ",
+      "link": "https://www.po-kaki-to.com/archives/41713.html",
+      "source": "ポッカキット",
+      "published": "2026-12-27T06:40:00Z",
+      "published_label": "2026/12/27 15:40",
+      "summary": "欧米にて、ペニスバンドを装着した女性に ”逆レイプ” された男性が、チンコに触っ … 続きを読む → The post 【動画】逆レ●プされた男性、チ●コに触ってもないのに射精し痙攣し始めてしまうｗｗｗｗｗ first appeared on ポッカキット",
+      "tags": [
+        "話題"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "小5娘が「ママなんて私が通報すれば一発だからね！」と脅し文句を言うのも、通報を攻撃手段に使うのも、親が捕まれば自分の生活がどうなるか想像できないのも怖いという話",
+      "link": "https://togetter.com/li/2790504",
+      "source": "Togetter",
+      "published": "2026-12-27T06:41:59Z",
+      "published_label": "2026/12/27 15:41",
+      "summary": "小5娘が「ママなんて私が通報すれば一発だからね！」と脅し文句を言うのも、通報を攻撃手段に使うのも、親が捕まれば自分の生活がどうなるか想像できないのも怖いという話",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『アイドルマスター ミリオンライブ！ シアターデイズ（ミリシタ）』いきなり緊急メンテ実施。現在も継続中、終了時刻は未定",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487367/",
+      "source": "AUTOMATON",
+      "published": "2026-12-27T06:48:03Z",
+      "published_label": "2026/12/27 15:48",
+      "summary": "バンダイナムコエンターテインメントは12月26日、『アイドルマスター ミリオンライブ！ シアターデイズ』にて緊急メンテナンスを開始。本稿公開時点でも継続中だ。",
+      "tags": [
+        "エンタメ",
+        "グラビア"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "イスラエル軍、ガザでハマス軍事部門幹部を殺害 子ども含む11人死亡",
+      "link": "https://www.afpbb.com/articles/-/3669303",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T06:58:39Z",
+      "published_label": "2026/12/27 15:58",
+      "summary": "【12月27日 AFP】イスラエル軍は26日、パレスチナ自治区ガザ地区ガザ市中心部で、イスラム組織ハマスの軍事部門の幹部を殺害したと発表した。ガザの救急当局によると、同日のイスラエル軍の攻撃で、子ども1人を含む11人が死亡した。 イスラエル軍は、ハマス軍事部門のヨルダン川西岸担当責任者、シャキーブ・オウェイウ...",
+      "tags": [
+        "事件・事故",
+        "経済",
+        "政治",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Google TVを動画視聴だけに使っていた私が、もっと早く知りたかった5つの機能",
+      "link": "https://www.lifehacker.jp/article/2612-iphone-screen-mirroring-google-tv/",
+      "source": "ライフハッカー・ジャパン",
+      "published": "2026-12-27T07:00:00Z",
+      "published_label": "2026/12/27 16:00",
+      "summary": "Google TVの知られざる活用法として、Apple TVを使わずにiPhoneの画面をAirPlayでミラーリングする方法や、Windows PCのワイヤレスモニターとしての設定手順を解説します。",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "チャイハネ／着るブランケット",
+      "link": "https://www.bepal.net/archives/748282",
+      "source": "BE-PAL",
+      "published": "2026-12-27T07:00:00Z",
+      "published_label": "2026/12/27 16:00",
+      "summary": "チャイハネ／着るブランケットの詳細 ボタンの留め位置を変えればサイズ調整も可能で、男女問わず着用できる。デザイン性と機能性を兼ね備えた、実用性の高いアイテムだ。 仕様スペック 商品名 着るブランケット ブランド名 チャイハネ サイズ 着丈：128cm、胸囲：120cm、裄丈：85cm 素材 表地：ポリエステル100%、裏地：ポリエステル100% 問い合わせ…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "DOD（ディーオーディー）／シェラケトルアゲムシ",
+      "link": "https://www.bepal.net/archives/748191",
+      "source": "BE-PAL",
+      "published": "2026-12-27T07:00:00Z",
+      "published_label": "2026/12/27 16:00",
+      "summary": "DOD（ディーオーディー）／シェラケトルアゲムシの詳細 同社の手のひらサイズの広口ケトル「シェラケトル」にぴったり収まるよう設計。本体のケトルは小ぶりながらも容量820mlで、湯沸かしはもちろんミニマルな小鍋としてスープや煮込み料理を作ることもできる優れもの。 網をフライヤーとして使えばキャンプではハードルが高いフライドポテトなどの揚げ物調理ができ、網を裏…",
+      "tags": [
+        "アウトドア",
+        "グルメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【悲報】全国高校ラグビー、183－0とかいうとんでもない試合が生まれてしまうｗｗｗｗｗｗｗｗ",
+      "link": "https://alfalfalfa.com/articles/11155810.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-27T07:00:23Z",
+      "published_label": "2026/12/27 16:00",
+      "summary": "＜全国高校ラグビー大会：米子工（鳥取）0－183石見智翠館（島根）＞◇1回戦◇27日◇大阪・花園ラグビー場 36大会連続36回目の出場となった石見智翠館が大会歴代最多得点と最大点差の両記録を更新する圧勝で、1回戦を突破した。5大会ぶり12回目の出場となった米子工に大勝...",
+      "tags": [
+        "スポーツ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "折りたたみ式バイクで駆け付ける「１人運転代行」登場…課題多く「法の見直し必要」指摘も",
+      "link": "https://www.yomiuri.co.jp/national/20261227-GYT1T00046/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T07:02:56Z",
+      "published_label": "2026/12/27 16:02",
+      "summary": "【読売新聞】 飲酒客の車を運転する「運転代行」で、現行法が適用されない新サービスが登場し、規制のあり方が問われている。折りたたみ式の電動バイクなどで１人で駆けつけ、目的地に届ける「ワンマン運転請負」。２人１組で車で動く従来の代行と異",
+      "tags": [
+        "生活・社会",
+        "規制・法律",
+        "アプリ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "駅でぶつかりおじさんがぶつかりにきたので首めり込むレベルで脳天にげんこつを入れたが、そのまま行ってしまった話…自分は体重100キロ近くあるので何故すぎた",
+      "link": "https://togetter.com/li/2790518",
+      "source": "Togetter",
+      "published": "2026-12-27T07:12:39Z",
+      "published_label": "2026/12/27 16:12",
+      "summary": "駅でぶつかりおじさんがぶつかりにきたので首めり込むレベルで脳天にげんこつを入れたが、そのまま行ってしまった話…自分は体重100キロ近くあるので何故すぎた",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【12月31日まで】『金色のガッシュ！！ 完全版』『まもって守護月天！』Kindle版の50%ポイント還元セールが開催中！『甲鉄城のカバネリ』『リィンカーネーションの花弁』なども対象",
+      "link": "https://news.denfaminicogamer.jp/news/261227c",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-27T07:21:35Z",
+      "published_label": "2026/12/27 16:21",
+      "summary": "ほか『甲鉄城のカバネリ』『リィンカーネーションの花弁』『どうぶつの国 完全版』『ねこぢる大全』『テイルズ・オブ・シンフォニア』など対象",
+      "tags": [
+        "ガジェット",
+        "読書"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "『桜蘭高校ホスト部』や『彼方から』Kindle版が最大50％オフとなるセールが開催中。白泉社から出版されている名作マンガがお得に",
+      "link": "https://news.denfaminicogamer.jp/news/261227d",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-27T07:22:54Z",
+      "published_label": "2026/12/27 16:22",
+      "summary": "『会長はメイド様！』や『ラストゲーム』も対象。学園ラブコメから壮大な異世界ファンタジーまで、今年で創刊50周年を迎えた『LaLa』の人気作が勢ぞろい",
+      "tags": [
+        "読書",
+        "ガジェット",
+        "ゲーム",
+        "話題"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心",
+      "link": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T07:24:24Z",
+      "published_label": "2026/12/27 16:24",
+      "summary": "【読売新聞】 人間に代わって自律的に作業をこなす「ＡＩ（人工知能）エージェント」が、利用者の想定していない行動に出てトラブルとなる事例が報告され始めている。利用者の指示した意図が正確に伝わっていないことなどが原因だ。日常生活での活用",
+      "tags": [
+        "テクノロジー",
+        "生活・社会",
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「くら寿司で何故学ばないのか」年末に『鬼滅の刃』コラボがあった丸亀製麺、従業員がグッズを不正転売したことが公式から発表される",
+      "link": "https://togetter.com/li/2790529",
+      "source": "Togetter",
+      "published": "2026-12-27T07:25:47Z",
+      "published_label": "2026/12/27 16:25",
+      "summary": "「くら寿司で何故学ばないのか」年末に『鬼滅の刃』コラボがあった丸亀製麺、従業員がグッズを不正転売したことが公式から発表される",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "街に根差した映画文化 シネフィルたちが集うブラジル・サンパウロの映画館【レポ―ト】",
+      "link": "https://eiga.com/news/20261227/11/",
+      "source": "映画.com",
+      "published": "2026-12-27T07:30:00Z",
+      "published_label": "2026/12/27 16:30",
+      "summary": "普段は映画祭やイベントの取材ばかりしている筆者だが、今回は映画研究者という本業に立ち返り、国際学会Visible Evidenceに参加するため、12月のサンパウロを訪れることになった。（取材・...",
+      "tags": [
+        "エンタメ",
+        "国際",
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【競馬】厩務員2501人のうち、409人がインド人… 馬を管理する厩務員の人手不足が深刻、外国人の厩務員が急増 地方競馬の現状",
+      "link": "https://alfalfalfa.com/articles/11155816.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-27T07:30:29Z",
+      "published_label": "2026/12/27 16:30",
+      "summary": "View post on imgur.com 地方競馬、外国人厩務員が急増 人手不足で全体の2割、インド人多く 中央競馬の1年を締めくくるグランプリレース「有馬記念」が27日に開かれ、競馬界は華やかな雰囲気に包まれる。 一方で、地方競馬では馬の調教や管理をする厩務（きゅう...",
+      "tags": [
+        "スポーツ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "いいライブは自分の演奏を聴くことから。ステージ用イヤモニが9900円ですよ",
+      "link": "https://www.gizmodo.jp/article/stage-ear-monitor-nw10/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-27T07:35:00Z",
+      "published_label": "2026/12/27 16:35",
+      "summary": "NF ACOUSのステージ用イヤホンNW10は税込9900円で、100Hz以下のサブベース最適化や片耳2.6gの軽量設計により演奏時のモニター環境を改善する。",
+      "tags": [
+        "エンタメ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "ホールケーキを買ってみたら店員がケーキのバーコードを探して箱を縦にしたので「縦にしちゃダメだよ」と言ったがそのまま会計されそうになった話…わりとあるあるなミス",
+      "link": "https://togetter.com/li/2790534",
+      "source": "Togetter",
+      "published": "2026-12-27T07:36:10Z",
+      "published_label": "2026/12/27 16:36",
+      "summary": "ホールケーキを買ってみたら店員がケーキのバーコードを探して箱を縦にしたので「縦にしちゃダメだよ」と言ったがそのまま会計されそうになった話…わりとあるあるなミス",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "『白銀の城』の真面目系アシスタント「アシュリー」の“隠しボイス”が複数確認され話題に。ゆかりのスポット訪問で明かされる想い",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487373/",
+      "source": "AUTOMATON",
+      "published": "2026-12-27T07:47:19Z",
+      "published_label": "2026/12/27 16:47",
+      "summary": "『白銀の城』の登場人物「アシュリー」について、特定条件で聞くことのできる“隠しボイス”が次々と報告され、注目を集めている。",
+      "tags": [
+        "話題",
+        "ゲームハード",
+        "アプリ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【画像】吉本新喜劇の女さん、可愛すぎワロタｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ【Pickup26064012】",
+      "link": "https://alfalfalfa.com/articles/11155373.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-27T07:59:39Z",
+      "published_label": "2026/12/27 16:59",
+      "summary": "document.addEventListener(\"DOMContentLoaded\",function(){var ua=navigator.userAgent;if(/iPhone|iPod|Android.*Mobile|Windows Phone/i.test(ua)){var link=document.createElement(\"link\"…",
+      "tags": [
+        "芸能"
+      ],
+      "importance": 2
     }
   ]
 }
