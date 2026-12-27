@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-27T12:59:01.799940Z",
-  "generated_label": "2026/12/27 21:59",
+  "generated_at": "2026-12-27T14:31:23.637091Z",
+  "generated_label": "2026/12/27 23:31",
   "total_articles": 300,
   "tag_counts": {
     "アウトドア": 45,
     "車中泊": 43,
-    "テクノロジー": 42,
     "RVパーク": 40,
     "エンタメ": 39,
-    "生活・社会": 31,
-    "SNS・ネット": 30,
-    "話題": 28,
+    "テクノロジー": 39,
+    "SNS・ネット": 31,
+    "話題": 29,
+    "生活・社会": 28,
+    "読書": 24,
     "Web更新": 22,
-    "読書": 22,
-    "事件・事故": 21,
-    "国際": 20,
+    "国際": 21,
     "リリース": 19,
-    "ゲーム": 18,
+    "事件・事故": 19,
+    "グルメ": 18,
     "メディア": 18,
-    "グルメ": 17,
-    "アプリ": 15,
+    "AI": 17,
+    "政治": 17,
+    "アプリ": 16,
+    "ゲーム": 16,
     "キャンピングカー": 15,
-    "AI": 14,
-    "政治": 14,
-    "アニメ": 13,
+    "アニメ": 14,
+    "経済": 13,
     "ガジェット": 12,
+    "グラビア": 12,
     "ポータブル電源": 12,
     "災害": 12,
-    "経済": 12,
-    "グラビア": 11,
     "科学・研究": 11,
     "防災・避難": 10,
     "防災": 9,
-    "プログラミング": 7,
-    "旅行": 7,
+    "旅行": 8,
+    "プログラミング": 6,
     "スポーツ": 5,
-    "健康": 5,
+    "ゲームハード": 4,
     "ビジネス": 4,
+    "健康": 4,
     "金融": 4,
     "Web開発": 3,
+    "セキュリティ": 3,
     "新作ゲーム": 3,
     "芸能": 3,
     "規制・法律": 3,
     "軽バン・ミニバン": 3,
-    "ゲームハード": 2,
-    "セキュリティ": 2,
     "医療・薬": 2,
     "車中泊DIY": 2,
     "イベント": 1,
@@ -58,22 +58,22 @@
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 36,
+    "はてなブックマーク": 35,
     "Web監視": 22,
     "Gizmodo Japan": 20,
-    "ライフハッカー・ジャパン": 17,
-    "電ファミニコゲーマー": 16,
-    "映画.com": 15,
+    "ライフハッカー・ジャパン": 16,
+    "映画.com": 16,
+    "電ファミニコゲーマー": 15,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "BE-PAL": 10,
-    "Qiita": 10,
+    "Gigazine": 10,
+    "Togetter": 10,
     "ポッカキット": 10,
-    "AUTOMATON": 9,
-    "Gigazine": 9,
+    "Qiita": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Togetter": 7,
+    "AUTOMATON": 8,
     "Lmaga.jp": 5,
     "Impress Watch": 4,
     "ケータイ Watch": 4,
@@ -89,9 +89,9 @@
   "importance_counts": {
     "1": 3,
     "2": 68,
-    "3": 182,
-    "4": 33,
-    "5": 14
+    "3": 176,
+    "4": 40,
+    "5": 13
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -150,8 +150,8 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 26,
-    "2026-12-27": 209
+    "2026-12-26": 14,
+    "2026-12-27": 221
   },
   "top_tags": [
     {
@@ -163,10 +163,6 @@
       "count": 43
     },
     {
-      "tag": "テクノロジー",
-      "count": 42
-    },
-    {
       "tag": "RVパーク",
       "count": 40
     },
@@ -175,15 +171,19 @@
       "count": 39
     },
     {
-      "tag": "生活・社会",
-      "count": 31
+      "tag": "テクノロジー",
+      "count": 39
     },
     {
       "tag": "SNS・ネット",
-      "count": 30
+      "count": 31
     },
     {
       "tag": "話題",
+      "count": 29
+    },
+    {
+      "tag": "生活・社会",
       "count": 28
     }
   ],
@@ -194,7 +194,7 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 36
+      "count": 35
     },
     {
       "source": "Web監視",
@@ -206,14 +206,14 @@
     },
     {
       "source": "ライフハッカー・ジャパン",
-      "count": 17
-    },
-    {
-      "source": "電ファミニコゲーマー",
       "count": 16
     },
     {
       "source": "映画.com",
+      "count": 16
+    },
+    {
+      "source": "電ファミニコゲーマー",
       "count": 15
     },
     {
@@ -222,6 +222,85 @@
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "元ジャンポケ斉藤、年末年始もバウムクーヘン販売に「懲りない奴」SNSツッコミ",
+      "link": "https://alfalfalfa.com/articles/11155953.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/27 23:03",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット",
+        "規制・法律",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "探偵アクションRPG『白銀の城』「探偵（CV:長谷川育美）」が歌うキャラソン「Behind The Lie」のMVが先行公開中。Yu-Peng Chen氏が作曲・音楽プロデュース、藤林聖子氏が作詞を担当",
+      "link": "https://news.denfaminicogamer.jp/news/261227k",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/27 22:58",
+      "importance": 4,
+      "tags": [
+        "エンタメ",
+        "SNS・ネット",
+        "アプリ"
+      ]
+    },
+    {
+      "title": "歯医者で虫歯治療したらその後エンドレス検診入れられるんやが",
+      "link": "https://alfalfalfa.com/articles/11155930.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/27 22:30",
+      "importance": 4,
+      "tags": [
+        "医療・薬",
+        "生活・社会",
+        "経済",
+        "政治"
+      ]
+    },
+    {
+      "title": "AIインフルエンサー、Claudeに秘密を暴露される",
+      "link": "https://www.gizmodo.jp/article/claude_leaks_user_secret_email/",
+      "source": "Gizmodo Japan",
+      "published_label": "2026/12/27 22:30",
+      "importance": 4,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "TVアニメ『アオのハコ』シーズン3が制作決定！キャラデザ・総作画監督の谷野美穂氏による描き下ろしビジュアルを使用したPVが公開",
+      "link": "https://news.denfaminicogamer.jp/news/261227j",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/27 22:21",
+      "importance": 4,
+      "tags": [
+        "アニメ"
+      ]
+    },
+    {
+      "title": "【悲報】麻生コンクリートの不正生コンが使われた建物193箇所判明！これどーすんの？建て替え費用莫大やろ",
+      "link": "https://alfalfalfa.com/articles/11155920.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/27 22:12",
+      "importance": 5,
+      "tags": [
+        "生活・社会"
+      ]
+    },
+    {
+      "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
+      "link": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
+      "source": "Gigazine",
+      "published_label": "2026/12/27 22:10",
+      "importance": 4,
+      "tags": [
+        "科学・研究",
+        "国際",
+        "グラビア"
+      ]
+    },
     {
       "title": "KDDIグループ企業 「AIに質問するだけのエンジニアに価値はない」",
       "link": "https://alfalfalfa.com/articles/11155906.html",
@@ -245,96 +324,14 @@
       ]
     },
     {
-      "title": "【悲報】米国、11月はAIを理由に2万992人が解雇 2027年「AI失業元年」か",
-      "link": "https://alfalfalfa.com/articles/11155873.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/27 19:39",
+      "title": "「これだけ個人情報が漏えいすると “パーフェクトデータ”になっていく」サイバー攻撃で漏洩した情報は…“闇市場”の実態 複数の情報から個人が”丸裸”に「自分より詐欺師の方が自分のことを知っている」",
+      "link": "https://www.ktv.jp/news/articles/?id=31884",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/27 20:40",
       "importance": 4,
       "tags": [
-        "国際",
-        "AI",
+        "セキュリティ",
         "経済"
-      ]
-    },
-    {
-      "title": "『NIKKE』新SSRニケ「ドロシー：ゴッデス（CV:斎藤千和）」が実装決定！新たなコラボ予告PVが公開、ゴッデス部隊が主役のコミカライズ作品『OVER ZONE』が2027年1月27日より「電撃マオウ」にて連載開始",
-      "link": "https://news.denfaminicogamer.jp/news/261227h",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/27 19:11",
-      "importance": 4,
-      "tags": [
-        "ゲーム"
-      ]
-    },
-    {
-      "title": "北朝鮮ハッカーの巧妙な手口。暗号資産“約1兆円流出”はなぜ起きた？",
-      "link": "https://www.gizmodo.jp/article/binance-hack-north-korea-fake-interview/",
-      "source": "Gizmodo Japan",
-      "published_label": "2026/12/27 19:00",
-      "importance": 4,
-      "tags": [
-        "金融",
-        "セキュリティ",
-        "事件・事故"
-      ]
-    },
-    {
-      "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
-      "link": "https://gigazine.net/news/20261227-cli-printing-press/",
-      "source": "Gigazine",
-      "published_label": "2026/12/27 18:00",
-      "importance": 4,
-      "tags": [
-        "テクノロジー",
-        "経済",
-        "読書",
-        "グルメ"
-      ]
-    },
-    {
-      "title": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
-      "link": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/27 17:46",
-      "importance": 4,
-      "tags": [
-        "AI",
-        "テクノロジー",
-        "政治",
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ！「ミアミント（CV:大橋彩香）」のイラストも先行公開",
-      "link": "https://news.denfaminicogamer.jp/news/261227e",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/27 17:37",
-      "importance": 4,
-      "tags": [
-        "ゲーム"
-      ]
-    },
-    {
-      "title": "『仮面ライダーシノビ』『手裏剣戦隊ニンニンジャー』がコラボ！？『シノビ』の“最終回後”を描くスペシャル版がTTFCで制作決定、忍びなれどもパーリナイすぎる",
-      "link": "https://news.denfaminicogamer.jp/news/261227g",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/27 17:32",
-      "importance": 4,
-      "tags": [
-        "アニメ"
-      ]
-    },
-    {
-      "title": "米銀行、AIの台頭で直面する「時間との戦い」 サイバー攻撃の高速化から預金守る",
-      "link": "https://www.cnn.co.jp/tech/35257074.html",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/27 17:31",
-      "importance": 4,
-      "tags": [
-        "金融",
-        "セキュリティ",
-        "テクノロジー",
-        "AI"
       ]
     }
   ],
@@ -75804,12 +75801,136 @@
         "話題",
         "予想"
       ]
+    },
+    "https://gigazine.net/news/20261227-sk-hynix-begins-mass-production-of-hbm4e/": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "SKハイニックス",
+        "HBM4E",
+        "半導体",
+        "DRAM"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155920.html": {
+      "category": "事件・事故",
+      "importance": 5,
+      "keywords": [
+        "不正生コン",
+        "麻生コンクリート",
+        "福岡市",
+        "建物",
+        "建設"
+      ]
+    },
+    "https://gigazine.net/news/20261227-apollo-8-nuclear-test/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "AI",
+        "Anthropic",
+        "アポロ8号",
+        "核実験",
+        "画像解析"
+      ]
+    },
+    "https://www.gizmodo.jp/article/claude_leaks_user_secret_email/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIインフルエンサー",
+        "Claude",
+        "情報漏洩",
+        "AIリスク"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261227j": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "アオのハコ",
+        "シーズン3",
+        "制作決定",
+        "谷野美穂",
+        "アニメ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155953.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "元ジャンポケ斉藤",
+        "バウムクーヘン",
+        "SNS",
+        "芸能"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155930.html": {
+      "category": "医療・薬",
+      "importance": 2,
+      "keywords": [
+        "歯科治療",
+        "虫歯治療",
+        "定期検診"
+      ]
+    },
+    "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd": {
+      "category": "政治",
+      "importance": 2,
+      "keywords": [
+        "辻元清美",
+        "立憲民主党",
+        "AI",
+        "YouTube"
+      ]
+    },
+    "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "ping",
+        "setuid",
+        "raw socket",
+        "CAP_NET_RAW",
+        "Linux"
+      ]
+    },
+    "https://qiita.com/teppei19980914/items/77de60fa4e731ca9edf7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "心理的安全性",
+        "リーダーシップ",
+        "対話",
+        "マネジメント"
+      ]
+    },
+    "https://togetter.com/li/2789939": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "ビキニアーマー",
+        "文化",
+        "由来",
+        "歴史",
+        "SNS"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41711.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "ポッカキット",
+        "動画",
+        "セフレ",
+        "話題"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは アウトドア で、全体の約15%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 47 件で、全体の約16%です。",
+    "重要度4以上の記事は 53 件で、全体の約18%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
