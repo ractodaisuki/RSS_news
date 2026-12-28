@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-28T00:01:43.277586Z",
-  "generated_label": "2026/12/28 09:01",
+  "generated_at": "2026-12-28T00:52:38.257220Z",
+  "generated_label": "2026/12/28 09:52",
   "total_articles": 300,
   "tag_counts": {
-    "テクノロジー": 45,
-    "アウトドア": 44,
+    "テクノロジー": 48,
+    "アウトドア": 46,
     "車中泊": 43,
     "RVパーク": 40,
-    "エンタメ": 37,
+    "SNS・ネット": 36,
+    "エンタメ": 35,
     "話題": 35,
-    "SNS・ネット": 32,
+    "読書": 26,
     "生活・社会": 25,
-    "読書": 24,
     "Web更新": 22,
     "ゲーム": 21,
-    "グラビア": 20,
     "リリース": 19,
-    "AI": 18,
     "グルメ": 18,
     "メディア": 18,
-    "国際": 17,
-    "アニメ": 16,
-    "アプリ": 15,
+    "AI": 17,
+    "アニメ": 17,
+    "アプリ": 16,
+    "グラビア": 16,
+    "国際": 16,
+    "ガジェット": 15,
     "キャンピングカー": 15,
-    "ガジェット": 14,
-    "事件・事故": 14,
     "政治": 14,
-    "災害": 13,
     "経済": 13,
     "ポータブル電源": 12,
-    "旅行": 11,
-    "スポーツ": 10,
-    "防災・避難": 10,
+    "災害": 12,
+    "スポーツ": 11,
+    "事件・事故": 11,
+    "プログラミング": 9,
     "防災": 9,
+    "防災・避難": 9,
+    "旅行": 8,
     "科学・研究": 8,
-    "プログラミング": 7,
+    "ビジネス": 5,
     "ゲームハード": 4,
-    "ビジネス": 4,
-    "医療・薬": 4,
+    "金融": 4,
+    "セキュリティ": 3,
+    "医療・薬": 3,
     "新作ゲーム": 3,
     "芸能": 3,
+    "車中泊DIY": 3,
     "軽バン・ミニバン": 3,
-    "金融": 3,
-    "セキュリティ": 2,
     "個人開発": 2,
     "自動車": 2,
     "規制・法律": 2,
-    "車中泊DIY": 2,
     "Web開発": 1,
     "イベント": 1,
     "作家の読書道": 1,
@@ -57,29 +57,28 @@
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 34,
+    "はてなブックマーク": 35,
     "Web監視": 22,
-    "Gizmodo Japan": 19,
+    "Gizmodo Japan": 20,
+    "映画.com": 13,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
     "ライフハッカー・ジャパン": 12,
-    "映画.com": 12,
+    "BE-PAL": 11,
     "電ファミニコゲーマー": 11,
-    "ポッカキット": 10,
     "AUTOMATON": 9,
-    "BE-PAL": 9,
+    "Qiita": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
     "Gigazine": 8,
     "Lmaga.jp": 8,
-    "PC Watch": 7,
-    "Qiita": 7,
-    "Togetter": 7,
-    "ITmedia NEWS": 6,
+    "Togetter": 8,
+    "ITmedia NEWS": 7,
+    "PC Watch": 6,
     "ケータイ Watch": 6,
-    "窓の杜": 5,
+    "窓の杜": 6,
+    "WIRED Japan": 5,
     "Impress Watch": 4,
-    "WIRED Japan": 4,
     "デイリーポータルZ": 3,
     "SOTOBIRA キャンピングカー": 2,
     "J-CASTトレンド": 1,
@@ -88,10 +87,10 @@
   },
   "importance_counts": {
     "1": 5,
-    "2": 77,
-    "3": 171,
-    "4": 32,
-    "5": 15
+    "2": 76,
+    "3": 170,
+    "4": 33,
+    "5": 16
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -150,18 +149,17 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 1,
-    "2026-12-27": 155,
-    "2026-12-28": 79
+    "2026-12-27": 147,
+    "2026-12-28": 88
   },
   "top_tags": [
     {
       "tag": "テクノロジー",
-      "count": 45
+      "count": 48
     },
     {
       "tag": "アウトドア",
-      "count": 44
+      "count": 46
     },
     {
       "tag": "車中泊",
@@ -172,20 +170,20 @@
       "count": 40
     },
     {
+      "tag": "SNS・ネット",
+      "count": 36
+    },
+    {
       "tag": "エンタメ",
-      "count": 37
+      "count": 35
     },
     {
       "tag": "話題",
       "count": 35
     },
     {
-      "tag": "SNS・ネット",
-      "count": 32
-    },
-    {
-      "tag": "生活・社会",
-      "count": 25
+      "tag": "読書",
+      "count": 26
     }
   ],
   "top_sources": [
@@ -195,7 +193,7 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 34
+      "count": 35
     },
     {
       "source": "Web監視",
@@ -203,7 +201,11 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 19
+      "count": 20
+    },
+    {
+      "source": "映画.com",
+      "count": 13
     },
     {
       "source": "SOTOBIRA RVパーク",
@@ -216,13 +218,34 @@
     {
       "source": "ライフハッカー・ジャパン",
       "count": 12
-    },
-    {
-      "source": "映画.com",
-      "count": 12
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "GoogleがGeminiの活用法を紹介する電子書籍を無償公開 ～全国の大学生と合同で作成【再掲】【今すぐ読みたい！人気記事】",
+      "link": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167585.html",
+      "source": "窓の杜",
+      "published_label": "2026/12/28 09:03",
+      "importance": 5,
+      "tags": [
+        "読書",
+        "生活・社会",
+        "AI",
+        "話題"
+      ]
+    },
+    {
+      "title": "【悲報】ベネッセが不正アクセスで進研ゼミやこどもちゃれんじなど全デジタルサービス停止 「また500円配るのか」「冬休みなのに」の声",
+      "link": "https://alfalfalfa.com/articles/11155986.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/28 09:00",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "セキュリティ",
+        "SNS・ネット"
+      ]
+    },
     {
       "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
       "link": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
@@ -313,31 +336,6 @@
       "importance": 5,
       "tags": [
         "アニメ"
-      ]
-    },
-    {
-      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-      "source": "ITmedia NEWS",
-      "published_label": "2026/12/28 07:58",
-      "importance": 5,
-      "tags": [
-        "AI",
-        "グラビア",
-        "テクノロジー"
-      ]
-    },
-    {
-      "title": "しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
-      "source": "ITmedia NEWS",
-      "published_label": "2026/12/28 07:20",
-      "importance": 4,
-      "tags": [
-        "金融",
-        "事件・事故",
-        "スポーツ",
-        "テクノロジー"
       ]
     }
   ],
@@ -76309,12 +76307,274 @@
         "リニューアル",
         "個人開発"
       ]
+    },
+    "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167585.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Google",
+        "Gemini",
+        "電子書籍",
+        "活用事例"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155986.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "ベネッセ",
+        "不正アクセス",
+        "進研ゼミ",
+        "セキュリティ",
+        "サービス停止"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155999.html": {
+      "category": "政治",
+      "importance": 2,
+      "keywords": [
+        "辻元清美",
+        "AI",
+        "立憲民主党",
+        "YouTube"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/28/2000004315/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "生成AI",
+        "新入社員",
+        "ITmedia",
+        "マンガ"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/28/2000004412/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "営業ロープレ",
+        "銀行員",
+        "ITmedia"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2167067.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "カシオ",
+        "エディフィス",
+        "ホンダ",
+        "TYPE R",
+        "腕時計"
+      ]
+    },
+    "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/": {
+      "category": "セキュリティ",
+      "importance": 3,
+      "keywords": [
+        "AdGuard VPN",
+        "セキュリティ",
+        "通信暗号化",
+        "広告ブロック",
+        "VPN"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/serial/aistream/2168268.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "OverlaySubs",
+        "生成AI",
+        "音声認識",
+        "リアルタイム翻訳",
+        "Copilot+ PC"
+      ]
+    },
+    "https://president.jp/articles/-/125033": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "マンション",
+        "建替え",
+        "解体費",
+        "不動産",
+        "所有者"
+      ]
+    },
+    "https://ik-fib.com/posts/dev-env-2026/": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "開発環境",
+        "マシン環境",
+        "個人開発",
+        "2026年"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1134127/": {
+      "category": "生活・社会",
+      "importance": 3,
+      "keywords": [
+        "神戸",
+        "閉館",
+        "閉店",
+        "神戸阪急",
+        "商業施設"
+      ]
+    },
+    "https://www.bepal.net/archives/431254": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "Alpen Outdoors",
+        "撥水ローチェア",
+        "アルミグリドルパン",
+        "キャンプギア",
+        "BE-PAL"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1133142/": {
+      "category": "旅行",
+      "importance": 3,
+      "keywords": [
+        "京都新阪急ホテル",
+        "JR京都駅",
+        "閉館",
+        "ビュッフェ",
+        "ホテル"
+      ]
+    },
+    "https://guitar-ijiri.com/blog/review/accessories/strap/liveline-lsb45sushi-tatami/": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "ギターストラップ",
+        "Live Line",
+        "寿司漢字柄",
+        "畳縁",
+        "レビュー"
+      ]
+    },
+    "https://news.yahoo.co.jp/articles/980af7a2d1f16b8c1e79b6675c7ed82100648c94": {
+      "category": "生活・社会",
+      "importance": 3,
+      "keywords": [
+        "ベランダ",
+        "住宅",
+        "家事動線",
+        "ハウスメーカー",
+        "生活様式"
+      ]
+    },
+    "https://www.gamespark.jp/article/2026/12/26/176569.html": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "レンガリウム",
+        "Steam",
+        "インディーゲーム",
+        "正式リリース",
+        "ブンリンワークス"
+      ]
+    },
+    "https://togetter.com/li/2790848": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "店員",
+        "品出し",
+        "接客",
+        "配慮",
+        "議論"
+      ]
+    },
+    "https://togetter.com/li/2790861": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "Togetter",
+        "縄張り意識",
+        "攻撃性",
+        "定住"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1129143/": {
+      "category": "旅行",
+      "importance": 3,
+      "keywords": [
+        "大阪",
+        "商業施設",
+        "年末年始",
+        "営業時間",
+        "観光"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155703.html": {
+      "category": "旅行",
+      "importance": 2,
+      "keywords": [
+        "草津温泉",
+        "旅行",
+        "温泉",
+        "観光"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155972.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "狩野英孝",
+        "芸人",
+        "話題",
+        "エンタメ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155719.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "グラビアアイドル",
+        "写真",
+        "SNS"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155720.html": {
+      "category": "スポーツ",
+      "importance": 2,
+      "keywords": [
+        "サッカー女子",
+        "可愛い",
+        "話題",
+        "画像"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155375.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "関西",
+        "美女",
+        "かわいい",
+        "話題"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1132861/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "魔女占い",
+        "占い",
+        "星占い",
+        "運勢"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは テクノロジー で、全体の約15%を占めています。",
+    "最も多いテーマは テクノロジー で、全体の約16%を占めています。",
     "アウトドア 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 47 件で、全体の約16%です。",
+    "重要度4以上の記事は 49 件で、全体の約16%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
