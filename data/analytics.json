@@ -1,96 +1,96 @@
 {
-  "generated_at": "2026-12-27T19:34:24.439818Z",
-  "generated_label": "2026/12/28 04:34",
+  "generated_at": "2026-12-28T00:01:43.277586Z",
+  "generated_label": "2026/12/28 09:01",
   "total_articles": 300,
   "tag_counts": {
-    "アウトドア": 45,
+    "テクノロジー": 45,
+    "アウトドア": 44,
     "車中泊": 43,
     "RVパーク": 40,
-    "テクノロジー": 38,
     "エンタメ": 37,
-    "SNS・ネット": 31,
-    "生活・社会": 29,
-    "話題": 26,
+    "話題": 35,
+    "SNS・ネット": 32,
+    "生活・社会": 25,
+    "読書": 24,
     "Web更新": 22,
-    "ゲーム": 22,
-    "読書": 22,
-    "国際": 20,
+    "ゲーム": 21,
+    "グラビア": 20,
     "リリース": 19,
-    "アプリ": 18,
+    "AI": 18,
     "グルメ": 18,
     "メディア": 18,
-    "AI": 17,
-    "アニメ": 17,
-    "事件・事故": 16,
-    "ガジェット": 15,
+    "国際": 17,
+    "アニメ": 16,
+    "アプリ": 15,
     "キャンピングカー": 15,
-    "グラビア": 15,
-    "政治": 13,
+    "ガジェット": 14,
+    "事件・事故": 14,
+    "政治": 14,
+    "災害": 13,
+    "経済": 13,
     "ポータブル電源": 12,
-    "災害": 12,
-    "経済": 11,
+    "旅行": 11,
+    "スポーツ": 10,
     "防災・避難": 10,
-    "旅行": 9,
-    "科学・研究": 9,
     "防災": 9,
-    "スポーツ": 6,
-    "プログラミング": 6,
+    "科学・研究": 8,
+    "プログラミング": 7,
     "ゲームハード": 4,
     "ビジネス": 4,
-    "セキュリティ": 3,
-    "健康": 3,
-    "医療・薬": 3,
+    "医療・薬": 4,
     "新作ゲーム": 3,
     "芸能": 3,
     "軽バン・ミニバン": 3,
     "金融": 3,
-    "Web開発": 2,
+    "セキュリティ": 2,
+    "個人開発": 2,
+    "自動車": 2,
     "規制・法律": 2,
     "車中泊DIY": 2,
+    "Web開発": 1,
     "イベント": 1,
     "作家の読書道": 1,
-    "個人開発": 1,
+    "健康": 1,
     "広報誌": 1,
     "愛でる": 1,
-    "教育": 1,
-    "文芸": 1,
-    "自動車": 1
+    "文芸": 1
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 37,
+    "はてなブックマーク": 34,
     "Web監視": 22,
-    "Gizmodo Japan": 20,
-    "ライフハッカー・ジャパン": 15,
-    "映画.com": 14,
-    "電ファミニコゲーマー": 13,
+    "Gizmodo Japan": 19,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "BE-PAL": 10,
+    "ライフハッカー・ジャパン": 12,
+    "映画.com": 12,
+    "電ファミニコゲーマー": 11,
     "ポッカキット": 10,
-    "Gigazine": 9,
+    "AUTOMATON": 9,
+    "BE-PAL": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Togetter": 9,
-    "ケータイ Watch": 9,
-    "AUTOMATON": 8,
-    "Qiita": 8,
-    "Lmaga.jp": 5,
+    "Gigazine": 8,
+    "Lmaga.jp": 8,
+    "PC Watch": 7,
+    "Qiita": 7,
+    "Togetter": 7,
+    "ITmedia NEWS": 6,
+    "ケータイ Watch": 6,
+    "窓の杜": 5,
     "Impress Watch": 4,
-    "WIRED Japan": 3,
+    "WIRED Japan": 4,
     "デイリーポータルZ": 3,
-    "ITmedia NEWS": 2,
     "SOTOBIRA キャンピングカー": 2,
-    "オモコロ": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
-    "PC Watch": 1
+    "オモコロ": 1
   },
   "importance_counts": {
-    "1": 3,
-    "2": 66,
-    "3": 179,
-    "4": 37,
+    "1": 5,
+    "2": 77,
+    "3": 171,
+    "4": 32,
     "5": 15
   },
   "daily_counts": {
@@ -150,14 +150,18 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 5,
-    "2026-12-27": 209,
-    "2026-12-28": 21
+    "2026-12-26": 1,
+    "2026-12-27": 155,
+    "2026-12-28": 79
   },
   "top_tags": [
     {
-      "tag": "アウトドア",
+      "tag": "テクノロジー",
       "count": 45
+    },
+    {
+      "tag": "アウトドア",
+      "count": 44
     },
     {
       "tag": "車中泊",
@@ -168,24 +172,20 @@
       "count": 40
     },
     {
-      "tag": "テクノロジー",
-      "count": 38
-    },
-    {
       "tag": "エンタメ",
       "count": 37
     },
     {
+      "tag": "話題",
+      "count": 35
+    },
+    {
       "tag": "SNS・ネット",
-      "count": 31
+      "count": 32
     },
     {
       "tag": "生活・社会",
-      "count": 29
-    },
-    {
-      "tag": "話題",
-      "count": 26
+      "count": 25
     }
   ],
   "top_sources": [
@@ -195,7 +195,7 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 37
+      "count": 34
     },
     {
       "source": "Web監視",
@@ -203,133 +203,141 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 20
-    },
-    {
-      "source": "ライフハッカー・ジャパン",
-      "count": 15
-    },
-    {
-      "source": "映画.com",
-      "count": 14
-    },
-    {
-      "source": "電ファミニコゲーマー",
-      "count": 13
+      "count": 19
     },
     {
       "source": "SOTOBIRA RVパーク",
+      "count": 12
+    },
+    {
+      "source": "SOTOBIRA 車中泊",
+      "count": 12
+    },
+    {
+      "source": "ライフハッカー・ジャパン",
+      "count": 12
+    },
+    {
+      "source": "映画.com",
       "count": 12
     }
   ],
   "recent_high_importance": [
     {
-      "title": "[スタパ齋藤の「スタパトロニクスMobile」]MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html",
-      "source": "ケータイ Watch",
-      "published_label": "2026/12/28 00:00",
-      "importance": 5,
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "『学マス』氷渡香名江（CV：安倍彩野夏）のソロ曲「メタモルフォーゼ」MVが1000万再生を突破！公開から約1ヵ月半での達成",
-      "link": "https://news.denfaminicogamer.jp/news/261227l",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/27 23:56",
-      "importance": 5,
-      "tags": [
-        "ゲーム"
-      ]
-    },
-    {
-      "title": "元ジャンポケ斉藤、年末年始もバウムクーヘン販売に「懲りない奴」SNSツッコミ",
-      "link": "https://alfalfalfa.com/articles/11155953.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/27 23:03",
+      "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
+      "link": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
+      "source": "Gigazine",
+      "published_label": "2026/12/28 09:00",
       "importance": 4,
       "tags": [
-        "SNS・ネット",
-        "規制・法律",
+        "グルメ",
+        "アプリ",
+        "読書",
+        "テクノロジー"
+      ]
+    },
+    {
+      "title": "奈緒主演「あをの情」公開日は4月23日に決定！ 疎遠になった二人の女性、それぞれの日常と記憶をとらえた特報＆ティザービジュアル解禁",
+      "link": "https://eiga.com/news/20261228/3/",
+      "source": "映画.com",
+      "published_label": "2026/12/28 09:00",
+      "importance": 5,
+      "tags": [
         "エンタメ"
       ]
     },
     {
-      "title": "【心理テスト】タイプ別診断：あなたの2027年をスムーズにする「開運スイッチ」",
-      "link": "https://www.lifehacker.jp/article/2612_psychological_test_switch/",
-      "source": "ライフハッカー・ジャパン",
-      "published_label": "2026/12/27 23:00",
+      "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題も「メンテ中」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+      "source": "ITmedia NEWS",
+      "published_label": "2026/12/28 08:29",
       "importance": 4,
       "tags": [
-        "医療・薬"
-      ]
-    },
-    {
-      "title": "探偵アクションRPG『白銀の城』「探偵（CV:長谷川育美）」が歌うキャラソン「Behind The Lie」のMVが先行公開中。Yu-Peng Chen氏が作曲・音楽プロデュース、藤林聖子氏が作詞を担当",
-      "link": "https://news.denfaminicogamer.jp/news/261227k",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/27 22:58",
-      "importance": 4,
-      "tags": [
-        "エンタメ",
-        "SNS・ネット",
+        "セキュリティ",
+        "テクノロジー",
+        "生活・社会",
         "アプリ"
       ]
     },
     {
-      "title": "歯医者で虫歯治療したらその後エンドレス検診入れられるんやが",
-      "link": "https://alfalfalfa.com/articles/11155930.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/27 22:30",
-      "importance": 4,
+      "title": "【あすから】「サブウェイ」福袋の発売開始、人気靴下ブランド「タビオ」とのコラボも",
+      "link": "https://www.lmaga.jp/news/2026/12/1134351/",
+      "source": "Lmaga.jp",
+      "published_label": "2026/12/28 08:04",
+      "importance": 5,
       "tags": [
-        "医療・薬",
-        "生活・社会",
-        "経済",
-        "政治"
+        "話題",
+        "プログラミング",
+        "グルメ"
       ]
     },
     {
-      "title": "AIインフルエンサー、Claudeに秘密を暴露される",
-      "link": "https://www.gizmodo.jp/article/claude_leaks_user_secret_email/",
-      "source": "Gizmodo Japan",
-      "published_label": "2026/12/27 22:30",
+      "title": "【悲報】立憲・辻元清美氏、 AIから心療内科に行くよう勧められる",
+      "link": "https://alfalfalfa.com/articles/11155999.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/28 08:00",
+      "importance": 4,
+      "tags": [
+        "AI",
+        "政治",
+        "SNS・ネット"
+      ]
+    },
+    {
+      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
+      "source": "ITmedia NEWS",
+      "published_label": "2026/12/28 08:00",
       "importance": 4,
       "tags": [
         "AI"
       ]
     },
     {
-      "title": "TVアニメ『アオのハコ』シーズン3が制作決定！キャラデザ・総作画監督の谷野美穂氏による描き下ろしビジュアルを使用したPVが公開",
-      "link": "https://news.denfaminicogamer.jp/news/261227j",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/27 22:21",
+      "title": "カシオ エディフィス、ブラック基調のホンダ「TYPE R」コラボモデル",
+      "link": "https://www.watch.impress.co.jp/docs/news/2167067.html",
+      "source": "Impress Watch",
+      "published_label": "2026/12/28 08:00",
       "importance": 4,
+      "tags": [
+        "自動車",
+        "グラビア",
+        "スポーツ"
+      ]
+    },
+    {
+      "title": "「家庭教師ヒットマンREBORN!」新プロジェクト始動、新アニメが製作決定",
+      "link": "https://eiga.com/news/20261228/2/",
+      "source": "映画.com",
+      "published_label": "2026/12/28 08:00",
+      "importance": 5,
       "tags": [
         "アニメ"
       ]
     },
     {
-      "title": "【悲報】麻生コンクリートの不正生コンが使われた建物193箇所判明！これどーすんの？建て替え費用莫大やろ",
-      "link": "https://alfalfalfa.com/articles/11155920.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/27 22:12",
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "source": "ITmedia NEWS",
+      "published_label": "2026/12/28 07:58",
       "importance": 5,
       "tags": [
-        "生活・社会"
+        "AI",
+        "グラビア",
+        "テクノロジー"
       ]
     },
     {
-      "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
-      "link": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
-      "source": "Gigazine",
-      "published_label": "2026/12/27 22:10",
+      "title": "しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
+      "source": "ITmedia NEWS",
+      "published_label": "2026/12/28 07:20",
       "importance": 4,
       "tags": [
-        "科学・研究",
-        "国際",
-        "グラビア"
+        "金融",
+        "事件・事故",
+        "スポーツ",
+        "テクノロジー"
       ]
     }
   ],
@@ -76112,12 +76120,201 @@
         "ドメイン",
         "運営"
       ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/28/2000004374/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "OpenTracks",
+        "DOVA-SYNDROME",
+        "フリーBGM",
+        "AI生成"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1134221/": {
+      "category": "生活・社会",
+      "importance": 2,
+      "keywords": [
+        "大阪",
+        "梅田",
+        "商業施設",
+        "年末年始",
+        "営業時間"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168326.html": {
+      "category": "AI",
+      "importance": 2,
+      "keywords": [
+        "AI",
+        "生成AI",
+        "PC Watch",
+        "コラム",
+        "活用法"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155711.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "丸亀製麺",
+        "鬼滅の刃",
+        "うどん札",
+        "転売"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155718.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "滝沢カレン",
+        "画像",
+        "エンタメ"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168437.html": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "iPhone",
+        "中古整備済み品",
+        "iPhone SE",
+        "お買い得情報"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/topic/special/2165093.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "PC Watch",
+        "デル",
+        "周辺機器"
+      ]
+    },
+    "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "DeepSeek",
+        "Anthropic",
+        "AI規制",
+        "オープンモデル",
+        "ロビー活動"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/28/2000004449/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Google",
+        "Gemini",
+        "暗号解読",
+        "AI",
+        "セキュリティ"
+      ]
+    },
+    "https://eiga.com/news/20261228/2/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "家庭教師ヒットマンREBORN!",
+        "新アニメ",
+        "天野明",
+        "プロジェクト始動"
+      ]
+    },
+    "https://eiga.com/news/20261228/1/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "悪祓士のキヨシくん",
+        "波多野翔",
+        "マッドハウス",
+        "週刊少年ジャンプ",
+        "アニメ化"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261227l": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "学園アイドルマスター",
+        "氷渡香名江",
+        "メタモルフォーゼ",
+        "MV",
+        "1000万再生"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1134351/": {
+      "category": "グルメ",
+      "importance": 3,
+      "keywords": [
+        "サブウェイ",
+        "福袋",
+        "タビオ",
+        "コラボ",
+        "サンドイッチ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155262.html": {
+      "category": "医療・薬",
+      "importance": 5,
+      "keywords": [
+        "大塚製薬",
+        "うつ病",
+        "幻覚剤",
+        "治験",
+        "PTSD"
+      ]
+    },
+    "https://eiga.com/news/20261228/3/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "奈緒",
+        "あをの情",
+        "石川寛",
+        "映画"
+      ]
+    },
+    "https://wired.jp/article/sz-the-accidental-architect-of-the-internets-brain/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "Wikipedia",
+        "学習データ",
+        "チャットボット"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/28/2000004450/": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "ベネッセ",
+        "不正アクセス",
+        "デジタルサービス停止",
+        "セキュリティ",
+        "冬休み"
+      ]
+    },
+    "https://kindou.info/27814.html": {
+      "category": "個人開発",
+      "importance": 3,
+      "keywords": [
+        "ChatGPT",
+        "AI",
+        "Webメディア",
+        "リニューアル",
+        "個人開発"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは アウトドア で、全体の約15%を占めています。",
-    "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 52 件で、全体の約17%です。",
+    "最も多いテーマは テクノロジー で、全体の約15%を占めています。",
+    "アウトドア 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 47 件で、全体の約16%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
