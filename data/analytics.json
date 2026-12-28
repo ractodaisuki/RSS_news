@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T11:06:58.412412Z",
-  "generated_label": "2026/12/28 20:06",
+  "generated_at": "2026-12-28T11:16:06.943768Z",
+  "generated_label": "2026/12/28 20:16",
   "total_articles": 300,
   "tag_counts": {
     "車中泊": 44,
@@ -8,13 +8,13 @@
     "アウトドア": 42,
     "RVパーク": 40,
     "SNS・ネット": 36,
-    "話題": 29,
+    "話題": 30,
     "読書": 26,
-    "ガジェット": 25,
     "国際": 25,
+    "ガジェット": 24,
     "Web更新": 23,
+    "エンタメ": 22,
     "生活・社会": 22,
-    "エンタメ": 21,
     "AI": 19,
     "グルメ": 19,
     "ゲーム": 19,
@@ -58,10 +58,10 @@
   "source_counts": {
     "alfalfalfa.com": 31,
     "Gigazine": 24,
+    "はてなブックマーク": 24,
     "Web監視": 23,
-    "はてなブックマーク": 23,
     "電ファミニコゲーマー": 19,
-    "Gizmodo Japan": 18,
+    "Gizmodo Japan": 17,
     "映画.com": 14,
     "ケータイ Watch": 13,
     "SOTOBIRA RVパーク": 12,
@@ -175,14 +175,14 @@
     },
     {
       "tag": "話題",
-      "count": 29
+      "count": 30
     },
     {
       "tag": "読書",
       "count": 26
     },
     {
-      "tag": "ガジェット",
+      "tag": "国際",
       "count": 25
     }
   ],
@@ -196,11 +196,11 @@
       "count": 24
     },
     {
-      "source": "Web監視",
-      "count": 23
+      "source": "はてなブックマーク",
+      "count": 24
     },
     {
-      "source": "はてなブックマーク",
+      "source": "Web監視",
       "count": 23
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 18
+      "count": 17
     },
     {
       "source": "映画.com",
@@ -77019,6 +77019,191 @@
         "暴走列車編",
         "錦鯉",
         "アニメ"
+      ]
+    },
+    "https://gigazine.net/news/20261228-facestealer/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "北朝鮮",
+        "仮想通貨",
+        "FaceStealer",
+        "マルウェア",
+        "セキュリティ"
+      ]
+    },
+    "https://gigazine.net/news/20261228-canva-ai-report/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI生成コンテンツ",
+        "ブランドイメージ",
+        "Canva",
+        "調査",
+        "マーケティング"
+      ]
+    },
+    "https://gigazine.net/news/20261228-biological-age-change/": {
+      "category": "科学・研究",
+      "importance": 3,
+      "keywords": [
+        "生物学的年齢",
+        "血液検査",
+        "老化",
+        "時間帯",
+        "研究"
+      ]
+    },
+    "https://eiga.com/news/20261228/7/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "西島秀俊",
+        "存在のすべてを",
+        "映画",
+        "塩田武士"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2168556.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "情報漏えい",
+        "サイバー攻撃",
+        "MM総研",
+        "パスワード流出",
+        "セキュリティ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156170.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "仕事",
+        "不安",
+        "20代",
+        "意識調査"
+      ]
+    },
+    "https://www.gizmodo.jp/article/chatgpt_sound_generation/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "ChatGPT",
+        "音声生成",
+        "OpenAI",
+        "プロンプト",
+        "BGM"
+      ]
+    },
+    "https://gigazine.net/news/20261228-year-old-backdoor-anacron/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "Linux",
+        "Anacron",
+        "バックドア",
+        "Google",
+        "Debian"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261228r": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ルリドラゴン",
+        "TVアニメ",
+        "京都アニメーション",
+        "山村卓也",
+        "小見川千明"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/28/2000004469/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "iPhone",
+        "乗っ取り",
+        "セキュリティ",
+        "不正プログラム",
+        "iOS"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261228d": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "勝利の女神：NIKKE",
+        "ドロシー：ゴッデス",
+        "新SSR",
+        "無料募集",
+        "コミックマーケット109"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156164.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "イオンネットスーパー",
+        "不正アクセス",
+        "サイバー攻撃",
+        "障害"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261228k": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "豪雪",
+        "雪かきゲーム",
+        "無料",
+        "インディーゲーム",
+        "マルチプレイ"
+      ]
+    },
+    "https://gigazine.net/news/20261228-acecook-wakame-bancho/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "エースコック",
+        "わかめ番長",
+        "カップ麺",
+        "試食レビュー",
+        "新作ラーメン"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/news/2168552.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "LLM-jp-4.2",
+        "大規模言語モデル",
+        "国立情報学研究所",
+        "Hugging Face",
+        "AI"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2168520.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "ESR",
+        "iPhone",
+        "iPad",
+        "AirPods",
+        "福袋"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/serial/offitech/2168586.html": {
+      "category": "IT",
+      "importance": 2,
+      "keywords": [
+        "Office",
+        "テクニック",
+        "窓の杜",
+        "連載",
+        "仕事効率化"
       ]
     }
   },
