@@ -3,11 +3,11 @@
   "part": 3,
   "file": "part-03.json",
   "sealed": false,
-  "count": 7,
+  "count": 82,
   "first_published": "2026-12-29T06:02:17.087373Z",
-  "last_published": "2026-12-29T06:40:00Z",
-  "updated_at": "2026-12-29T06:52:56.205799Z",
-  "updated_label": "2026/12/29 15:52",
+  "last_published": "2026-12-29T11:01:23Z",
+  "updated_at": "2026-12-29T11:16:17.117196Z",
+  "updated_label": "2026/12/29 20:16",
   "items": [
     {
       "title": "「無宗教」でも、手を合わせる 信じること、祈ることを考える6つの視点 【じんぶん堂注目記事セレクト】",
@@ -103,6 +103,976 @@
       "summary": "海外アダルトサイトにて、自慢の ”ぷるぷるマンコ” を自慢する10代美少女達の動 … 続きを読む → The post 【名器】ぷるぷるマ○コを自慢する10代美少女達の動画まとめがエロすぎるｗｗｗ first appeared on ポッカキット",
       "tags": [
         "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "小池都知事、政府にJR中央線の複々線化を要望 毎日新聞インタ | 毎日新聞",
+      "link": "https://mainichi.jp/articles/20261228/k00/00m/310/325000c",
+      "source": "はてなブックマーク",
+      "published": "2026-12-28T22:47:04Z",
+      "published_label": "2026/12/29 07:47",
+      "summary": "東京都の小池百合子知事は毎日新聞のインタビューに応じ、JR中央線の三鷹―立川間（約13キロ）の複々線化や大井コンテナふ頭（品川区）など東京港の機能強化などを政府に要望したことを明らかにした。政府・与党が決めた都と他の道府県の税収格差を縮小する新たな偏在是正を巡る高市早苗首相との17日の面会で、都が大規模...",
+      "tags": [
+        "政治",
+        "規制・法律",
+        "経済",
+        "旅行"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "async フックを exit code 2 で Claude に知らせる — バックグラウンド検査の失敗を見逃さない書き方とテスト",
+      "link": "https://qiita.com/joinclass/items/0fe13a7c18e3794ab3fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-28T23:30:06Z",
+      "published_label": "2026/12/29 08:30",
+      "summary": "はじめに：止めたくないが、見逃したくもない 当社（合同会社ジョインクラス）は、記事公開・書籍の準備・開発作業の多くを Claude Code と launchd のジョブで回しています。仕組みを増やすほど困るのが「検査」の置き場所です。 ファイルを書き換えるたびにテストや...",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "読書"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "引き継いだ古いサーバーの現状を読み取り専用で棚卸しするPythonスクリプト",
+      "link": "https://qiita.com/takumi_engineer/items/193335e7d64794e5cd37?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T00:00:15Z",
+      "published_label": "2026/12/29 09:00",
+      "summary": "前任者のいないサーバーを渡されると、最初に「何が動いているのか」を調べる作業が発生します。手作業だと抜け漏れが出るので、PHP、OS、WordPressの状態を読み取り専用で集めて、サポート期限切れを自動で判定するスクリプトを作りました。本番に何も書き込まないので、引き継ぎ...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "自作SNSをCloudflareにデプロイして分かった、AWSとの違いと公開前に塞ぐべき穴",
+      "link": "https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T01:30:13Z",
+      "published_label": "2026/12/29 10:30",
+      "summary": "はじめに 技術選定の話になるとよく耳にするCloudflare。名前は知っていても、何ができるのかは説明できなかった。 インフラを学ぶならAWSが本命だと思うが、個人で触るには料金と設定の多さが気になり、なかなか手が伸びなかった。 そこで、まず無料枠のあるCloudfla...",
+      "tags": [
+        "SNS・ネット",
+        "テクノロジー"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "認証と認可の違いを、WHEREの書き忘れから学ぶ",
+      "link": "https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T01:30:53Z",
+      "published_label": "2026/12/29 10:30",
+      "summary": "はじめに CSRF編では「認証済みであることと、本人が操作していることは別」、XSS編では「スクリプトがユーザーの権限で動く」と書いた。 どちらもユーザーの権限を悪用する攻撃だった。 では、その権限はそもそも正しく決められているのだろうか。 今回は混同しやすい認証と認可の...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "誰がキューバを動かしているのか 島国の権力構造の内側を探る",
+      "link": "https://www.cnn.co.jp/world/35257120.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T02:07:24Z",
+      "published_label": "2026/12/29 11:07",
+      "summary": "28日、米国による攻撃の発表の後、キューバの首都ハバナの街路を歩く人々/Norlys Perez/Reuters （CNN） 米国のトランプ大統領は、同国が28日未明、キューバに対して「精密攻撃」を実施したと発表した。 トランプ氏はハバナにある海軍造船所および軍事施設を標的にしたとして、「徹底的な行動に出る可能性もある」と警告...",
+      "tags": [
+        "国際",
+        "経済",
+        "政治",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「トランプ大統領は戦争をしない平和主義の大統領だ！」と本気で主張していた人たち",
+      "link": "https://posfie.com/@nippon__mamoru/p/NRJzAdq",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T04:00:20Z",
+      "published_label": "2026/12/29 13:00",
+      "summary": "🇯🇵くるみぱん🟠 @kiiroremon100 トランプ大統領が戦争ではなく平和を推進してきたことはもう隠しきれないと思うのですが…日本のオールドメディアは、報道しない自由を行使するんでしょうかね🙄そして高市さんを総理にしたくない勢力がオールドメディアで頑張ってる印象ですが、党員数爆増が示す通り、逆効果だと思います...",
+      "tags": [
+        "経済",
+        "政治",
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "今度こそクラウド環境に移行しよう",
+      "link": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T05:17:47Z",
+      "published_label": "2026/12/29 14:17",
+      "summary": "クラウド環境を使わない手はない こんにちは、株式会社Byteflare という会社を経営していて、企業向けに AI 導入支援をしているにっしー（@cutsome）です。 最近、AI エージェント用のクラウド開発環境を本気で整備しました。 手元の Mac で複数のエージェントに並列タスクをガンガン振っていると、すぐ CPU もメモリも...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "mise がすごい進化していた",
+      "link": "https://tellme.tokyo/post/2026/12/28/mise-evolution/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T05:27:10Z",
+      "published_label": "2026/12/29 14:27",
+      "summary": "top 5 software releases this year: 1. mise bootstrap (replace ansible, homebrew, setup scripts) 2. mise dot (replace chezmoi/stow) 3. mise x --flake (replace nix) 4. mise deps upg…",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "バス乗車前に女性がモタつき、男性が「早くしろよ」と怒り出して気まずい空気に…シルバーシートの老人が「仕方ねえだろ！女なんだから！」と時代錯誤も甚だしい庇い方してた",
+      "link": "https://togetter.com/li/2791454",
+      "source": "Togetter",
+      "published": "2026-12-29T06:09:54Z",
+      "published_label": "2026/12/29 15:09",
+      "summary": "バス乗車前に女性がモタつき、男性が「早くしろよ」と怒り出して気まずい空気に…シルバーシートの老人が「仕方ねえだろ！女なんだから！」と時代錯誤も甚だしい庇い方してた",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T06:17:23Z",
+      "published_label": "2026/12/29 15:17",
+      "summary": "「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年：2026年のアキバ（前編）（1/4 ページ） 1年を通して最も値上がりが激しかったのは、間違いなくグラフィックスカードだ。年明けからしばらくは60万円以下のモデルも見られたGeForce RTX 5090カードは、年の瀬には最安クラスが120万円切りで、...",
+      "tags": [
+        "経済",
+        "AI",
+        "テクノロジー",
+        "グラビア"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ",
+      "link": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T06:40:17Z",
+      "published_label": "2026/12/29 15:40",
+      "summary": "自分専用なので mozc を参考にオレオレの IME を LLM で作らせたら、なんかこれでいいかも ... という気持ちのができてしまった。— V (@voluntas) December 27, 2026 ATOK から mozc ベースのオレオレに切り替えてみた。mozc のできが良すぎる。— V (@voluntas) December 27, 2…",
+      "tags": [
+        "テクノロジー",
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「はい、本社に喧嘩を売りました」一人で工場を回す社員がキャパオーバーを5回訴えるも、無視され抗議…→数日後、本社が提示した対策は「未経験の技能実習生の派遣」だった",
+      "link": "https://togetter.com/li/2791465",
+      "source": "Togetter",
+      "published": "2026-12-29T06:54:13Z",
+      "published_label": "2026/12/29 15:54",
+      "summary": "「はい、本社に喧嘩を売りました」一人で工場を回す社員がキャパオーバーを5回訴えるも、無視され抗議…→数日後、本社が提示した対策は「未経験の技能実習生の派遣」だった",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【速報】外国人の生活監視員設置検討と東国原氏",
+      "link": "https://www.47news.jp/15450271.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T06:55:18Z",
+      "published_label": "2026/12/29 15:55",
+      "summary": "宮崎県の東国原英夫次期知事は29日、県内の在住外国人の生活実態や刑法犯件数を把握し、必要に応じて生活監視員や指導員の設置を検討する意向を表明した。設置する場合は県警OBなど民間に委託する考えも示した。",
+      "tags": [
+        "生活・社会",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「猫をホットタオルで拭いたら、大喜びでくるくる回ってそのあとは一目置かれるようになった」毛づくろいしてもらう感覚が気持ちいいらしい",
+      "link": "https://togetter.com/li/2791476",
+      "source": "Togetter",
+      "published": "2026-12-29T06:55:49Z",
+      "published_label": "2026/12/29 15:55",
+      "summary": "「猫をホットタオルで拭いたら、大喜びでくるくる回ってそのあとは一目置かれるようになった」毛づくろいしてもらう感覚が気持ちいいらしい",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
+      "link": "https://qiita.com/tamura__246/items/f0e37b10af792e152b13?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T06:58:52Z",
+      "published_label": "2026/12/29 15:58",
+      "summary": "これから「脆弱性を攻撃してみよう！ - ○○編」という記事を連載する予定です。12/3に発売した書籍「脆弱性を攻撃してみよう！」で掲載しなかった脆弱性について解説します。興味のある方は記事のストックとフォローをお願いします。 「メールアドレスの形式チェック」、どう...",
+      "tags": [
+        "セキュリティ",
+        "読書"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "MAMMUT（マムート）／ツリーウール サーマル ファーストレイヤー ハーフジップ ロングスリーブ アジアンフィット",
+      "link": "https://www.bepal.net/archives/748650",
+      "source": "BE-PAL",
+      "published": "2026-12-29T07:00:00Z",
+      "published_label": "2026/12/29 16:00",
+      "summary": "MAMMUT（マムート）／ツリーウール サーマル ファーストレイヤー ハーフジップ ロングスリーブ アジアンフィットの詳細 蒸れを逃がし暖かさをキープするワッフル構造。長時間アウトドアを楽しむために欠かせないアイテム。 仕様スペック 商品名 ツリーウール サーマル ファーストレイヤー ハーフジップ ロングスリーブ アジアンフィット ブランド名 MAMMUT…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ひだまり本舗／チョモランマ 紳士長袖丸首シャツ",
+      "link": "https://www.bepal.net/archives/748565",
+      "source": "BE-PAL",
+      "published": "2026-12-29T07:00:00Z",
+      "published_label": "2026/12/29 16:00",
+      "summary": "ひだまり本舗／チョモランマ 紳士長袖丸首シャツの詳細 秋・冬（特に寒い季節やシーン）におすすめで、抜群の保温力を発揮する。 仕様スペック 商品名 チョモランマ 紳士長袖丸首シャツ ブランド名 ひだまり本舗 サイズ M～LL カラー ネービー 素材 表側：アクリル70％、毛30% 中糸：ナイロン100％ 裏側（ダンロン®）：ポリ塩化ビニル80％、アクリル20…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ブラックホールに落ちたら何が見える？→NASAが答えてくれた",
+      "link": "https://www.gizmodo.jp/article/2612-what-happens-falling-into-black-hole-nasa/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-29T07:00:00Z",
+      "published_label": "2026/12/29 16:00",
+      "summary": "NASAが公開したブラックホールに落ちる人視点のシミュレーション映像。ブラックホールにダイブすると人はどうなる？",
+      "tags": [
+        "科学・研究"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "ドイツのクリスマスはクッキー祭り",
+      "link": "https://dailyportalz.jp/koresugo/christmas-germany",
+      "source": "デイリーポータルZ",
+      "published": "2026-12-29T07:00:00Z",
+      "published_label": "2026/12/29 16:00",
+      "summary": "ドイツの家庭ではものすごい量のクッキーを焼きます。",
+      "tags": [
+        "話題"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【映画.com配信アクセスランキング】第1位は「VIVANT」、「さよなら銀河鉄道999 アンドロメダ終着駅」「星を追う子ども」などが上位にランクイン 今すぐ観られるベスト10を発表",
+      "link": "https://eiga.com/news/20261229/10/",
+      "source": "映画.com",
+      "published": "2026-12-29T07:00:00Z",
+      "published_label": "2026/12/29 16:00",
+      "summary": "好きな時間、好きな場所で映画鑑賞を――。本記事では、総合映画情報サイト「映画.com」が毎週発表している「配信アクセスランキング」ベスト10をご紹介（12月28日発表／集計期間：2026年12月...",
+      "tags": [
+        "SNS・ネット",
+        "旅行",
+        "エンタメ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "社民党の福島瑞穂党首、来年の活動を早くも終了する",
+      "link": "https://alfalfalfa.com/articles/11156459.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T07:00:59Z",
+      "published_label": "2026/12/29 16:00",
+      "summary": "「2027年、お疲れさま」福島瑞穂氏、仕事納めで言い間違いも…高市政権批判はすらすら もっとも、高市政権への批判をすらすらと繰り広げた福島氏のあいさつは、こんな言葉で始まっていた。 「皆さん、この2027年、大変お疲れさまでした」 直前に仕事納めの開会を告げた...",
+      "tags": [
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『機動戦士ガンダムSEED FREEDOM ZERO』の正統ノベライズが2027年1月19日に発売。小笠原智史氏の描き下ろし挿絵を20ページ分収録",
+      "link": "https://news.denfaminicogamer.jp/news/261229q",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-29T07:12:39Z",
+      "published_label": "2026/12/29 16:12",
+      "summary": "前作に引き続き後藤リウ氏が執筆。何者かに強奪された「ストライクフリーダムガンダム」を取り戻すため、シンたちは再び戦いへと身を投じていく",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "1ヶ月以上前から近所の人が来客の車を公道に違法駐車していて超ストレス…夫が「住みにくくなるから警察に言うな」というが結局相談したら無事解決へ",
+      "link": "https://togetter.com/li/2791489",
+      "source": "Togetter",
+      "published": "2026-12-29T07:21:06Z",
+      "published_label": "2026/12/29 16:21",
+      "summary": "1ヶ月以上前から近所の人が来客の車を公道に違法駐車していて超ストレス…夫が「住みにくくなるから警察に言うな」というが結局相談したら無事解決へ",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "中国旅行で頼りにしていたClaude。ところが、ピンチを救ったのは「事情を知らないAI」だった",
+      "link": "https://www.lifehacker.jp/article/2612-claude-deepseek-china-travel-ai-blindspot/",
+      "source": "ライフハッカー・ジャパン",
+      "published": "2026-12-29T07:30:00Z",
+      "published_label": "2026/12/29 16:30",
+      "summary": "2026年7月の中国・福建省の旅で、Claudeを利用した筆者が船のチケット確保を巡り2度のピンチに直面。AIの性能ではなく、入力した古い情報や自身の思い込みという「前提」に原因があったことを振り返り、前提を外してAIを活用する3つの教訓をまとめる。",
+      "tags": [
+        "AI",
+        "国際",
+        "旅行"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "河合郁人さん、さらば森田に記事の揉み消しや進退について相談…「自分はハメられた」と主張も",
+      "link": "https://alfalfalfa.com/articles/11156466.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T07:30:42Z",
+      "published_label": "2026/12/29 16:30",
+      "summary": "森田哲矢に情報を共有 契約解除後、河合は各方面にお詫びをしていたというが、その一方で記事の“揉み消し”にも動いていた。芸能プロ幹部は「ある人気芸人に相談を持ち掛けていた」と証言する。 「『女性セブン』から質問状が届いた時点で、親交の深い『さらば青春の光...",
+      "tags": [
+        "話題",
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "植松聖の死刑執行に湧く底辺増田の3つの本音",
+      "link": "https://anond.hatelabo.jp/20261229163408",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T07:43:59Z",
+      "published_label": "2026/12/29 16:43",
+      "summary": "植松聖の死刑が執行された途端、増田にずらりと並んだ反応の浅ましさには少し笑ってしまった。 「本音では誰もが共感している」だの、「死刑にすること自体がおかしい」だの、いかにも達観したような口ぶりで語っているが、あれを思想や議論と呼ぶのは無理がある。透けて見えるのは、結局のところ自分の立ち位置に自信が...",
+      "tags": [
+        "生活・社会",
+        "経済",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「クラブに通う親すら今は撮影できない」今年1月に悪質動画を投稿され、1時間超の抗議電話までかけられた東京農業大学チア部が衣装を変更し、様々な意見が集まる",
+      "link": "https://togetter.com/li/2791499",
+      "source": "Togetter",
+      "published": "2026-12-29T07:45:16Z",
+      "published_label": "2026/12/29 16:45",
+      "summary": "「クラブに通う親すら今は撮影できない」今年1月に悪質動画を投稿され、1時間超の抗議電話までかけられた東京農業大学チア部が衣装を変更し、様々な意見が集まる",
+      "tags": [
+        "生活・社会",
+        "グラビア"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【画像】佐々木希(37)、まだまだいけるwwwwwwwwwwwww【Pickup28063944】",
+      "link": "https://alfalfalfa.com/articles/11156059.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T07:59:52Z",
+      "published_label": "2026/12/29 16:59",
+      "summary": "document.addEventListener(\"DOMContentLoaded\",function(){var ua=navigator.userAgent;if(/iPhone|iPod|Android.*Mobile|Windows Phone/i.test(ua)){var link=document.createElement(\"link\"…",
+      "tags": [
+        "芸能"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "12個のキーにショートカットや文字入力を割り当てられるサンワサプライの片手デバイス「プログラマブルキーボード」レビュー",
+      "link": "https://gigazine.net/news/20261229-programmable-key-400-skb085/",
+      "source": "Gigazine",
+      "published": "2026-12-29T08:00:00Z",
+      "published_label": "2026/12/29 17:00",
+      "summary": "サンワサプライの「プログラマブルキーボード(400-SKB085)」は12キーの青軸メカニカルキースイッチを搭載した小型キーボードで、各キーにキーボードショートカットやマウス操作、文字入力、アプリ起動などを割り当てることで、片手デバイスとして活用することができます。そんなプログラマブルキーボードをGIGAZINEのプレゼント企画用に提供してもらえたので、実…",
+      "tags": [
+        "ガジェット",
+        "読書",
+        "グルメ",
+        "テクノロジー"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "BE-PAL特選！プレゼントにも！「便利なキャンプグッズ」ベスト8【45周年記念商品】",
+      "link": "https://www.bepal.net/archives/762594",
+      "source": "BE-PAL",
+      "published": "2026-12-29T08:00:00Z",
+      "published_label": "2026/12/29 17:00",
+      "summary": "枕や腰当てに使える2つ折りクッション〈エスカルゴ〉 クッションや座布団を2つ折りにして枕にすると、折り目がずれたりしてなかなかうまくいかない。この商品は中綿が2室に区切られていて四隅に紐が付いている。初めから2つ折り枕として使うことを想定したクッションだ。チェアの上に敷けば、腰当てや脚当てとしても使える。 ▼参考記事 とにかく大きいブランケット〈オレゴニア…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "CMF「Speaker S」と「Speaker M」レビュー：牛乳パックから着想を得た、遊び心あふれるBluetoothスピーカー",
+      "link": "https://wired.jp/review/cmf-speaker-s-cmf-speaker-m/",
+      "source": "WIRED Japan",
+      "published": "2026-12-29T08:00:00Z",
+      "published_label": "2026/12/29 17:00",
+      "summary": "NothingのサブブランドであるCMFが、個性的なデザインと3Dプリンターで自作できる交換用パーツ、手ごろな価格で、画一的になりがちなポータブルBluetoothスピーカーに新風を吹き込んでいる。",
+      "tags": [
+        "読書",
+        "グルメ",
+        "ガジェット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "写真を渡すだけで完了。ミューズにメルカリ出品を頼んだら",
+      "link": "https://www.gizmodo.jp/article/2612-muse-mercari-listing/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-29T08:00:00Z",
+      "published_label": "2026/12/29 17:00",
+      "summary": "MetaのAIエージェントMuseと、メルカリが提携、エージェントに出品作業を代行させられるようになりました。さっそく試してみましたが、予想以上にお手軽だこれ。",
+      "tags": [
+        "ビジネス"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【閲覧注意】工場作業員さん、転けたら100％死ぬ場所で転けてしまう・・・（動画あり）",
+      "link": "https://www.po-kaki-to.com/guro/41746.html",
+      "source": "ポッカキット",
+      "published": "2026-12-29T08:00:00Z",
+      "published_label": "2026/12/29 17:00",
+      "summary": "インドにて、製紙工場の作業員が ”転けたら100％死ぬ場所” 転けてしまう・・・ … 続きを読む → The post 【閲覧注意】工場作業員さん、転けたら100％死ぬ場所で転けてしまう・・・（動画あり） first appeared on ポッカキット",
+      "tags": [
+        "災害"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「アベンジャーズ」最新作がV2！ 年間興収はコロナ禍以降初の100億ドル突破【全米映画ランキング】",
+      "link": "https://eiga.com/news/20261229/15/",
+      "source": "映画.com",
+      "published": "2026-12-29T08:00:00Z",
+      "published_label": "2026/12/29 17:00",
+      "summary": "12月第4週の北米映画市場の週末3日間（12月25～27日）の興行成績（推計値／映画興行収入調査会社Rentrak調べ）は、「アベンジャーズ ドゥームズデイ」が1億1800万ドルを売り上げ、2週...",
+      "tags": [
+        "エンタメ",
+        "経済"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【悲報】阿部亮「松本駐屯地に講師として招かれたことがあります」",
+      "link": "https://alfalfalfa.com/articles/11156469.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T08:00:01Z",
+      "published_label": "2026/12/29 17:00",
+      "summary": "陸上自衛隊OBの阿部亮容疑者が作成したとされる「陳述書」。その冒頭に書かれていたのは、亡くなった男性自衛官との出会いだ。 阿部容疑者が作成したとされる「陳述書」 『私が新井氏（新井比呂司容疑者）による自衛官向けのトレーニングの講師として松本駐屯地に招かれ...",
+      "tags": [
+        "事件・事故",
+        "災害"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "“お賽銭パワー”で相手を倒すゲーム『お賽銭バトル』Steamストアページ公開。オンライン対戦と全6話のストーリーモードを収録し、2027年1月10日に配信予定",
+      "link": "https://news.denfaminicogamer.jp/news/261229r",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-29T08:01:41Z",
+      "published_label": "2026/12/29 17:01",
+      "summary": "願い事は自由に入力でき、内容によってスキルや必殺技が変化。オンライン対戦と全6話のストーリーモードを収録し、2027年1月10日に配信予定",
+      "tags": [
+        "ゲーム",
+        "SNS・ネット"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-29T08:12:13Z",
+      "published_label": "2026/12/29 17:12",
+      "summary": "マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。",
+      "tags": [
+        "セキュリティ",
+        "テクノロジー",
+        "政治"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "函館市が市民1人分の個人情報を漏えい→「一人、漏れても弟に弄られるだけで済む人がいる」とまさかの人が注目される事態に",
+      "link": "https://togetter.com/li/2791524",
+      "source": "Togetter",
+      "published": "2026-12-29T08:15:44Z",
+      "published_label": "2026/12/29 17:15",
+      "summary": "函館市が市民1人分の個人情報を漏えい→「一人、漏れても弟に弄られるだけで済む人がいる」とまさかの人が注目される事態に",
+      "tags": [
+        "話題"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "トランプ 「俺が国際法に違反？そんな事言ってる奴見たことねーわ。むしろキューバが国際法違反だ」",
+      "link": "https://alfalfalfa.com/articles/11156470.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T08:30:45Z",
+      "published_label": "2026/12/29 17:30",
+      "summary": "国際法違反との批判に反発 キューバ攻撃でトランプ大統領 【ワシントン共同】トランプ米大統領は28日の記者会見で、キューバへの攻撃は国際法違反に当たるとの批判について問われ、 「そんな話は聞いたこともない」と強弁した上で、国際法に違反しているのはキューバ...",
+      "tags": [
+        "国際",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【ハメ撮り】Pornhubで2億回再生された ”セ○クスの化身” 美女、エロすぎるｗｗｗ（動画あり）",
+      "link": "https://www.po-kaki-to.com/archives/41747.html",
+      "source": "ポッカキット",
+      "published": "2026-12-29T08:40:00Z",
+      "published_label": "2026/12/29 17:40",
+      "summary": "海外アダルトサイトにて、Pornhubで公開している動画が累計2億再生を突破して … 続きを読む → The post 【ハメ撮り】Pornhubで2億回再生された ”セ○クスの化身” 美女、エロすぎるｗｗｗ（動画あり） first appeared on ポッカキット",
+      "tags": [
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【最大50％オフ】『そして誰もいなくなった』『同志少女よ、敵を撃て』など早川書房の電子書籍がKindleにて最大50％オフとなるセール開催中！",
+      "link": "https://news.denfaminicogamer.jp/news/261229s",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-29T08:40:41Z",
+      "published_label": "2026/12/29 17:40",
+      "summary": "『オリエント急行の殺人』『ひつじ探偵団』などのミステリから『ネット怪談の民俗学』『カップ焼きそばの謎』まで多数対象",
+      "tags": [
+        "読書",
+        "ガジェット",
+        "事件・事故"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "「日本人にとって不可能なチャレンジ：女性や子どもを性的に描かずに漫画を作ること」スペイン人の指摘に反論続々→「世界はまだ、ちいかわを知らない」「孤独のグルメ」",
+      "link": "https://togetter.com/li/2791469",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T08:55:51Z",
+      "published_label": "2026/12/29 17:55",
+      "summary": "「日本人にとって不可能なチャレンジ：女性や子どもを性的に描かずに漫画を作ること」スペイン人の指摘に反論続々→「世界はまだ、ちいかわを知らない」「孤独のグルメ」",
+      "tags": [
+        "グルメ",
+        "ゲーム",
+        "アニメ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
+      "link": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
+      "source": "Gigazine",
+      "published": "2026-12-29T09:00:00Z",
+      "published_label": "2026/12/29 18:00",
+      "summary": "自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラリ」が開発されました。ゴールデンライブラ…",
+      "tags": [
+        "テクノロジー",
+        "プログラミング",
+        "エンタメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "利根川の猟師が解説！ウナギの大好物、ミミズという生きものついて",
+      "link": "https://www.bepal.net/archives/750793",
+      "source": "BE-PAL",
+      "published": "2026-12-29T09:00:00Z",
+      "published_label": "2026/12/29 18:00",
+      "summary": "専業川漁師から見た坂東太郎の魚族 ウナギ釣りに絶好の餌がミミズであることは、漁師や釣り人の間でよく知られてきた。太田が延縄で狙っていた頃によく使った餌も、5月過ぎあたりから山の落ち葉を掘ると出てくる〈山みみず〉〈跳ねみみず〉と呼ぶ大型のミミズだった（前号参照）。 太田のいう山みみずは図鑑で照合すると森林性のフトスジミミズにあたるが、紀伊半島付近から南には〈…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "8,000万ドルを集めたゲーム会社は、なぜ新作発売10日で閉鎖を決めたのか",
+      "link": "https://wired.jp/article/why-bonfire-studios-is-closing-after-arkheron-launch/",
+      "source": "WIRED Japan",
+      "published": "2026-12-29T09:00:00Z",
+      "published_label": "2026/12/29 18:00",
+      "summary": "ブリザード・エンターテインメントの元幹部が率いるゲームスタジオが、新作「Arkheron」の早期アクセスを開始してからわずか10日で閉鎖を発表した。実際に遊んだ人には好評だったゲームは、なぜ続けられなかったのか。",
+      "tags": [
+        "ゲーム",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「AI都知事」の次は人型ロボットの案内係。都庁のAI化が止まらない",
+      "link": "https://www.gizmodo.jp/article/tochou-ai-robot-guide/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-29T09:00:00Z",
+      "published_label": "2026/12/29 18:00",
+      "summary": "東京都は第一本庁舎1階での案内業務に向け、石黒浩氏が社長を務めるAVITAの人型ロボット「N2H」などを選定した。2027年2月以降、日本語や英語など多言語での道案内に関する実証事業が予定されている。",
+      "tags": [
+        "テクノロジー",
+        "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ランボルギーニを6台改造!? 「ワイスピ」チームも参戦した「ジュマンジ」新作、規格外すぎる撮影裏とは？",
+      "link": "https://eiga.com/news/20261229/11/",
+      "source": "映画.com",
+      "published": "2026-12-29T09:00:00Z",
+      "published_label": "2026/12/29 18:00",
+      "summary": "異世界アクション・アドベンチャーシリーズ最新作「ジュマンジ オープンワールド」（公開中）。同作の魅力のひとつは“ド迫力アクション”。特に超高級車ランボルギーニやバイク、猛スピードで走る列車が登場...",
+      "tags": [
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【魔女占い】12月30日 各星座の運勢は？",
+      "link": "https://www.lmaga.jp/news/2026/12/1134471/",
+      "source": "Lmaga.jp",
+      "published": "2026-12-29T09:00:00Z",
+      "published_label": "2026/12/29 18:00",
+      "summary": "アメリカで魔女学を修め、当時の全米魔女協会より魔女名「Darkmoon」を受けた日本人初の魔女、カメリア・マキが毎日を占星術で占います。 12月30日にラッキーなのは、おうし座、おとめ座、やぎ座。用心すべき星座は、いて座 […] The post 【魔女占い】12月30日 各星座の運勢は？ first appeared on Lmaga.jp.",
+      "tags": [
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "長命あるある100個出すまで終わらない会議をしました【長命会議】",
+      "link": "https://omocoro.jp/video/604195/",
+      "source": "オモコロ",
+      "published": "2026-12-29T09:00:09Z",
+      "published_label": "2026/12/29 18:00",
+      "summary": "",
+      "tags": [
+        "話題"
+      ],
+      "importance": 1
+    },
+    {
+      "title": "『マリア様がみてる』はオタクがこぞって読んでたラノベの偉大な作品のひとつだと思うのだが、なぜかラノベ史みたいなやつから抜け落ちている？→当時のコバルト文庫に関して貴重な証言が",
+      "link": "https://togetter.com/li/2790913",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T09:00:27Z",
+      "published_label": "2026/12/29 18:00",
+      "summary": "やん @skd7 メイドカフェの文脈でマリみてはかつては聖典の一つのような基礎的な話ではあった。話題にならなくなったのは小説も、アニメも公式からの供給が10年以上途絶えていること。コバルト文庫からの発行であり、そのコバルト文庫自身が紙での発行が終わってしまった。この2つの要素が大きいと思う。 マリみての読者...",
+      "tags": [
+        "読書",
+        "ゲーム",
+        "生活・社会",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "コミケに長蛇の列 45万人来場想定",
+      "link": "https://alfalfalfa.com/articles/11156474.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T09:00:36Z",
+      "published_label": "2026/12/29 18:00",
+      "summary": "東京都江東区の東京ビッグサイトで29日午前10時半から、日本最大の同人誌即売会「コミックマーケット109」が始まる。 サブカルチャーの祭典を楽しもうと、会場では朝から長蛇の列ができた。 1975年に始まったコミケ。 今回はコロナ禍後では初めての3日間開催となり...",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "5割くらいの力で勝てないようなら夢は諦めた方がいい｜nutridr",
+      "link": "https://note.com/nutridr/n/n1ab2a4f3ec89",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T09:06:37Z",
+      "published_label": "2026/12/29 18:06",
+      "summary": "結構みんな現実に満足してる 格闘家の医者の親友から連絡が来た。お前のおかげで、この7年で体重が15キロ増えたと。格闘のセンスと負けん気があり試合成績も良かったが、食が細く、腸が弱いことが弱点だった。 私からすると、ボディメイクの経験と知識を使って、彼に教えたに過ぎず、肉体面は私がサポートしたに過ぎぬ。...",
+      "tags": [
+        "スポーツ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T09:22:14Z",
+      "published_label": "2026/12/29 18:22",
+      "summary": "漫画やアニメなどの愛好家たちが自ら制作した作品を出展する日本最大規模のイベント「コミックマーケット」が29日から東京・江東区で始まり、大勢の人でにぎわっています。 コミックマーケット、通称「コミケ…",
+      "tags": [
+        "ゲーム",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "昭和「スマホありません、YouTubeありません、Teamsありません」←こいつらなにしてたんだ…？",
+      "link": "https://alfalfalfa.com/articles/11156485.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T09:30:34Z",
+      "published_label": "2026/12/29 18:30",
+      "summary": "1遊んでたのか？ document.write('' + ''); 関連記事 【画像】1971年（昭和46年）のミニスカートｗｗｗ 【悲報】昭和生まれさん、自分たちで教室まで給食を運んでいた ...",
+      "tags": [
+        "ガジェット",
+        "SNS・ネット",
+        "医療・薬",
+        "生活・社会"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
+      "link": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+      "source": "Impress Watch",
+      "published": "2026-12-29T09:47:37Z",
+      "published_label": "2026/12/29 18:47",
+      "summary": "Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。",
+      "tags": [
+        "AI",
+        "アプリ",
+        "国際"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "アニメ『PUI PUI モルカー』シリーズ2作品の期間限定一挙配信がYouTubeにて12月30日0時よりスタート！2027年1月10日放送の特別エピソードに向けた復習にピッタリ",
+      "link": "https://news.denfaminicogamer.jp/news/261229u",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-29T09:57:57Z",
+      "published_label": "2026/12/29 18:57",
+      "summary": "公式YouTubeチャンネル等で2027年1月3日まで配信。2027年1月10日の特別エピソード放送を記念して",
+      "tags": [
+        "SNS・ネット",
+        "アニメ"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "【画像】本田翼さん、とんでもなく可愛いｗｗｗｗｗｗｗｗ【Pickup28063941】",
+      "link": "https://alfalfalfa.com/articles/11156058.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T09:59:52Z",
+      "published_label": "2026/12/29 18:59",
+      "summary": "document.addEventListener(\"DOMContentLoaded\",function(){var ua=navigator.userAgent;if(/iPhone|iPod|Android.*Mobile|Windows Phone/i.test(ua)){var link=document.createElement(\"link\"…",
+      "tags": [
+        "芸能"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
+      "link": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
+      "source": "Gigazine",
+      "published": "2026-12-29T10:00:00Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析にOpenAIのAIエージェント「Codex」を使用しており、問題となったのは機密資料をAIに読ませる前に情報漏えい対…",
+      "tags": [
+        "AI",
+        "セキュリティ",
+        "国際",
+        "アプリ"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "なるべく頑張らずに家をキレイにする13の方法",
+      "link": "https://www.lifehacker.jp/article/2612-13-ways-to-spring-clean-when-youre-lazy/",
+      "source": "ライフハッカー・ジャパン",
+      "published": "2026-12-29T10:00:00Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "適度にラクをしながら大掃除を進めるための13のライフハックを紹介します。",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "お正月にも重宝する！昆布で作る、さしすせそ調味料レシピ",
+      "link": "https://www.bepal.net/archives/765742",
+      "source": "BE-PAL",
+      "published": "2026-12-29T10:00:00Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "昆布のうま味を生かした、5つのさしすせそ調味料 昆布は、だしを取るだけでなく、調味料と組み合わせることで、さまざまな使い方ができます。今回は、真昆布を使って、砂糖・塩・酢・醤油・味噌の5種類の調味料を作ります。昆布のうま味が加わることで、調味料それぞれの風味が増し、料理の味わいも豊かになります。だし巻き卵や煮しめ、紅白なます、お雑煮など、お正月の料理にも活…",
+      "tags": [
+        "グルメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "寒さ対策は下着が肝心！冬のベースレイヤーおすすめ人気ランキング",
+      "link": "https://www.bepal.net/archives/759901",
+      "source": "BE-PAL",
+      "published": "2026-12-29T10:00:00Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "ベースレイヤーに求められる役割を知ろう アウトドアウェア選びで避けては通れないのが「レイヤリング（重ね着）」です。 肌に近いところから「ベースレイヤー」「ミッドレイヤー（ミドルレイヤー、ミドラーとも）」「アウターレイヤー」の3つが基本で、それぞれに求められる役割が異なります。 ベースレイヤー 吸水、速乾、保温 汗を素早く吸い上げて拡散。アンダーウェアと表記…",
+      "tags": [
+        "話題",
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【関西】グループキャンプにおすすめキャンプ場を厳選！広々フリーサイトや貸切サイトも",
+      "link": "https://www.bepal.net/archives/724511",
+      "source": "BE-PAL",
+      "published": "2026-12-29T10:00:00Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "【兵庫県】グループキャンプにおすすめのキャンプ場 車の乗り入れ可能なフリーサイトのほか、グループキャンプしやすいゆとりのある区画サイトも。高原のキャンプ場なら景色も抜群だ。 （BE-PAL 2023年8月～2025年5月号より） ハチ高原 オートキャンプ場 兵庫県北部にある避暑地のハチ高原を360度見渡せて、県内最高峰・氷ノ山が望める。秋にはススキの草原が…",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「NARUTO 疾風伝」コラボデザインのデジタル温湿度計＆歩数計",
+      "link": "https://www.j-cast.com/trend/2026/12/29520167.html",
+      "source": "J-CASTトレンド",
+      "published": "2026-12-29T10:00:00Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "体重計などの計測器メーカーのタニタ（東京都板橋区）は、アニメ「NARUTO－ナルト－疾風伝」コラボレーションデザインのデジタル温湿度計および歩数計の予約受付を、2027年1月12日15時まで同社直販サイト「タニタオンラインショップ」で行う。発送は3月下旬以降の予定。続きは「J-CASTトレンド」へ",
+      "tags": [
+        "テクノロジー",
+        "健康",
+        "アニメ",
+        "話題"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AmazonでiPhone Airが14万9800円。Apple初売りよりも安くてバチバチです…",
+      "link": "https://www.gizmodo.jp/article/2612-amazon-iphone-air-sale/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-29T10:00:00Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "AmazonにてiPhone Airの256GBモデルが21％OFFの14万9800円で販売中。Apple公式の初売りセールや各種特典と比較しても安いんですよ。やるなAmazon！",
+      "tags": [
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "MacBook Neoの対抗馬「HP OmniBook 5」。不要なソフトウェア以外は完成度も高い",
+      "link": "https://www.gizmodo.jp/article/2612-hp-omnibook-5-review/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-29T10:00:00Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "米GIZMODO編集部が「HP OmniBook 5」をレビュー。Intel Core 5 320プロセッサと16GBメモリを搭載し、日本での価格は税込18万9200円からとなる。",
+      "tags": [
+        "テクノロジー",
+        "読書",
+        "グルメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【公開10周年】なぜ、いまも「ローグ・ワン スター・ウォーズ・ストーリー」がシリーズ最高傑作なのか？",
+      "link": "https://eiga.com/news/20261229/12/",
+      "source": "映画.com",
+      "published": "2026-12-29T10:00:00Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "人気SFシリーズ「スター・ウォーズ」のエピソード3とエピソード4をつなぎ、知られざる極秘作戦を描いた「ローグ・ワン スター・ウォーズ・ストーリー」が今年、公開10周年を迎えた。公開時から“泣ける...",
+      "tags": [
+        "話題"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "【悲報】人気バイクYouTuberさん、単独事故で左足膝下切断を報告",
+      "link": "https://alfalfalfa.com/articles/11156526.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T10:00:17Z",
+      "published_label": "2026/12/29 19:00",
+      "summary": "1イケメンなのに… — (@negi20260208) カワサキNinja H2などのバイクに乗るYouTuberのMASAKIさんが27日、自身のYouTubeチャンネルやインスタグラムを更新し、バイクの単独事故により左脚を太ももから下で切断し、義足になったことを報告した。 細菌感染で一刻を争う...",
+      "tags": [
+        "事件・事故",
+        "話題",
+        "SNS・ネット",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【閲覧注意】「生き埋め」とかいう世界で最も恐ろしい処刑方法をご覧ください・・・（動画あり）",
+      "link": "https://www.po-kaki-to.com/guro/41748.html",
+      "source": "ポッカキット",
+      "published": "2026-12-29T10:19:00Z",
+      "published_label": "2026/12/29 19:19",
+      "summary": "アフリカの原住民が行った、ギャングや麻薬カルテルすら行わない処刑方法「生き埋め」 … 続きを読む → The post 【閲覧注意】「生き埋め」とかいう世界で最も恐ろしい処刑方法をご覧ください・・・（動画あり） first appeared on ポッカキット",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "2026年12月29日のヘッドラインニュース",
+      "link": "https://gigazine.net/news/20261229-headline/",
+      "source": "Gigazine",
+      "published": "2026-12-29T10:30:00Z",
+      "published_label": "2026/12/29 19:30",
+      "summary": "モンストアニメの新シリーズとして2027年冬から放送が始まる『メラ×デス 死神と僕の異常な恋』の第1話・第2話が2026年12月29日20時からYouTubeで先行配信されます。続きを読む...",
+      "tags": [
+        "SNS・ネット",
+        "アニメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【悲報】溝口勇児、スポンサー相手に「お前誰」と言ってしまう",
+      "link": "https://alfalfalfa.com/articles/11156533.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T10:30:46Z",
+      "published_label": "2026/12/29 19:30",
+      "summary": "1View post on imgur.com document.write('' + ''); 関連記事 【画像】溝口勇児さんの誕生日会の参加メンツが濃い 【速報】溝口勇児、疑問表明 溝口勇児がブチギレ...",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "「明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦」試食レビュー、紅ショウガ風マヨと白いからしマヨの紅白マヨビームと紅白あげ玉でW紅白仕様",
+      "link": "https://gigazine.net/news/20261229-myojo-ippei-kouhaku-mayo/",
+      "source": "Gigazine",
+      "published": "2026-12-29T11:00:00Z",
+      "published_label": "2026/12/29 20:00",
+      "summary": "明星食品のカップ焼そば「一平ちゃん夜店の焼そば」シリーズに年末向けの紅白仕様新商品『明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦』が2026年12月28日(月)から加わったので、さっそく買ってきて食べてみました。続きを読む...",
+      "tags": [
+        "読書",
+        "グルメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "リーアム・ニーソン、「96時間」の物語は「語り尽くした」",
+      "link": "https://eiga.com/news/20261229/13/",
+      "source": "映画.com",
+      "published": "2026-12-29T11:00:00Z",
+      "published_label": "2026/12/29 20:00",
+      "summary": "「96時間」シリーズで主演を務めたリーアム・ニーソンが第4作の構想はないと、米ザ・ダイレクトの取材で明かした。「96時間」（2008）の原題は「Taken」で、「さらわれた」という意味だ。その題...",
+      "tags": [
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "関西芸人が話題にする『せやねん！』、東京進出をテーマの特別番組を放送 ブラマヨ小杉「“雅さん”だけで笑ってしまう」",
+      "link": "https://www.lmaga.jp/news/2026/12/1134284/",
+      "source": "Lmaga.jp",
+      "published": "2026-12-29T11:00:00Z",
+      "published_label": "2026/12/29 20:00",
+      "summary": "数々の売れっ子芸人を輩出してきた関西ローカル番組『せやねん！』（MBS）。関西での知名度は抜群ながら、放送圏ではない地域では謎多き番組であり、関東芸人からネタにされることもしばしば…。そんな同番組が年末の12月30日、「 […] The post 関西芸人が話題にする『せやねん！』、東京進出をテーマの特別番組を放送 ブラマヨ小杉「“雅さん”だけで笑ってしま…",
+      "tags": [
+        "話題",
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「韓国が好き」39%、「韓国が嫌い」36%。ついに好きが多数派に",
+      "link": "https://alfalfalfa.com/articles/11156537.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-29T11:01:23Z",
+      "published_label": "2026/12/29 20:01",
+      "summary": "韓国「嫌い」66％だった日本…7年で「好き」が逆転 日本で韓国が好きだという人が嫌いだという人を初めて上回ったという調査結果が出た。7年前までは日本人の3人に2人が韓国に否定的な印象を持っていたが、今年は3人に1人の割合に減った。 日本経済新聞（日経）が28日に...",
+      "tags": [
+        "経済",
+        "国際"
       ],
       "importance": 3
     }
