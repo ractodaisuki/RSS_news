@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-29T00:01:31.777780Z",
-  "updated_label": "2026/12/29 09:01",
-  "count": 417,
+  "updated_at": "2026-12-29T06:02:16.672572Z",
+  "updated_label": "2026/12/29 15:02",
+  "count": 420,
   "items": [
     {
       "title": "[みんなのケータイ]他社スマホでも使えるリモートシャッターが欲しくて「Xiaomi Watch S5 46mm」を買った",
@@ -4470,7 +4470,7 @@
       "published_label": "2026/12/28 19:08",
       "summary": "部下から「お時間をください」と言われた。上司である僕の体と時間をおさえるのである。相当重要な話だ。退職か（穴埋め大変）。横領か（後処理大変）。告白か（性的に大変）。30年の会社員人生で、発生するトラブルはだいたい経験している。想定外はない。そのうえ、会社の命令でコンプライアンスやハラスメントをテー...",
       "tags": [
-        "生活・社会"
+        "SNS・ネット"
       ],
       "importance": 3
     },
@@ -4534,6 +4534,21 @@
         "アプリ"
       ],
       "importance": 3
+    },
+    {
+      "title": "脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog",
+      "link": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+      "source": "はてなブックマーク",
+      "published": "2026-12-28T10:29:56Z",
+      "published_label": "2026/12/28 19:29",
+      "summary": "こんにちは。技術推進本部のsohです。 昨今では、AIにソースコードを読ませて脆弱性を探す取り組みを行っている人が多いかと思います。候補を挙げさせるだけなら難しくありませんが、その候補が本当に攻撃できるものかを確認するには、手間がかかります。 そこでSTORESでは、この確認までを自動で行う脆弱性診断AIエージ...",
+      "tags": [
+        "医療・薬",
+        "セキュリティ",
+        "テクノロジー",
+        "プログラミング"
+      ],
+      "importance": 5
     },
     {
       "title": "日本の警察、終わる。「信号無視すると思ったから違反切符切るために加速して追突しちゃいました」",
@@ -4731,7 +4746,7 @@
       "importance": 2
     },
     {
-      "title": "AWS Ops Agent に GitHub を PAT で登録したら git だけ失敗した件",
+      "title": "AWS Ops Agent の GitHub 連携エラーは AWS 側の不具合だった ～修正済みなので登録し直せば使える～",
       "link": "https://qiita.com/_YukiOgawa/items/2aa1a71b62d465315521?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
       "published": "2026-12-28T11:17:48Z",
@@ -5262,6 +5277,7 @@
       "summary": "人類は、地球上で自分たちが最も賢い存在ではなくなるという事態を、かつて一度も経験したことがない。だから、そうした時代の到来にどう備えるかを考えるにあたって、歴史に先例を求めることは難しい。 AI革命はしばしば産業革命に匹敵すると言われる。しかし、産業革命の前も後も、何を発明するかを考え、法律を制定し...",
       "tags": [
         "テクノロジー",
+        "政治",
         "規制・法律",
         "生活・社会"
       ],
@@ -5381,6 +5397,19 @@
       "importance": 3
     },
     {
+      "title": "スイス救助隊の受け入れに難色 阪神大震災、被災地に「余分な手間」：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVDC254SVDCUTIL006M.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-28T14:41:53Z",
+      "published_label": "2026/12/28 23:41",
+      "summary": "1995年、阪神・淡路大震災が起きた。海外からの救援の第1陣として、1月19日にはスイス災害救助隊が来日した。しかし、この受け入れのために、かえって被災地に「余分な手間」をかけさせている――。そんな…",
+      "tags": [
+        "災害",
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
       "title": "米のキューバ攻撃に「国際法違反」相次ぐ 評価避けた高市首相 | 毎日新聞",
       "link": "https://mainichi.jp/articles/20261228/k00/00m/030/354000c",
       "source": "はてなブックマーク",
@@ -5390,6 +5419,18 @@
       "tags": [
         "国際",
         "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "What peer review missed",
+      "link": "https://audit.science/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-28T14:57:58Z",
+      "published_label": "2026/12/28 23:57",
+      "summary": "We use AI to recheck published studies. Compare images, trace repeated measurements and rerun the calculations yourself.",
+      "tags": [
+        "科学・研究"
       ],
       "importance": 3
     }
