@@ -1,51 +1,53 @@
 {
-  "generated_at": "2026-12-29T17:11:25.705313Z",
-  "generated_label": "2026/12/30 02:11",
+  "generated_at": "2026-12-29T23:23:36.100998Z",
+  "generated_label": "2026/12/30 08:23",
   "total_articles": 300,
   "tag_counts": {
     "アウトドア": 44,
     "車中泊": 43,
     "RVパーク": 40,
-    "話題": 32,
-    "SNS・ネット": 31,
-    "テクノロジー": 31,
-    "ゲーム": 30,
-    "エンタメ": 24,
-    "生活・社会": 24,
+    "SNS・ネット": 33,
+    "テクノロジー": 32,
+    "話題": 28,
+    "生活・社会": 26,
+    "エンタメ": 25,
+    "国際": 25,
+    "グルメ": 24,
     "Web更新": 23,
-    "ガジェット": 23,
-    "グルメ": 23,
-    "政治": 23,
-    "読書": 22,
-    "アニメ": 21,
-    "国際": 21,
+    "読書": 23,
+    "政治": 22,
+    "ガジェット": 20,
+    "ゲーム": 20,
+    "AI": 19,
     "リリース": 19,
+    "事件・事故": 19,
     "グラビア": 18,
     "メディア": 18,
-    "アプリ": 15,
+    "アニメ": 16,
     "キャンピングカー": 15,
-    "事件・事故": 15,
-    "経済": 14,
+    "アプリ": 14,
     "ポータブル電源": 13,
-    "AI": 12,
-    "旅行": 10,
-    "災害": 10,
+    "経済": 13,
+    "科学・研究": 12,
+    "スポーツ": 11,
+    "旅行": 11,
+    "セキュリティ": 9,
+    "災害": 9,
     "防災": 9,
     "防災・避難": 9,
-    "スポーツ": 8,
-    "科学・研究": 8,
+    "プログラミング": 7,
+    "ゲームハード": 5,
     "ビジネス": 5,
-    "ゲームハード": 4,
-    "セキュリティ": 4,
+    "医療・薬": 5,
+    "金融": 5,
+    "芸能": 4,
     "規制・法律": 4,
-    "プログラミング": 3,
-    "健康": 3,
-    "医療・薬": 3,
-    "芸能": 3,
+    "車中泊DIY": 4,
     "軽バン・ミニバン": 3,
-    "金融": 3,
+    "健康": 2,
     "新作ゲーム": 2,
-    "車中泊DIY": 2,
+    "Web開発": 1,
+    "その他": 1,
     "イベント": 1,
     "ゲームイベント": 1,
     "コミュニケーション": 1,
@@ -56,40 +58,40 @@
     "自動車": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 44,
-    "はてなブックマーク": 33,
-    "電ファミニコゲーマー": 26,
+    "alfalfalfa.com": 46,
+    "はてなブックマーク": 36,
     "Web監視": 23,
-    "Gizmodo Japan": 20,
-    "映画.com": 15,
+    "電ファミニコゲーマー": 20,
+    "Gizmodo Japan": 19,
+    "Qiita": 13,
+    "映画.com": 13,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "ライフハッカー・ジャパン": 11,
     "BE-PAL": 10,
     "Gigazine": 10,
-    "Togetter": 10,
+    "Lmaga.jp": 10,
     "ポッカキット": 10,
+    "AUTOMATON": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Impress Watch": 6,
-    "Lmaga.jp": 6,
-    "AUTOMATON": 5,
-    "Qiita": 5,
-    "デイリーポータルZ": 4,
-    "窓の杜": 4,
+    "ライフハッカー・ジャパン": 7,
+    "Togetter": 6,
+    "ケータイ Watch": 6,
+    "ITmedia NEWS": 4,
+    "PC Watch": 4,
     "WIRED Japan": 3,
-    "ケータイ Watch": 3,
-    "ITmedia NEWS": 2,
     "J-CASTトレンド": 2,
     "SOTOBIRA キャンピングカー": 2,
-    "オモコロ": 2,
+    "Impress Watch": 1,
     "NHK NEWS WEB": 1,
-    "PC Watch": 1
+    "オモコロ": 1,
+    "デイリーポータルZ": 1,
+    "窓の杜": 1
   },
   "importance_counts": {
     "1": 4,
-    "2": 82,
-    "3": 162,
+    "2": 76,
+    "3": 168,
     "4": 34,
     "5": 18
   },
@@ -151,8 +153,8 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-28": 1,
-    "2026-12-29": 226,
-    "2026-12-30": 8
+    "2026-12-29": 177,
+    "2026-12-30": 57
   },
   "top_tags": [
     {
@@ -168,169 +170,184 @@
       "count": 40
     },
     {
-      "tag": "話題",
-      "count": 32
-    },
-    {
       "tag": "SNS・ネット",
-      "count": 31
+      "count": 33
     },
     {
       "tag": "テクノロジー",
-      "count": 31
+      "count": 32
     },
     {
-      "tag": "ゲーム",
-      "count": 30
+      "tag": "話題",
+      "count": 28
+    },
+    {
+      "tag": "生活・社会",
+      "count": 26
     },
     {
       "tag": "エンタメ",
-      "count": 24
+      "count": 25
     }
   ],
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 44
+      "count": 46
     },
     {
       "source": "はてなブックマーク",
-      "count": 33
-    },
-    {
-      "source": "電ファミニコゲーマー",
-      "count": 26
+      "count": 36
     },
     {
       "source": "Web監視",
       "count": 23
     },
     {
-      "source": "Gizmodo Japan",
+      "source": "電ファミニコゲーマー",
       "count": 20
     },
     {
+      "source": "Gizmodo Japan",
+      "count": 19
+    },
+    {
+      "source": "Qiita",
+      "count": 13
+    },
+    {
       "source": "映画.com",
-      "count": 15
+      "count": 13
     },
     {
       "source": "SOTOBIRA RVパーク",
-      "count": 12
-    },
-    {
-      "source": "SOTOBIRA 車中泊",
       "count": 12
     }
   ],
   "recent_high_importance": [
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/29 23:54",
-      "importance": 4,
-      "tags": [
-        "AI",
-        "テクノロジー"
-      ]
-    },
-    {
-      "title": "【悲報】AIで長編鬼滅動画を作ってた外国人「大金突っ込んだのに権利者に消されちゃったよ～😭」",
-      "link": "https://alfalfalfa.com/articles/11156591.html",
+      "title": "生成AIに丸投げで年収2000万円の25歳経営者が話題",
+      "link": "https://alfalfalfa.com/articles/11156612.html",
       "source": "alfalfalfa.com",
-      "published_label": "2026/12/29 23:38",
+      "published_label": "2026/12/30 08:00",
       "importance": 4,
       "tags": [
         "AI",
-        "アニメ"
-      ]
-    },
-    {
-      "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-      "link": "https://gigazine.net/news/20261229-openbot/",
-      "source": "Gigazine",
-      "published_label": "2026/12/29 23:00",
-      "importance": 5,
-      "tags": [
-        "グラビア",
-        "AI",
+        "話題",
         "テクノロジー",
-        "読書"
+        "生活・社会"
       ]
     },
     {
-      "title": "障害者支援従事者「早く我が子に死んで欲しいと号泣する70代の親は結構多い。無理矢理生かしていることは、果たして彼らの人権の尊重しているのか？」【HotTweets】",
-      "link": "https://alfalfalfa.com/articles/11156532.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/29 22:59",
+      "title": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
+      "link": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
+      "source": "Gigazine",
+      "published_label": "2026/12/30 08:00",
       "importance": 5,
       "tags": [
-        "SNS・ネット",
-        "話題"
+        "事件・事故",
+        "科学・研究",
+        "AI"
       ]
     },
     {
-      "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
-      "link": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
-      "source": "Gigazine",
-      "published_label": "2026/12/29 22:00",
+      "title": "ロシア、2027年1月からの増税ラッシュに国民悲鳴",
+      "link": "https://alfalfalfa.com/articles/11156694.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/30 07:30",
       "importance": 4,
       "tags": [
-        "科学・研究"
-      ]
-    },
-    {
-      "title": "麻生コンクリートの不正生コン マンション40件で法規制部位に使用：朝日新聞",
-      "link": "https://www.asahi.com/articles/ASVDY335VVDYTIPE009M.html",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/29 21:21",
-      "importance": 5,
-      "tags": [
+        "国際",
+        "金融",
+        "政治",
         "規制・法律"
       ]
     },
     {
-      "title": "『アークナイツ：エンドフィールド』周年祭&2.0予告特別番組が配信。新オペレーター「ワルファリン」「ナンチー」に、新エリア「白亜原」「ロドス・アイランド」の情報が公開",
-      "link": "https://news.denfaminicogamer.jp/news/261229x",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/29 20:34",
+      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "source": "ITmedia NEWS",
+      "published_label": "2026/12/30 07:29",
       "importance": 5,
       "tags": [
-        "国際",
-        "SNS・ネット"
+        "セキュリティ",
+        "AI",
+        "グラビア",
+        "アプリ"
       ]
     },
     {
-      "title": "【無料】傘でチャンバラするゲーム『雨天決行』がブラウザ上で無料公開。スマホでのプレイにも対応",
-      "link": "https://news.denfaminicogamer.jp/news/261229w",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/29 20:30",
+      "title": "【悲報】女さん「身体のパーソナルな部分に触れられているような、なんだか落ち着かない気持ち。」 →歯科衛生士に不快感",
+      "link": "https://alfalfalfa.com/articles/10965805.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/30 07:00",
       "importance": 4,
       "tags": [
-        "ゲーム",
-        "ガジェット"
+        "医療・薬"
       ]
     },
     {
-      "title": "「明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦」試食レビュー、紅ショウガ風マヨと白いからしマヨの紅白マヨビームと紅白あげ玉でW紅白仕様",
-      "link": "https://gigazine.net/news/20261229-myojo-ippei-kouhaku-mayo/",
+      "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
+      "link": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
       "source": "Gigazine",
-      "published_label": "2026/12/29 20:00",
-      "importance": 4,
+      "published_label": "2026/12/30 07:00",
+      "importance": 5,
       "tags": [
+        "AI",
         "読書",
-        "グルメ"
+        "グルメ",
+        "科学・研究"
       ]
     },
     {
-      "title": "2026年12月29日のヘッドラインニュース",
-      "link": "https://gigazine.net/news/20261229-headline/",
-      "source": "Gigazine",
-      "published_label": "2026/12/29 19:30",
+      "title": "チャットボットに「わたし」と言わせてはいけない",
+      "link": "https://wired.jp/article/sz-maybe-chatbots-shouldnt-get-to-say-i-or-me/",
+      "source": "WIRED Japan",
+      "published_label": "2026/12/30 07:00",
       "importance": 4,
       "tags": [
-        "SNS・ネット",
-        "アニメ"
+        "科学・研究",
+        "AI",
+        "生活・社会",
+        "読書"
+      ]
+    },
+    {
+      "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入 核開発の外貨稼ぎか - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/30 02:55",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "経済",
+        "AI"
+      ]
+    },
+    {
+      "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/30 01:55",
+      "importance": 4,
+      "tags": [
+        "セキュリティ",
+        "経済",
+        "事件・事故",
+        "AI"
+      ]
+    },
+    {
+      "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/30 01:45",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "AI",
+        "グラビア",
+        "セキュリティ"
       ]
     }
   ],
@@ -79632,6 +79649,206 @@
         "サーバー",
         "棚卸し",
         "WordPress"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1131300/": {
+      "category": "旅行",
+      "importance": 2,
+      "keywords": [
+        "初詣",
+        "京都",
+        "嵐山",
+        "虚空蔵法輪寺"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156345.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "中2女子",
+        "同級生",
+        "トラブル",
+        "傷害事件",
+        "SNS・ネット"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156346.html": {
+      "category": "スポーツ",
+      "importance": 2,
+      "keywords": [
+        "台湾チア",
+        "日本チア",
+        "球界関係者",
+        "骨格"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156424.html": {
+      "category": "SNS・ネット",
+      "importance": 1,
+      "keywords": [
+        "ギャル",
+        "水没",
+        "画像",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156357.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "ハイブラ織田",
+        "ジャケット",
+        "ネット話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156427.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "鷲見玲奈",
+        "SASUKE",
+        "タレント"
+      ]
+    },
+    "https://gigazine.net/news/20261230-ai-predict-risk-of-death/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "AI",
+        "機械学習",
+        "死亡リスク",
+        "医療",
+        "研究"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/30/2000004477/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "Google",
+        "サイバー攻撃",
+        "Gemini 4",
+        "情報流出",
+        "AI"
+      ]
+    },
+    "https://gigazine.net/news/20261230-anthropic-crypto-dump/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Lean 4",
+        "暗号学",
+        "形式証明"
+      ]
+    },
+    "https://qiita.com/Suisei498/items/28af2886aa0310d3645f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Claude Code",
+        "Codex CLI",
+        "ChatGPT",
+        "AI",
+        "プログラミング"
+      ]
+    },
+    "https://qiita.com/kanautech/items/5b367dc1972a4fc8cfbd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Claude Code",
+        "hook",
+        "デプロイ",
+        "プログラミング"
+      ]
+    },
+    "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "Google",
+        "ジェミニ",
+        "サイバー攻撃",
+        "情報流出",
+        "FBI"
+      ]
+    },
+    "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "NTTPC",
+        "不正アクセス",
+        "情報流出",
+        "クラウド",
+        "セキュリティ"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/20261229-487759/": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "Nintendo Switch",
+        "デュアルオーブコレクション",
+        "日本一ソフトウェア",
+        "メビウス",
+        "新作ゲーム"
+      ]
+    },
+    "https://qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIエージェント",
+        "ChatGPT",
+        "年末総括",
+        "テクノロジー"
+      ]
+    },
+    "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "グーグル",
+        "Gemini",
+        "セキュリティ",
+        "不正侵入",
+        "脆弱性"
+      ]
+    },
+    "https://wired.jp/article/sz-maybe-chatbots-shouldnt-get-to-say-i-or-me/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "チャットボット",
+        "人工知能",
+        "MIT",
+        "シェリー・タークル",
+        "社会科学"
+      ]
+    },
+    "https://qiita.com/moyomoyomoyo/items/b69d29207b13c49df013?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "プログラミング",
+        "Devin",
+        "開発手法",
+        "Qiita"
+      ]
+    },
+    "https://shonenjumpplus.com/episode/14369603304938009748": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "マリッジトキシン",
+        "少年ジャンプ＋",
+        "静脈",
+        "依田瑞稀",
+        "アニメ化"
       ]
     }
   },

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T17:11:25.634547Z",
-  "updated_label": "2026/12/30 02:11",
-  "count": 325,
+  "updated_at": "2026-12-29T23:23:31.679427Z",
+  "updated_label": "2026/12/30 08:23",
+  "count": 349,
   "items": [
     {
       "title": "[法林岳之の「週刊モバイルCATCH UP」]povo2.0のノウハウを活かしたベトナムのモバイルブランド「dayup」を試してみた",
@@ -1767,6 +1767,21 @@
       "importance": 4
     },
     {
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-29T02:54:02Z",
+      "published_label": "2026/12/29 11:54",
+      "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
+      "tags": [
+        "AI",
+        "アプリ",
+        "テクノロジー",
+        "SNS・ネット"
+      ],
+      "importance": 5
+    },
+    {
       "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
       "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
       "source": "ITmedia NEWS",
@@ -1988,17 +2003,14 @@
       "importance": 3
     },
     {
-      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-29T03:07:07Z",
-      "published_label": "2026/12/29 12:07",
-      "summary": "米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。同社は公式...",
+      "title": "Claude Codeのhookでデプロイを「許可・確認・停止」に分ける。hookが無いと素通りする失敗も試した",
+      "link": "https://qiita.com/kanautech/items/5b367dc1972a4fc8cfbd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T03:16:30Z",
+      "published_label": "2026/12/29 12:16",
+      "summary": "この記事で作るもの Claude Codeが ./deploy.sh を実行しようとしたとき、環境ごとに扱いを変えるhookを作ります。 環境 扱い dev 許可する staging 人に確認する production 止めて、依頼の方法を伝える ...",
       "tags": [
-        "アプリ",
-        "AI",
-        "テクノロジー",
-        "SNS・ネット"
+        "AI"
       ],
       "importance": 4
     },
@@ -2077,6 +2089,18 @@
         "SNS・ネット"
       ],
       "importance": 2
+    },
+    {
+      "title": "【TypeScript】「型 'number' の式でインデックスを付けることができない」エラーの原因と解決法",
+      "link": "https://qiita.com/nagi-0106/items/fb3e0b1a00cdf2e976e2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T03:40:22Z",
+      "published_label": "2026/12/29 12:40",
+      "summary": "はじめに TypeScriptのコードの記載時に初見の型エラーが出て対処に手間取ったため、備忘として記事に残します。 ※今回の対象であるlength以外の型定義、その他の変数定義は省略しています。 エラーが発生したコード RadioToggles.tsx interf...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
     },
     {
       "title": "【悲報】浜辺美波(25)さん、カリカリ【Pickup28063949】",
@@ -2448,6 +2472,19 @@
       "importance": 2
     },
     {
+      "title": "事実台帳と原稿のひも付けをPythonで検査する。仕込んだ誤り14件のうち、6件は素通りした",
+      "link": "https://qiita.com/tanabata-kitajima/items/2956c242af55169dafe4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T05:39:18Z",
+      "published_label": "2026/12/29 14:39",
+      "summary": "TL;DR 記事に書く事実を表（事実台帳）に登録し、本文の段落に の形で台帳のIDを残しています。このひも付けが壊れていないかを検査するPythonを書きました。標準ライブラリだけ、175行です 本物の台帳59行と原稿5本に当てると、誤りは...",
+      "tags": [
+        "プログラミング",
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
       "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
       "link": "https://gigazine.net/news/20261229-codex-iphone-app/",
       "source": "Gigazine",
@@ -2573,6 +2610,19 @@
       "tags": [
         "国際",
         "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "スペック表だけではわからない、オーディオインターフェイス選びの新常識",
+      "link": "https://www.dtmstation.com/archives/82957.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T06:00:43Z",
+      "published_label": "2026/12/29 15:00",
+      "summary": "DTMを始めるとき、最初に手に入れる機材の代表がオーディオインターフェイスです。ただ、いざ選ぼうとすると、1万円台のエントリー機から10万円を超えるプロ向け機まで、さまざまな製品が並んでいて、何を基準に選べばいいのか迷ってしまう人も多いと思います。スペック表には「32bit/192kHz」「ダイナミックレンジ119dB...",
+      "tags": [
+        "スポーツ",
+        "エンタメ"
       ],
       "importance": 3
     },
@@ -2865,6 +2915,18 @@
       "importance": 2
     },
     {
+      "title": "【制約と誓約】強い制約を課してHaskellが得た「遅延評価」の正体とは？ 〜遅延評価の光と闇に迫る〜",
+      "link": "https://qiita.com/sigma_devsecops/items/533a27b13e9d7f2c0887?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T07:14:13Z",
+      "published_label": "2026/12/29 16:14",
+      "summary": "はじめに この記事はリスタート Haskellの3日目の記事である。 この記事は、Haskellの遅延評価の話だ。 過去にHaskellの遅延評価に関するテクニック的な記事はいくつか書いてきたのでそれらを踏まえつつ、本記事ではHaskellの遅延評価の仕組みを中心に...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
       "title": "「猫をホットタオルで拭いたら、大喜びでくるくる回ってそのあとは一目置かれるようになった」毛づくろいしてもらう感覚が気持ちいいらしい",
       "link": "https://togetter.com/li/2791476",
       "source": "はてなブックマーク",
@@ -2913,6 +2975,30 @@
       "tags": [
         "話題",
         "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Claude Code から Codex CLI を呼んで、ChatGPT を2人目の目にした — 深く考えさせるほど誤検出が増えた",
+      "link": "https://qiita.com/Suisei498/items/28af2886aa0310d3645f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T07:32:29Z",
+      "published_label": "2026/12/29 16:32",
+      "summary": "この記事は Zenn と note にも同じ内容を載せています。Zenn: https://zenn.dev/suisei498/articles/5512b731c96c35 ／ note: https://note.com/suisei498/n/n5e1d9720a...",
+      "tags": [
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "24時間止まらないハーネスの始まりは2行の手順書｜おーたに",
+      "link": "https://note.com/lirispp/n/n3459cb7298d4",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T07:37:02Z",
+      "published_label": "2026/12/29 16:37",
+      "summary": "始まりのときJotteoの開発を始めて３ヶ月ぐらいになります。開発環境はこの３ヶ月で、何もないところから24時間動き続けるハーネスに成長しました。成果物だけを見ると全てが揃っていたように見えますが、０から少しずつ、ただし急速に変化してきました。ハーネスは常に反省と改善のフィードバックループに依存します。...",
+      "tags": [
+        "テクノロジー"
       ],
       "importance": 3
     },
@@ -3074,6 +3160,19 @@
       "importance": 4
     },
     {
+      "title": "『VRChat』Steam版で過去最高同接「約9万人」を記録。オンラインライブに年越しイベント、“話題作”と共鳴する仮想世界",
+      "link": "https://automaton-media.com/articles/newsjp/20261229-487733/",
+      "source": "AUTOMATON",
+      "published": "2026-12-29T08:08:21Z",
+      "published_label": "2026/12/29 17:08",
+      "summary": "12月26日、『VRChat』Steam版の同時接続プレイヤー数が過去最高となる約9万人を記録した。",
+      "tags": [
+        "話題",
+        "エンタメ"
+      ],
+      "importance": 2
+    },
+    {
       "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
       "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
       "source": "ITmedia NEWS",
@@ -3109,6 +3208,18 @@
       "tags": [
         "国際",
         "政治"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "TypeScriptでClassにstaticメソッドを生やそうとすると「宣言が必要です」エラー",
+      "link": "https://qiita.com/J-T_ky2g/items/caecc75867aa2466d8d6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T08:37:10Z",
+      "published_label": "2026/12/29 17:37",
+      "summary": "はじめに TypeScriptでClassを書いていた途中 問題 画像のようにエラーになりstaticメソッドが生やせない 解決 カンマを書くところでセミコロンを書いていたので修正 export class Skill { constructor( ...",
+      "tags": [
+        "プログラミング"
       ],
       "importance": 3
     },
@@ -3149,6 +3260,20 @@
         "医療・薬"
       ],
       "importance": 4
+    },
+    {
+      "title": "【npm】個人的によく使うnpmコマンドの意味を理解する",
+      "link": "https://qiita.com/ryu0947/items/30ee47a89346e3f3f5f9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T08:46:34Z",
+      "published_label": "2026/12/29 17:46",
+      "summary": "はじめに いつもコピペで済ませているnpmコマンドですが、意味をちゃんと理解せずに使っているので、個人的によく使うコマンドの意味をまとめます。 パッケージのインストール npm install npm installはNode.jsの環境で必要なパッケージ（ライブラリ...",
+      "tags": [
+        "プログラミング",
+        "Web開発",
+        "エンタメ"
+      ],
+      "importance": 3
     },
     {
       "title": "「日本人にとって不可能なチャレンジ：女性や子どもを性的に描かずに漫画を作ること」スペイン人の指摘に反論続々→「世界はまだ、ちいかわを知らない」「孤独のグルメ」",
@@ -3306,6 +3431,19 @@
       "importance": 3
     },
     {
+      "title": "AIに任せたら逆に開発が苦しくなったので、伴走してもらうことにした",
+      "link": "https://qiita.com/moyomoyomoyo/items/b69d29207b13c49df013?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T09:06:39Z",
+      "published_label": "2026/12/29 18:06",
+      "summary": "この記事は私個人の経験と見解に基づくものです。所属企業・部門の見解を代表するものではありません。 Devinに任せて作ったPRのマージが長引く 私は開発作業をDevin Sessionに何でもかんでも任せていました。Devin Sessionは、依頼した作業をクラ...",
+      "tags": [
+        "テクノロジー",
+        "スポーツ"
+      ],
+      "importance": 3
+    },
+    {
       "title": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む | NHKニュース",
       "link": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
       "source": "はてなブックマーク",
@@ -3374,6 +3512,18 @@
         "国際"
       ],
       "importance": 5
+    },
+    {
+      "title": "美味しかった菓子まとめ 2026｜カノコ",
+      "link": "https://note.com/kanokosuki/n/necf5551f118a",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T09:48:00Z",
+      "published_label": "2026/12/29 18:48",
+      "summary": "今年はますます菓子に金と時間を費やした一年になった。年初には、今年は和菓子の年にするぞと決めていたが、果たして。 ごはんだけのまとめは下記より 和菓子今年食べた和菓子としてまず思い出すのはいったつみとら堂の椰子の白わらび餅。やわやわふわふわなお餅に、ココナッツパウダー。食感はギモーブっぽさがあり、...",
+      "tags": [
+        "グルメ"
+      ],
+      "importance": 3
     },
     {
       "title": "アニメ『PUI PUI モルカー』シリーズ2作品の期間限定一挙配信がYouTubeにて12月30日0時よりスタート！2027年1月10日放送の特別エピソードに向けた復習にピッタリ",
@@ -3842,18 +3992,6 @@
       "importance": 2
     },
     {
-      "title": "「最強に狂ってるペンギンがいた」他のペンギンとの落差がスゴすぎるガチ狂乱のペンギンがいて可愛い…ピングーの世界観だ",
-      "link": "https://togetter.com/li/2791650",
-      "source": "Togetter",
-      "published": "2026-12-29T11:55:24Z",
-      "published_label": "2026/12/29 20:55",
-      "summary": "「最強に狂ってるペンギンがいた」他のペンギンとの落差がスゴすぎるガチ狂乱のペンギンがいて可愛い…ピングーの世界観だ",
-      "tags": [
-        "SNS・ネット"
-      ],
-      "importance": 2
-    },
-    {
       "title": "【公開処刑】美人ユーチューバーさん、何かがおかしいと指摘される……【Pickup29124346】",
       "link": "https://alfalfalfa.com/articles/11156429.html",
       "source": "alfalfalfa.com",
@@ -3881,6 +4019,21 @@
       "importance": 3
     },
     {
+      "title": "NTT系、クラウドに不正アクセス 731契約分の顧客情報流出か - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T12:02:50Z",
+      "published_label": "2026/12/29 21:02",
+      "summary": "NTT傘下のNTTPCコミュニケーションズ（東京・港）は29日、仮想専用サーバー（VPS）サービスが第三者による不正アクセスを受け、731契約分の顧客情報が流出した可能性があると発表した。28日にサービスを緊急停止した。28日午前2時5分にサービスの管理システムが不正アクセスを受けた。流出した可能性があるのはメールア...",
+      "tags": [
+        "セキュリティ",
+        "経済",
+        "テクノロジー",
+        "アプリ"
+      ],
+      "importance": 4
+    },
+    {
       "title": "3等陸尉の死は殉職に等しい 事件捜査・論評では名誉に対する配慮を 疾風勁草（41） 弁護士・高井康行",
       "link": "https://www.sankei.com/article/20261228-XJN4HGUIPZKTHLIONZ2IUCD5RE/",
       "source": "はてなブックマーク",
@@ -3889,7 +4042,22 @@
       "summary": "亡くなった3等陸尉が暴行されたとされる現場周辺に供えられた花＝12月18日、長野県松本市（石毛紀行撮影）現役の陸上自衛隊３等陸尉が部外者主催の「訓練」に参加した後、亡くなった。この件で「訓練」側の元自衛官１人および現役自衛官４人が傷害容疑で逮捕されているが、罪名が傷害致死でないことに疑問を呈する向きも...",
       "tags": [
         "事件・事故",
+        "政治",
         "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「日本に説教せず見習うべき」植松死刑囚らの死刑執行に抗議した英国大使館、Xの翻訳機能で“本国のイギリス人”から袋叩きに",
+      "link": "https://www.iza.ne.jp/article/20261229-TECB5Q7RUBCA3KBOCM5PC4VOHE/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T12:12:44Z",
+      "published_label": "2026/12/29 21:12",
+      "summary": "日本で凶悪犯の死刑が執行され、欧州の大使館や国際人権団体が「遺憾」「反対」のいわゆる“お気持ちを表明”をし、それに日本のネットユーザーが「内政干渉だ」とブチギレる――。これまで幾度となく繰り返されてきたこの“お決まりの様式美”に、思わぬ異変が起きている。 2026年12月28日、法務省は確定死刑囚2人の刑を執行...",
+      "tags": [
+        "国際",
+        "事件・事故",
+        "生活・社会"
       ],
       "importance": 3
     },
@@ -3937,9 +4105,47 @@
       "published_label": "2026/12/29 21:21",
       "summary": "福岡県の企業群、麻生グループの麻生コンクリート工業（福岡県粕屋町）がJIS（日本産業規格）の基準に適合しない生コンクリートを不正に製造・出荷していた問題で、建築基準法の規制対象となる部位（柱や梁（は…",
       "tags": [
-        "規制・法律"
+        "規制・法律",
+        "政治"
       ],
       "importance": 5
+    },
+    {
+      "title": "新たなSteam放置RPG『TBC: Task Bar Chronicle』発表、来年1月12日配信へ。『タスクバーヒーロー』開発元の初パブリッシング作品",
+      "link": "https://automaton-media.com/articles/newsjp/20261229-487750/",
+      "source": "AUTOMATON",
+      "published": "2026-12-29T12:22:05Z",
+      "published_label": "2026/12/29 21:22",
+      "summary": "Nugem Studioは12月29日、Newcore Gamesが手がける放置型RPG『TBC: Task Bar Chronicle』を発表した。",
+      "tags": [
+        "テクノロジー",
+        "SNS・ネット"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "録音さえあれば、文字起こしと概要はAIエージェントに任せられる。だからM5Stackに録音ボタンを付けた",
+      "link": "https://qiita.com/jksoft/items/c021341235336c5d8aec?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T12:30:08Z",
+      "published_label": "2026/12/29 21:30",
+      "summary": "この記事は積んでたM5Stackを反重力で浮かせる Advent Calendar 2026の番外編です。 25日目では、空いていたCoreS3で5秒の録音を試しました。今回はその続きで、長めの録音をSDカードに残してPCに移すところまでをCoreS3で試してから、デスク...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "2025年は1本だったQiitaの記事が、2026年は42本になった。AIをアドバイザーにして書いた1年を振り返る",
+      "link": "https://qiita.com/jksoft/items/511fe769f39e963f9288?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T12:54:52Z",
+      "published_label": "2026/12/29 21:54",
+      "summary": "Qiitaの2026年の振り返りレポートが出ていたので、今年を振り返ってみます。 2025年に書いた記事は1本だけでしたが、2026年は42本になりました。 一番言いたいのは、AIを使うことで、作りたいものがより短時間でできるようになった、ということです。アプリもデバイスも...",
+      "tags": [
+        "アプリ"
+      ],
+      "importance": 3
     },
     {
       "title": "リベラル衰退の背景を探る【東浩紀】【谷口功一】",
@@ -4005,6 +4211,32 @@
       "importance": 3
     },
     {
+      "title": "小学校の卒業文集に「一流コンピューター会社に入る」と書いた私が、Databricks で働いている",
+      "link": "https://qiita.com/taka_yayoi/items/8233e297bc68f77c8947?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T13:02:34Z",
+      "published_label": "2026/12/29 22:02",
+      "summary": "はじめに 小学校の卒業文集に書いた作文を、40年ほど経ってから読み返しました。題は「将来の希望」です。 書いてあるのは、コンピューターの仕事に就くまでの計画です。今の自分の仕事と比べてみると、そのとおりになったところと、外れたところがありました。技術の記事ではありません...",
+      "tags": [
+        "生活・社会",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Nintendo Switch『デュアルオーブコレクション』正式発表、来年3月18日発売へ。「日本一ソフトウェア」が黎明期に手がけたRPG2作、令和に甦る",
+      "link": "https://automaton-media.com/articles/newsjp/20261229-487759/",
+      "source": "AUTOMATON",
+      "published": "2026-12-29T13:12:06Z",
+      "published_label": "2026/12/29 22:12",
+      "summary": "メビウスは12月29日、『デュアルオーブコレクション』を2027年3月18日にNintendo Switch向けに発売すると正式に発表した。",
+      "tags": [
+        "ゲームハード",
+        "テクノロジー"
+      ],
+      "importance": 4
+    },
+    {
       "title": "【エロ注意】日本人美女「ゆな」さん、海外で人生終わるレベルのセ○クス動画を晒されてしまう・・・",
       "link": "https://www.po-kaki-to.com/archives/41751.html",
       "source": "ポッカキット",
@@ -4015,18 +4247,6 @@
         "グラビア"
       ],
       "importance": 3
-    },
-    {
-      "title": "本屋「本をクレジットカードで買われると手数料分、本屋が泣きます」に反応様々…「これからは現金で買います」「本屋に限った話じゃない」",
-      "link": "https://togetter.com/li/2791684",
-      "source": "Togetter",
-      "published": "2026-12-29T13:22:46Z",
-      "published_label": "2026/12/29 22:22",
-      "summary": "本屋「本をクレジットカードで買われると手数料分、本屋が泣きます」に反応様々…「これからは現金で買います」「本屋に限った話じゃない」",
-      "tags": [
-        "SNS・ネット"
-      ],
-      "importance": 2
     },
     {
       "title": "【悲報】日本の民主主義、外国人のあいだでめちゃくちゃバカにされてしまうwwwwwwwwwwwwwwwwwwww",
@@ -4043,6 +4263,19 @@
       "importance": 3
     },
     {
+      "title": "本屋「本をクレジットカードで買われると手数料分、本屋が泣きます」に反応様々…「これからは現金で買います」「本屋に限った話じゃない」",
+      "link": "https://togetter.com/li/2791684",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T13:40:43Z",
+      "published_label": "2026/12/29 22:40",
+      "summary": "今井書店 本店 @books_imai2 店主:高村志保 『絵本をあなたに贈る』河出書房新社 『絵本のなかへ帰る』完全版 夏葉社 4月25日にリニューアルオープン✨ 駅ビルベルビアに引っ越します！ バタバタしますが変わらぬご贔屓を。 プロフ背景は、きくちちきさんのまつげちゃん books-imai2@yellow.plala.or.jp",
+      "tags": [
+        "生活・社会",
+        "読書"
+      ],
+      "importance": 3
+    },
+    {
       "title": "忘年会の帰りは代行に頼んで助手席でウトウトしてたら嫌な音が聞こえてきた、しかし運転手が何も言わないので勘違いかと思ったら傷があった話…その後、きちんと話し合いへ",
       "link": "https://togetter.com/li/2791697",
       "source": "Togetter",
@@ -4051,6 +4284,19 @@
       "summary": "忘年会の帰りは代行に頼んで助手席でウトウトしてたら嫌な音が聞こえてきた、しかし運転手が何も言わないので勘違いかと思ったら傷があった話…その後、きちんと話し合いへ",
       "tags": [
         "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "東国原氏「3期12年めざす」 外国人の支援と監視、要員検討も言及：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVDY36MZVDYTIPE006M.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T13:44:45Z",
+      "published_label": "2026/12/29 22:44",
+      "summary": "宮崎県知事選に当選した東国原英夫氏（69）は29日、宮崎市で記者会見を開いた。3期12年務めることをめざすとし、選挙で示した「10年間で県内総生産を倍増する」といった政策の実現に向けた考えなどを語っ…",
+      "tags": [
+        "政治",
+        "生活・社会"
       ],
       "importance": 3
     },
@@ -4077,6 +4323,20 @@
         "SNS・ネット"
       ],
       "importance": 2
+    },
+    {
+      "title": "小学館 不正アクセスで約228万人分の個人情報漏えいか | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T13:53:59Z",
+      "published_label": "2026/12/29 22:53",
+      "summary": "小学館は、自社で運営する「小学館ID」などのシステムが不正アクセスを受け、顧客のメールアドレスや氏名などおよそ228万人分の個人情報が漏えいした可能性があると発表しました。 会社によりますと、漏え…",
+      "tags": [
+        "セキュリティ",
+        "テクノロジー",
+        "読書"
+      ],
+      "importance": 4
     },
     {
       "title": "障害者支援従事者「早く我が子に死んで欲しいと号泣する70代の親は結構多い。無理矢理生かしていることは、果たして彼らの人権の尊重しているのか？」【HotTweets】",
@@ -4132,6 +4392,30 @@
       "importance": 2
     },
     {
+      "title": "中国人に「なんで日本人って会社の人と桜の木の下でお酒を飲むのですか？」と聞かれたので、「桃だと上司と同じ日に死ななきゃいけなくなるから」と答えたら納得してくれた",
+      "link": "https://togetter.com/li/2791711",
+      "source": "Togetter",
+      "published": "2026-12-29T14:08:50Z",
+      "published_label": "2026/12/29 23:08",
+      "summary": "中国人に「なんで日本人って会社の人と桜の木の下でお酒を飲むのですか？」と聞かれたので、「桃だと上司と同じ日に死ななきゃいけなくなるから」と答えたら納得してくれた",
+      "tags": [
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「最強に狂ってるペンギンがいた」他のペンギンとの落差がスゴすぎるガチ狂乱のペンギンがいて可愛い…ピングーの世界観だ",
+      "link": "https://togetter.com/li/2791650",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T14:15:33Z",
+      "published_label": "2026/12/29 23:15",
+      "summary": "Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて...",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
       "title": "【約176時間】『FF14』のサントラ11作品がYouTubeで配信。明日12月30日正午から年をまたいで1月6日20時ごろまで",
       "link": "https://news.denfaminicogamer.jp/news/261229y",
       "source": "電ファミニコゲーマー",
@@ -4144,12 +4428,25 @@
       "importance": 2
     },
     {
+      "title": "『アークナイツ：エンドフィールド』Ver.2.0は1周年にふさわしい“特盛”。新オペレーター「ワルファリン」「ナンチー」登場、戦艦ロドスで行く白亜原の旅では「3つの新エリア」へ。予告特別番組まとめ",
+      "link": "https://automaton-media.com/articles/newsjp/20261229-487776/",
+      "source": "AUTOMATON",
+      "published": "2026-12-29T14:18:07Z",
+      "published_label": "2026/12/29 23:18",
+      "summary": "HypergryphおよびGRYPHLINEは12月29日、運営中の『アークナイツ：エンドフィールド』に向けたバージョン2.0「蒼白の終焉」の詳細を発表した。",
+      "tags": [
+        "ゲームハード",
+        "アプリ"
+      ],
+      "importance": 2
+    },
+    {
       "title": "美味しいラーメン屋を教えてほしいと言われたので行きつけを紹介したら、ありえないヤバ接客をされて旦那が怒鳴り散らしたから「あんたのせい」と言いがかりをつけられた話",
       "link": "https://togetter.com/li/2791713",
-      "source": "Togetter",
-      "published": "2026-12-29T14:17:05Z",
-      "published_label": "2026/12/29 23:17",
-      "summary": "美味しいラーメン屋を教えてほしいと言われたので行きつけを紹介したら、ありえないヤバ接客をされて旦那が怒鳴り散らしたから「あんたのせい」と言いがかりをつけられた話",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T14:37:23Z",
+      "published_label": "2026/12/29 23:37",
+      "summary": "えりば✌️🌹 @eriba_konkatsu 職場の58のおばさんから私へクレーム。 前に美味しいラーメン屋を教えて欲しいと言われたので、行きつけを教えたら、早速旦那と行ったとの事。 でも旦那さんの頼んだラーメンが隣の人に運ばれて、その人が割り箸をイン。店員が間違いに気づき、割り箸刺さったまま旦那さんへ運ばれ直した。ブ...",
       "tags": [
         "グルメ"
       ],
@@ -4169,6 +4466,20 @@
       "importance": 4
     },
     {
+      "title": "住宅侵入に酒気帯びで米兵による事件相次ぐ | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98977",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T14:41:48Z",
+      "published_label": "2026/12/29 23:41",
+      "summary": "ことし、沖縄ではアメリカ軍による事件や不祥事が相次ぎました。 今月25日の夜遅くも金武町で、アメリカ海兵隊の20歳の兵士が正当な理由がないのに住宅に侵入した疑いで警察に逮捕されました。 警察によります…",
+      "tags": [
+        "事件・事故",
+        "生活・社会",
+        "国際"
+      ],
+      "importance": 3
+    },
+    {
       "title": "Unauthorized exfiltration from a testing environment",
       "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "はてなブックマーク",
@@ -4184,9 +4495,9 @@
     {
       "title": "鳥貴族で「1人です」と言ったら厳しそうな顔をされてから通されたが中はガラガラでなぜ葛藤されたのかわからなかった話…飲食経験者なら思いつく理由いろいろ",
       "link": "https://togetter.com/li/2791737",
-      "source": "Togetter",
-      "published": "2026-12-29T14:54:32Z",
-      "published_label": "2026/12/29 23:54",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T14:59:28Z",
+      "published_label": "2026/12/29 23:59",
       "summary": "鳥貴族で「1人です」と言ったら厳しそうな顔をされてから通されたが中はガラガラでなぜ葛藤されたのかわからなかった話…飲食経験者なら思いつく理由いろいろ",
       "tags": [
         "グルメ"
