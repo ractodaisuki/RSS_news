@@ -3,11 +3,11 @@
   "part": 4,
   "file": "part-04.json",
   "sealed": false,
-  "count": 71,
+  "count": 73,
   "first_published": "2026-12-29T11:08:53Z",
-  "last_published": "2026-12-29T14:38:20Z",
-  "updated_at": "2026-12-30T05:56:28.124883Z",
-  "updated_label": "2026/12/30 14:56",
+  "last_published": "2026-12-29T14:34:53Z",
+  "updated_at": "2026-12-30T14:06:01.545141Z",
+  "updated_label": "2026/12/30 23:06",
   "items": [
     {
       "title": "「あの、私よくわからないままここ来ちゃって…私たちっていつになったらここから出られるんでしょうか」コロナ禍でホテル療養中に出会った女性のセリフがデスゲームすぎた",
@@ -917,6 +917,31 @@
         "災害"
       ],
       "importance": 3
+    },
+    {
+      "title": "AWSで環境を作った ～API構築とRedisによるアクセス制限～",
+      "link": "https://qiita.com/o68606007/items/7ca731e3d5694ffa9f87?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T12:48:29Z",
+      "published_label": "2026/12/29 21:48",
+      "summary": "はじめに AWSの環境を作り、遊んでいたのでそのさいに学んだことを記事にします。 今回、データベースに登録されている情報をAPI経由で取得し、レスポンスとして返す仕組みを作ってみました。 今回作ったもの 作成したのは、API Gatewayからリクエストを送信し、デー...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Next.jsのRoute Handlerを使ってQiita APIキーをクライアントに公開しない構成に変更してみた",
+      "link": "https://qiita.com/ko1_tktn/items/a356d38489c9cd574413?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T14:34:53Z",
+      "published_label": "2026/12/29 23:34",
+      "summary": "はじめに Next.jsのSSR/SSGについて学習するため、以下の教材をもとに、QiitaとmicroCMSの記事を一覧表示するTech Blogを作成しました。 今回は、教材の最後にある発展課題に取り組んだので、私の場合の実装内容についてまとめます。 発展課題...",
+      "tags": [
+        "Web開発",
+        "テクノロジー"
+      ],
+      "importance": 5
     }
   ]
 }

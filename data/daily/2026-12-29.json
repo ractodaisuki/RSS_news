@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-30T11:16:47.107225Z",
-  "updated_label": "2026/12/30 20:16",
-  "count": 354,
+  "updated_at": "2026-12-30T14:06:01.471825Z",
+  "updated_label": "2026/12/30 23:06",
+  "count": 356,
   "items": [
     {
       "title": "[法林岳之の「週刊モバイルCATCH UP」]povo2.0のノウハウを活かしたベトナムのモバイルブランド「dayup」を試してみた",
@@ -4066,9 +4066,10 @@
       "summary": "来年初に、例によってラスベガス出張があるので、サイコロ代もといギャンブル代を稼ぐ必要があるのだが、今年は去年のようにバイトをせず、「壮行会」をやらせて頂くことにした。 と言いつつ、年末は普段にはない時間もあるし、壮行会の宣伝もしないといけないから例年通りではあるのだが文章を書くことにした。とはいえ...",
       "tags": [
         "アプリ",
+        "AI",
         "テクノロジー"
       ],
-      "importance": 3
+      "importance": 4
     },
     {
       "title": "NTT系、クラウドに不正アクセス 731契約分の顧客情報流出か - 日本経済新聞",
@@ -4181,6 +4182,18 @@
       "published": "2026-12-29T12:30:08Z",
       "published_label": "2026/12/29 21:30",
       "summary": "この記事は積んでたM5Stackを反重力で浮かせる Advent Calendar 2026の番外編です。 25日目では、空いていたCoreS3で5秒の録音を試しました。今回はその続きで、長めの録音をSDカードに残してPCに移すところまでをCoreS3で試してから、デスク...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AWSで環境を作った ～API構築とRedisによるアクセス制限～",
+      "link": "https://qiita.com/o68606007/items/7ca731e3d5694ffa9f87?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T12:48:29Z",
+      "published_label": "2026/12/29 21:48",
+      "summary": "はじめに AWSの環境を作り、遊んでいたのでそのさいに学んだことを記事にします。 今回、データベースに登録されている情報をAPI経由で取得し、レスポンスとして返す仕組みを作ってみました。 今回作ったもの 作成したのは、API Gatewayからリクエストを送信し、デー...",
       "tags": [
         "プログラミング"
       ],
@@ -4490,6 +4503,19 @@
       "importance": 2
     },
     {
+      "title": "Next.jsのRoute Handlerを使ってQiita APIキーをクライアントに公開しない構成に変更してみた",
+      "link": "https://qiita.com/ko1_tktn/items/a356d38489c9cd574413?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T14:34:53Z",
+      "published_label": "2026/12/29 23:34",
+      "summary": "はじめに Next.jsのSSR/SSGについて学習するため、以下の教材をもとに、QiitaとmicroCMSの記事を一覧表示するTech Blogを作成しました。 今回は、教材の最後にある発展課題に取り組んだので、私の場合の実装内容についてまとめます。 発展課題...",
+      "tags": [
+        "Web開発",
+        "テクノロジー"
+      ],
+      "importance": 5
+    },
+    {
       "title": "美味しいラーメン屋を教えてほしいと言われたので行きつけを紹介したら、ありえないヤバ接客をされて旦那が怒鳴り散らしたから「あんたのせい」と言いがかりをつけられた話",
       "link": "https://togetter.com/li/2791713",
       "source": "はてなブックマーク",
@@ -4524,7 +4550,8 @@
       "tags": [
         "経済",
         "政治",
-        "災害"
+        "災害",
+        "生活・社会"
       ],
       "importance": 3
     },
