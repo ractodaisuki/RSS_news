@@ -2,12 +2,12 @@
   "date": "2026-12-30",
   "part": 2,
   "file": "part-02.json",
-  "sealed": false,
-  "count": 67,
+  "sealed": true,
+  "count": 93,
   "first_published": "2026-12-30T01:13:18Z",
   "last_published": "2026-12-30T06:00:00Z",
-  "updated_at": "2026-12-30T06:02:29.313821Z",
-  "updated_label": "2026/12/30 15:02",
+  "updated_at": "2026-12-30T11:16:47.201926Z",
+  "updated_label": "2026/12/30 20:16",
   "items": [
     {
       "title": "安野貴博氏が提示した『これから10年で人類が全勝しなければならないAI時代の7つの戦い』、AIに仕事を奪われるどころか無理ゲーすぎて「一つとして勝てる気がしない」",
@@ -869,6 +869,338 @@
         "アニメ"
       ],
       "importance": 3
+    },
+    {
+      "title": "LLMの確率論に決定論で挑む：コード品質の守り方",
+      "link": "https://qiita.com/kkwork/items/f9267a4a62a8fb8f98c1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T15:16:19Z",
+      "published_label": "2026/12/30 00:16",
+      "summary": "LLMの確率論に決定論で挑む：コード品質の守り方 はじめに：LLMを使いたい。でも、顧客影響は出せない LLMを使った開発は、設計案の比較、コードのたたき台、テスト観点の洗い出し、調査結果の要約などで生産性を高められそうです。 一方、顧客影響のある既存大規模システムでは...",
+      "tags": [
+        "AI",
+        "テクノロジー"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "PRの93%をClaudeが書いている会社の、人とAIの分担の決まり",
+      "link": "https://qiita.com/Northern_learner/items/80036b0c346e8c652c0a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T15:45:02Z",
+      "published_label": "2026/12/30 00:45",
+      "summary": "Northerns株式会社の太田です。数人で運営している小さな会社で、営業の文面、経理の下書き、開発、SNSの投稿のほとんどをClaude Codeに任せています。 先に書いておくと、この記事もClaudeが記録から数字を数えて下書きを書きました。私の考えを書いた所も、Cl...",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "SNS・ネット"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "ご報告｜_",
+      "link": "https://note.com/15682518/n/n639c1188f8e6",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T16:36:58Z",
+      "published_label": "2026/12/30 01:36",
+      "summary": "本件の文章の転載、引用を用いた言及、及び相手方への中傷や詮索を一切禁止します。 本noteは対応を行う前に作成・記録されたものであり、詮索や誤解を招かないよう文章の校正のみ行っております。 2018年～2025年に発生していた件に関しまして、解決といたします。 本件に関し長らく報告ができずご不安にさせてしまい大...",
+      "tags": [
+        "事件・事故"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "今度は実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+      "link": "https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T17:09:10Z",
+      "published_label": "2026/12/30 02:09",
+      "summary": "ことの発端 以前、fable52-gta6 というオープンワールドのひな型を元に、好きな町を車で走れるゲームを作りました。 実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した 次は全く視点を変えて、鉄道を走らせることを中心にしてみたくな...",
+      "tags": [
+        "ゲーム",
+        "AI",
+        "旅行"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "FFT のアルゴリズムを数学的に改善した話",
+      "link": "https://zenn.dev/genf740/articles/ef51af57052140",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T18:02:41Z",
+      "published_label": "2026/12/30 03:02",
+      "summary": "リポジトリ → https://github.com/gen740/algorithm/tree/main/fft どういう経緯で発見したか 私はただ単純に、より良いアルゴリズムを探索したいということで、Optuna の開発の経験を活かして、演算の探索をする探索器を作っていました。 C++ で回している過程で、ふと気になって色々な問題を突っ込んでみたところ…",
+      "tags": [
+        "テクノロジー",
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Claude Codeのサブエージェントは白紙で始まると思っていたら、自分の発言まで届いていた",
+      "link": "https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T22:10:48Z",
+      "published_label": "2026/12/30 07:10",
+      "summary": "Claude Code の auto mode で、Read・Grep・Glob 以外のツールも持つサブエージェントを起動すると、自分がメインの会話に打った文の写しまで届いていました。私たちの Mac 1台の記録では、2.1.353〜2.1.355 のサブエージェント120...",
+      "tags": [
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "エッチコスプレイヤーとオフ会した話｜ヒト畜生",
+      "link": "https://note.com/glossy_clover499/n/necf9b14febe0",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T22:23:39Z",
+      "published_label": "2026/12/30 07:23",
+      "summary": "顔射とかけまして、武士の真剣勝負ととく。 その心は？ どちらも精子（生死）をかけて。 どうも、ヒト畜生です。 先日、エッチコスプレイヤーお姉さんとオフ会をする機会がありましたので、その一部始終をここに記しておこうと思います。 皆さんは、人間が孤独を極めるとどうなるかご存知でしょうか。 自殺？ 宗教？ イ...",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Unityで「蹴ると飛び散る火花」を表現してみた",
+      "link": "https://qiita.com/kei013144/items/aa5a45ee7d36f20dd25a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T22:44:07Z",
+      "published_label": "2026/12/30 07:44",
+      "summary": "前回の「Unityで「蹴ると砕けるガラス」を表現してみた」の続きです。 キャラクターが鉄の柱を蹴ると、当たった場所から2,000粒の火花が飛び散るエフェクトをUnityで作りました。火花は重力で落ち、床で跳ねて、赤く暗くなりながら消えます。 前回は、蹴ると砕けるガラスを作...",
+      "tags": [
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AWS IAMのユーザー・ロール・ポリシーの違いが曖昧だったので整理してみた",
+      "link": "https://qiita.com/19Cyndaquil99/items/01e7892fd403ec89c107?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T22:44:59Z",
+      "published_label": "2026/12/30 07:44",
+      "summary": "この記事は 「Solve」を体現する！ Works Human Intelligence の Qiita Advent Calendar 2026 の12月20日の記事です。(遅くなり申し訳ないです！) 実務や資格勉強中、IAMユーザー・ロール・ポリシーの違いがよく分かって...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "白銀の魔女は星のない夜を駆ける。 - エネワルド / 第1話 生きていてほしい | ゼノンプラス",
+      "link": "https://comic-zenon.com/episode/12207421984694153924",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T22:53:01Z",
+      "published_label": "2026/12/30 07:53",
+      "summary": "白銀の魔女は星のない夜を駆ける。 エネワルド 16世紀初頭、魔女狩りが横行するヨーロッパ。神聖ローマ帝国西部の街で暮らす少女マリーには、誰にも言えない秘密があった。それは、アルビノで生まれた妹イルマの存在。妹を魔女狩りの手から守るため世間から隠して暮らしていたマリーだったが、異端審問官にその存在を嗅...",
+      "tags": [
+        "ゲーム",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "PhotoTwin 2.2の整理記録の設計：消した写真の代わりに残した写真を見せるCSVの11列",
+      "link": "https://qiita.com/irumx/items/a69c884353dcb891d8ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T23:26:26Z",
+      "published_label": "2026/12/30 08:26",
+      "summary": "この記事は、iOSアプリ「PhotoTwin」の開発ブログに書いた記事の転載です。 元記事：PhotoTwin 2.2の整理の記録、消した写真の代わりに残した写真が見えます cleanup_date,outcome,kind,file_name,capture_date,...",
+      "tags": [
+        "アプリ",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Claude Code を社員に配るときの managed settings 実践 — webFetchAllowRulesSkipAsk と allowManagedExcludedCommandsOnly で「取得許可」と「サンドボックス除外」を管理者が握る",
+      "link": "https://qiita.com/joinclass/items/07c6d82b259fc03cf935?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T23:30:05Z",
+      "published_label": "2026/12/30 08:30",
+      "summary": "はじめに 当社（合同会社ジョインクラス）は少人数の会社で、Claude Code を launchd の無人ジョブ17本と社員の手元の両方で使っています。人数が少ないと「設定は各自に任せる」になりがちですが、それで一度痛い目を見ました。AI が git push --fo...",
+      "tags": [
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "人からもらったAIスキル・プロンプトを、使う前に機械チェックする仕組みを作った",
+      "link": "https://qiita.com/pizza_cheesecake/items/a1221735bed0fae260e0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-29T23:33:43Z",
+      "published_label": "2026/12/30 08:33",
+      "summary": "AIエージェントに、ネットで配られているスキルやプロンプト、コネクターを入れることが増えました。便利な反面、ファイルの中身を全部読む前に実行してしまうと、見えない文字や指示の上書き、外部スクリプトの実行といったものが混ざっていても気づけません。 そこで、導入前にテキストファ...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "小学生Rubyist の今年の軌跡【2026年】",
+      "link": "https://qiita.com/tukinyanJP/items/eab5ffa93970db0a7f49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T02:08:21Z",
+      "published_label": "2026/12/30 11:08",
+      "summary": "小学生Rubyist の今年の軌跡【2026年】 こんにちは！小学6年生のRubyist、 @tukinyanJP です。 2026年も残りわずかとなりました。 今年1月からQiitaで記事を書き始め、気づけば 45記事・合計約3万Views を達成するまでになりました。...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "日本のSteamユーザー、英語圏よりも「じっくり遊んでからレビューしてる」との調査結果。投稿傾向から探る、“厳しめ評価”の理由 - AUTOMATON",
+      "link": "https://automaton-media.com/articles/newsjp/20261230-487797/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-30T02:09:06Z",
+      "published_label": "2026/12/30 11:09",
+      "summary": "Steamが言語別レビュースコアを導入してから1年以上が経過した。レビューの総評を言語別に確認できるようになり、自身の使用言語における作品の評価を把握しやすくなった（関連記事）。その一方で、言語によって評価傾向に大きな差があることも浮き彫りになった。特に日本語を含む東アジア系言語では、世界平均よりもネ...",
+      "tags": [
+        "読書",
+        "グルメ",
+        "ゲーム",
+        "アニメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "問題提起と正反対の方向に…「別班」報じたジャーナリストが「ＶＩＶＡＮＴ」に感じる危うさ 歴史的ヒット作の魅力と、「文民統制」との関係 | NEWSjp",
+      "link": "https://news.jp/i/1508738205132456672",
+      "source": "はてなブックマーク",
+      "published": "2026-12-30T02:13:47Z",
+      "published_label": "2026/12/30 11:13",
+      "summary": "自衛隊の非公認組織「別班」の諜報員が世界を股にかけて活躍する映画『ＶＩＶＡＮＴ』（福澤克雄監督）が大ヒットしている。１２月４日の公開からわずか１０日間で興行収入１０５億円に達し、その後もスクリーンは老若男女でにぎわう。その熱狂を複雑な思いで見つめる人物がいる。別班の実態を報じて文民統制（シビリア...",
+      "tags": [
+        "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "デジタル庁のAI駆動開発実践ガイドブックを読んでみた：現場SEの本音",
+      "link": "https://qiita.com/kkwork/items/b8e6b1df0d4696f10f49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T02:56:59Z",
+      "published_label": "2026/12/30 11:56",
+      "summary": "「AI駆動開発実践ガイドブック」を読んでみた：現場SEの本音 はじめに デジタル庁が AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」 を公表しました。 本文では概要を紹介しますが、適用範囲や入力情報の分類、責任体制、チェックリストの詳細...",
+      "tags": [
+        "テクノロジー",
+        "政治",
+        "規制・法律"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "没入3D男子アイドルゲーム『スタートゥユー』、日本初クローズドベータテストが来年1月12日に開催決定。“既存の枠を超える”新グループ「PH:X」もお披露目",
+      "link": "https://automaton-media.com/articles/newsjp/20261230-487803/",
+      "source": "AUTOMATON",
+      "published": "2026-12-30T03:31:20Z",
+      "published_label": "2026/12/30 12:31",
+      "summary": "Elementaは12月30日、『スタートゥユー（StarToU）』にて新アイドルグループ「PH:X（PHtoX / ファイトゥエックス）」が加わることを発表した。あわせて、本作初となるクローズドβテストが2027年1月12日に開催される。",
+      "tags": [
+        "ゲーム",
+        "グラビア"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け",
+      "link": "https://qiita.com/kkwork/items/4d4398076e65a12e05e4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T03:42:40Z",
+      "published_label": "2026/12/30 12:42",
+      "summary": "Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け はじめに：Local LLMに夢を見たい Local LLMに、少し夢を見ています。 この記事は、CPUだけで個人が気軽に動かすLocal LLMの入門記事ではありません。企業がGPUサーバーや推論基...",
+      "tags": [
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "正月はMuse Gadgetsで遊ぼう！インストールがすごく簡単になってるよ！",
+      "link": "https://qiita.com/moritalous/items/a7f55bef430f38bafc63?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T04:14:25Z",
+      "published_label": "2026/12/30 13:14",
+      "summary": "めっちゃインストール簡単！ ボードのUSBドライバーさえ入っていればブラウザだけでインストールできます https://gadgets.muse.ai/settings/sdk-tokens にアクセスしてトークンを発行 https://meta.github.i...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "いいゲームは“歩かせ方”がうまい。『パックマン』から『ゼルダの伝説 ブレス オブ ザ ワイルド』まで、さまざまなゲームを見て考察する「移動の意味をもたせるための創意工夫」",
+      "link": "https://automaton-media.com/articles/columnjp/nununu-20261230-487830/",
+      "source": "AUTOMATON",
+      "published": "2026-12-30T04:23:47Z",
+      "published_label": "2026/12/30 13:23",
+      "summary": "古今東西「移動」はどのように扱われてきたのか、「移動」がゲームデザインで果たす役割とは何か……今回の記事ではゲームデザインの隠れた主役とも言える「移動」について考察してみる。",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開",
+      "link": "https://automaton-media.com/articles/newsjp/20261230-487841/",
+      "source": "AUTOMATON",
+      "published": "2026-12-30T04:45:24Z",
+      "published_label": "2026/12/30 13:45",
+      "summary": "『Inverted Angel』の開発者であり大阪大学の特任研究員である若林魁人氏が、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開した。",
+      "tags": [
+        "生活・社会",
+        "ゲーム",
+        "AI",
+        "テクノロジー"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Steamの今年売れた・プレイされたゲームTOP100が公開。定価790円の『めっちゃカメレオン』が、大作と肩を並べて「もっとも売れた新作」入り",
+      "link": "https://automaton-media.com/articles/newsjp/20261230-487850/",
+      "source": "AUTOMATON",
+      "published": "2026-12-30T05:19:40Z",
+      "published_label": "2026/12/30 14:19",
+      "summary": "Valveは12月30日、Steamにおける今年を象徴するゲームなどを紹介する特設ページ「ベストオブ2026」を公開した。",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "秋葉原・牛乳の聖地「酪」が無期限休業へ 廃業の可能性も | 毎日新聞",
+      "link": "https://mainichi.jp/articles/20261230/k00/00m/040/126000c",
+      "source": "はてなブックマーク",
+      "published": "2026-12-30T05:46:46Z",
+      "published_label": "2026/12/30 14:46",
+      "summary": "JR総武線ホームにあるミルクスタンド「酪」。おいしい牛乳を求めて毎日、多くの客でにぎわっていた＝東京都千代田区のJR秋葉原駅で2023年10月12日、宮武祐希撮影 全国から選び抜いた瓶牛乳が並び「牛乳の聖地」として親しまれてきた東京・秋葉原のミルクスタンド「酪」が30日、今年最後の営業を終えた。 31日以降は休業...",
+      "tags": [
+        "生活・社会",
+        "グラビア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「安易に動画をLog撮影するのはやめるべき」という主張、その理由とは？",
+      "link": "https://gigazine.net/news/20261230-stop-filming-in-log/",
+      "source": "Gigazine",
+      "published": "2026-12-30T06:00:00Z",
+      "published_label": "2026/12/30 15:00",
+      "summary": "映像の明るさや色合いを撮影後に細かく調整できる「Log撮影」は、映画制作のみならず一般向けのデジタルカメラやスマートフォンでも利用できるようになっています。しかし、長年にわたって映像の色調整に携わってきたカラーリストのオリバー・ピーターズ氏が自身のブログで「Log撮影をやめよう」と題した記事を公開し、Log撮影を安易に選択することの問題点を指摘しています。…",
+      "tags": [
+        "グラビア",
+        "テクノロジー",
+        "エンタメ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "片手デバイス的にも。ダイヤル付きキーボード、あなたはどう使う？",
+      "link": "https://www.gizmodo.jp/article/2612-keychron-b1-max-dial-keyboard/",
+      "source": "Gizmodo Japan",
+      "published": "2026-12-30T06:00:00Z",
+      "published_label": "2026/12/30 15:00",
+      "summary": "ダイヤルと最右列が追加されたKeychron B1 Max。カスタマイズやダイヤルの活用で、片手デバイス的な運用もできるかも。",
+      "tags": [
+        "ガジェット"
+      ],
+      "importance": 2
     }
   ]
 }
