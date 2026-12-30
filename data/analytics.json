@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-30T14:06:01.562114Z",
-  "generated_label": "2026/12/30 23:06",
+  "generated_at": "2026-12-30T14:37:11.411907Z",
+  "generated_label": "2026/12/30 23:37",
   "total_articles": 300,
   "tag_counts": {
     "話題": 51,
     "テクノロジー": 48,
     "SNS・ネット": 39,
-    "エンタメ": 31,
-    "AI": 29,
+    "エンタメ": 32,
+    "AI": 30,
     "グラビア": 25,
     "ゲーム": 24,
     "Web更新": 23,
-    "グルメ": 22,
-    "生活・社会": 22,
+    "グルメ": 23,
+    "生活・社会": 23,
     "アニメ": 21,
-    "国際": 20,
     "RVパーク": 19,
     "リリース": 19,
+    "国際": 19,
+    "読書": 19,
     "ガジェット": 18,
     "メディア": 18,
-    "科学・研究": 18,
-    "読書": 18,
+    "科学・研究": 17,
     "アプリ": 15,
-    "政治": 14,
+    "政治": 13,
     "事件・事故": 12,
     "経済": 10,
     "スポーツ": 9,
     "防災": 9,
     "プログラミング": 8,
-    "旅行": 7,
+    "旅行": 8,
     "アウトドア": 6,
     "セキュリティ": 6,
     "災害": 6,
@@ -39,17 +39,16 @@
     "車中泊DIY": 4,
     "ビジネス": 3,
     "健康": 3,
+    "医療・薬": 3,
     "芸能": 3,
-    "金融": 3,
+    "金融": 2,
     "防災・避難": 2,
     "Web開発": 1,
-    "その他": 1,
     "ひもとく": 1,
     "イベント": 1,
     "キャンピングカー": 1,
     "ベストセラー": 1,
     "ポータブル電源": 1,
-    "医療・薬": 1,
     "広報誌": 1,
     "愛でる": 1
   },
@@ -57,17 +56,17 @@
     "alfalfalfa.com": 50,
     "はてなブックマーク": 34,
     "Web監視": 23,
-    "電ファミニコゲーマー": 22,
+    "電ファミニコゲーマー": 21,
     "Gizmodo Japan": 20,
     "映画.com": 18,
     "Qiita": 17,
-    "Gigazine": 13,
+    "Gigazine": 14,
     "BE-PAL": 12,
     "Lmaga.jp": 12,
-    "ライフハッカー・ジャパン": 11,
+    "ライフハッカー・ジャパン": 12,
     "ポッカキット": 10,
     "AUTOMATON": 9,
-    "Togetter": 8,
+    "Togetter": 7,
     "ケータイ Watch": 7,
     "窓の杜": 7,
     "ITmedia NEWS": 5,
@@ -81,10 +80,10 @@
   },
   "importance_counts": {
     "1": 4,
-    "2": 68,
+    "2": 66,
     "3": 164,
-    "4": 42,
-    "5": 22
+    "4": 43,
+    "5": 23
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -109,8 +108,8 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-28": 1,
-    "2026-12-29": 29,
-    "2026-12-30": 249
+    "2026-12-29": 28,
+    "2026-12-30": 250
   },
   "top_tags": [
     {
@@ -127,11 +126,11 @@
     },
     {
       "tag": "エンタメ",
-      "count": 31
+      "count": 32
     },
     {
       "tag": "AI",
-      "count": 29
+      "count": 30
     },
     {
       "tag": "グラビア",
@@ -161,7 +160,7 @@
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 22
+      "count": 21
     },
     {
       "source": "Gizmodo Japan",
@@ -177,10 +176,34 @@
     },
     {
       "source": "Gigazine",
-      "count": 13
+      "count": 14
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+      "link": "https://gigazine.net/news/20261230-open-notebook/",
+      "source": "Gigazine",
+      "published_label": "2026/12/30 23:00",
+      "importance": 5,
+      "tags": [
+        "AI",
+        "グラビア",
+        "テクノロジー",
+        "読書"
+      ]
+    },
+    {
+      "title": "【心理テスト】2027年のうちに訪れたい、あなたの「開運神社」診断",
+      "link": "https://www.lifehacker.jp/article/2612_psychological_test_shrine/",
+      "source": "ライフハッカー・ジャパン",
+      "published_label": "2026/12/30 23:00",
+      "importance": 4,
+      "tags": [
+        "医療・薬",
+        "旅行"
+      ]
+    },
     {
       "title": "『ゼンゼロ』新S級キャラ「セシリア」「ユージー」のプレイ映像が解禁、世界観紹介PV「旧都再建計画」では新キャラ7人のビジュアルが一挙公開。Ver.3.5「われらの時代に」は2027年1月13日に配信へ",
       "link": "https://news.denfaminicogamer.jp/news/261230p",
@@ -272,29 +295,6 @@
         "政治",
         "アプリ"
       ]
-    },
-    {
-      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-      "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
-      "source": "Gigazine",
-      "published_label": "2026/12/30 16:35",
-      "importance": 5,
-      "tags": [
-        "AI",
-        "セキュリティ",
-        "グラビア"
-      ]
-    },
-    {
-      "title": "まな板の上で逃げ回るタコを切るゲーム『タコ一閃』がブラウザ上で無料公開。やっと捉えたと思ったら、まさかの白刃取りで止められる",
-      "link": "https://news.denfaminicogamer.jp/news/261230l",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/30 16:20",
-      "importance": 4,
-      "tags": [
-        "ゲーム",
-        "グルメ"
-      ]
     }
   ],
   "cross_tag_counts": [
@@ -323,12 +323,12 @@
       "count": 18
     },
     {
-      "pair": "グルメ × 読書",
+      "pair": "AI × テクノロジー",
       "count": 10
     },
     {
-      "pair": "AI × テクノロジー",
-      "count": 9
+      "pair": "グルメ × 読書",
+      "count": 10
     }
   ],
   "gemini_analyses": {
@@ -81749,12 +81749,806 @@
         "炎上",
         "SNS"
       ]
+    },
+    "https://alfalfalfa.com/articles/11156917.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "X",
+        "ベトナム人",
+        "給料",
+        "ネットの反応",
+        "炎上"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156870.html": {
+      "category": "グルメ",
+      "importance": 3,
+      "keywords": [
+        "秋葉原",
+        "ミルクスタンド酪",
+        "牛乳",
+        "無期限休業",
+        "廃業"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261230p": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "ゼンゼロ",
+        "セシリア",
+        "ユージー",
+        "HoYoverse",
+        "新キャラクター"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612_psychological_test_shrine/": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "心理テスト",
+        "開運神社",
+        "ライフハッカー"
+      ]
+    },
+    "https://www.wasteofpops.com/entry/2026/12/30/000000": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "解散",
+        "活動休止",
+        "音楽",
+        "2026年"
+      ]
+    },
+    "https://www.bepal.net/archives/752565": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "GRANDKING",
+        "GK_ALT MID",
+        "スウェードレザー",
+        "ゴアテックス",
+        "登山靴"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156706.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "瀬戸環奈",
+        "グラビア",
+        "人気",
+        "ネット騒然"
+      ]
+    },
+    "https://togetter.com/li/2792119": {
+      "category": "ビジネス",
+      "importance": 2,
+      "keywords": [
+        "コンサルタント",
+        "コミュニケーション",
+        "ビジネス用語",
+        "職場環境",
+        "話題"
+      ]
+    },
+    "https://www.bepal.net/archives/762076": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "ワークマン",
+        "リカバリーウェア",
+        "メディヒール",
+        "BE-PAL"
+      ]
+    },
+    "https://togetter.com/li/2792151": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "大掃除",
+        "医師",
+        "健康",
+        "怪我",
+        "SNS"
+      ]
+    },
+    "https://qiita.com/taka_yayoi/items/8233e297bc68f77c8947?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Qiita",
+        "Databricks",
+        "キャリア",
+        "エンジニア"
+      ]
+    },
+    "https://qiita.com/tukinyanJP/items/eab5ffa93970db0a7f49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 2,
+      "keywords": [
+        "Ruby",
+        "小学生プログラマー",
+        "Qiita",
+        "個人開発"
+      ]
+    },
+    "https://www.gizmodo.jp/article/nike_vomero-plus_review/": {
+      "category": "健康",
+      "importance": 2,
+      "keywords": [
+        "NIKE",
+        "ランニングシューズ",
+        "ボメロ",
+        "レビュー"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2167772.html": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "ポイント経済圏",
+        "MMD研究所",
+        "PayPay",
+        "楽天"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/topic/feature/2168329.html": {
+      "category": "ポータブル電源",
+      "importance": 3,
+      "keywords": [
+        "ポータブル電源",
+        "Anker",
+        "回収",
+        "故障",
+        "モバイルバッテリー"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156788.html": {
+      "category": "生活・社会",
+      "importance": 3,
+      "keywords": [
+        "出生率",
+        "少子化",
+        "人口減少",
+        "社会問題"
+      ]
+    },
+    "https://togetter.com/li/2791936": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "店員の態度",
+        "日台カップル",
+        "グルメ",
+        "SNS"
+      ]
+    },
+    "https://hakaiya.hateblo.jp/entry/2026/12/30/105154": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "グラン・トリノ",
+        "クリント・イーストウッド",
+        "映画",
+        "人種差別",
+        "ブログ"
+      ]
+    },
+    "https://togetter.com/li/2790874": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "春菊",
+        "料理",
+        "鍋",
+        "レシピ",
+        "食べ方"
+      ]
+    },
+    "https://www.gizmodo.jp/article/bose-wired-earphones-review/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Bose",
+        "有線イヤホン",
+        "EarPods",
+        "レビュー",
+        "新作"
+      ]
+    },
+    "https://eiga.com/news/20261230/1/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "柳楽優弥",
+        "RYUJI 竜二",
+        "Prime Video",
+        "映画"
+      ]
+    },
+    "https://qiita.com/moritalous/items/a7f55bef430f38bafc63?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Muse Gadgets",
+        "Qiita",
+        "ガジェット",
+        "プログラミング",
+        "開発"
+      ]
+    },
+    "https://news.web.nhk/newsweb/na/nd-20261230de99401": {
+      "category": "読書",
+      "importance": 3,
+      "keywords": [
+        "江戸川乱歩",
+        "日記",
+        "探偵小説",
+        "発見"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=497": {
+      "category": "災害",
+      "importance": 5,
+      "keywords": [
+        "熊本地震",
+        "被災",
+        "地震",
+        "防災"
+      ]
+    },
+    "https://www.gizmodo.jp/article/freee-accounting-muse-integration/": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "freee",
+        "Meta",
+        "AIエージェント",
+        "確定申告",
+        "経費精算"
+      ]
+    },
+    "https://president.jp/articles/-/125038": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "無印良品",
+        "化粧水",
+        "マーケティング",
+        "口コミ",
+        "ビジネス"
+      ]
+    },
+    "https://qiita.com/magicant/items/bff8b34fe1d9093b020e": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "AGENTS.md",
+        "Qiita",
+        "リポジトリ",
+        "開発"
+      ]
+    },
+    "https://mainichi.jp/articles/20261230/k00/00m/040/126000c": {
+      "category": "生活・社会",
+      "importance": 3,
+      "keywords": [
+        "秋葉原",
+        "ミルクスタンド酪",
+        "牛乳の聖地",
+        "無期限休業"
+      ]
+    },
+    "https://www.asahi.com/articles/ASVDY245QVDYUTFL00CM.html": {
+      "category": "話題",
+      "importance": 3,
+      "keywords": [
+        "秋葉原駅",
+        "ミルクスタンド",
+        "営業終了",
+        "朝日新聞"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168227.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "窓の杜",
+        "アクセスランキング",
+        "Excel",
+        "COPILOT",
+        "Lhaplus"
+      ]
+    },
+    "https://eiga.com/news/20261229/14/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "ホラー映画",
+        "NEW GROUP",
+        "8番出口",
+        "映画.com"
+      ]
+    },
+    "https://eiga.com/news/20261230/15/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "映画",
+        "批評家",
+        "2026年",
+        "急に具合が悪くなる",
+        "ゴジラ"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=508": {
+      "category": "防災・避難",
+      "importance": 4,
+      "keywords": [
+        "茨城県",
+        "日本RV協会",
+        "キャンピングカー",
+        "災害時協定"
+      ]
+    },
+    "https://www.gizmodo.jp/article/acg-radical-airflow-review/": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "NIKE",
+        "ランニングウェア",
+        "ACG",
+        "夏用ウェア"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-final-porta-review/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "final",
+        "PORTA",
+        "ワイヤレスヘッドホン",
+        "レビュー",
+        "軽量"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-kids-android-iphone-family-link/": {
+      "category": "生活・社会",
+      "importance": 3,
+      "keywords": [
+        "iPhone",
+        "Android",
+        "ファミリーリンク",
+        "スマホ",
+        "見守り"
+      ]
+    },
+    "https://togetter.com/li/2792232": {
+      "category": "ゲームハード",
+      "importance": 2,
+      "keywords": [
+        "Switch2",
+        "任天堂",
+        "親族の集まり",
+        "マリオカート",
+        "年末"
+      ]
+    },
+    "https://president.jp/articles/-/119842": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "豊田章男",
+        "トヨタ",
+        "肩書廃止",
+        "経営"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=479": {
+      "category": "RVパーク",
+      "importance": 3,
+      "keywords": [
+        "RVパーク",
+        "車中泊",
+        "日本RV協会",
+        "車中泊施設",
+        "アウトドア"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=494": {
+      "category": "RVパーク",
+      "importance": 3,
+      "keywords": [
+        "RVパーク",
+        "車中泊",
+        "日本RV協会",
+        "車中泊施設",
+        "新規認定"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=501": {
+      "category": "RVパーク",
+      "importance": 3,
+      "keywords": [
+        "RVパーク",
+        "車中泊",
+        "日本RV協会",
+        "車中泊施設",
+        "新規認定"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=506": {
+      "category": "RVパーク",
+      "importance": 3,
+      "keywords": [
+        "RVパーク",
+        "車中泊",
+        "日本RV協会",
+        "宿泊施設",
+        "観光施設"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=507": {
+      "category": "RVパーク",
+      "importance": 3,
+      "keywords": [
+        "RVパーク",
+        "車中泊",
+        "日本RV協会",
+        "大江戸温泉物語",
+        "旅行"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=511": {
+      "category": "RVパーク",
+      "importance": 3,
+      "keywords": [
+        "RVパーク",
+        "車中泊",
+        "日本RV協会",
+        "車中泊施設",
+        "旅行"
+      ]
+    },
+    "https://mainichi.jp/articles/20261225/k00/00m/310/133000c": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "ガソリンスタンド",
+        "過疎地",
+        "地域インフラ",
+        "後継者不足",
+        "存続"
+      ]
+    },
+    "https://note.com/nishizawakenichi/n/n17b8fb5f6b9f": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "酷評の書き方",
+        "音楽",
+        "クラシック業界",
+        "Ado",
+        "西澤健一"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156805.html": {
+      "category": "国際",
+      "importance": 3,
+      "keywords": [
+        "金正恩",
+        "北朝鮮",
+        "日本",
+        "安全保障",
+        "最高人民会議"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=515": {
+      "category": "防災・避難",
+      "importance": 5,
+      "keywords": [
+        "日本RV協会",
+        "長野市",
+        "災害時",
+        "キャンピングカー",
+        "協定"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1134284/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "せやねん！",
+        "関西ローカル",
+        "特別番組",
+        "お笑い芸人",
+        "MBS"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156720.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "阿部亮",
+        "松本駐屯地",
+        "自衛隊",
+        "事件",
+        "容疑者"
+      ]
+    },
+    "https://www.jrva.com/jrvanews/detail.php?assoc_news_cd=505": {
+      "category": "防災・避難",
+      "importance": 5,
+      "keywords": [
+        "日本RV協会",
+        "キャンピングカー",
+        "災害時",
+        "静岡県伊東市",
+        "協定締結"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-huawei-freebuds-se-5-max-review/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "HUAWEI",
+        "ワイヤレスイヤホン",
+        "ノイズキャンセリング",
+        "FreeBuds SE 5 MAX",
+        "ガジェットレビュー"
+      ]
+    },
+    "https://jisin.jp/domestic/2618228/": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "高市早苗",
+        "内閣改造",
+        "文部科学相",
+        "政治資金パーティー",
+        "人事"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/news/2168748.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "スマートウォッチ",
+        "U-22プログラミング・コンテスト",
+        "ESP32",
+        "高校生",
+        "経済産業大臣賞"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156873.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "子無し",
+        "炎上",
+        "SNS",
+        "母親",
+        "発言"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/kikakuthetower/261230s": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "Steam",
+        "新作ゲーム",
+        "圧倒的に好評",
+        "ランキング",
+        "Phantom Blade Zero"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-surface-laptop-ultra-review/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Surface Laptop Ultra",
+        "AIエージェント",
+        "未来のPC",
+        "Gizmodo"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-pixel-useful-features/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Pixel",
+        "Google",
+        "スマートフォン",
+        "機能",
+        "レビュー"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/column/mitsui/2168148.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "motorola signature",
+        "モトローラ",
+        "スマートフォン",
+        "スマホカメラ",
+        "新製品"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/sim/2168568.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "IIJmio",
+        "MVNO",
+        "格安SIM",
+        "格安スマホ",
+        "トレンド"
+      ]
+    },
+    "https://www.gizmodo.jp/article/ps3-boomerang-controller-diy/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "PS3",
+        "コントローラー",
+        "自作",
+        "DIY",
+        "ブーメラン"
+      ]
+    },
+    "https://togetter.com/li/2792112": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "コミケ",
+        "コスプレイヤー",
+        "サークル参加",
+        "Togetter"
+      ]
+    },
+    "https://togetter.com/li/2792257": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "コミケ",
+        "コスプレ",
+        "SNS",
+        "話題"
+      ]
+    },
+    "https://togetter.com/li/2792286": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "コミケ",
+        "シリコンバスト",
+        "コスプレ",
+        "Togetter",
+        "話題"
+      ]
+    },
+    "https://togetter.com/li/2792254": {
+      "category": "健康",
+      "importance": 2,
+      "keywords": [
+        "筋トレ",
+        "体力づくり",
+        "ラジオ体操",
+        "Togetter",
+        "運動"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/kikakuthetower/261230m": {
+      "category": "ゲーム",
+      "importance": 3,
+      "keywords": [
+        "VALORANT",
+        "初心者ガイド",
+        "FPS",
+        "ゲームルール",
+        "esports"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261230n": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "めっちゃカメレオン",
+        "売上本数",
+        "MODシステム",
+        "レモリオン",
+        "新作ゲーム"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/20261229-487776/": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "アークナイツ：エンドフィールド",
+        "Ver.2.0",
+        "ワルファリン",
+        "ナンチー",
+        "Hypergryph"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/2612292a": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "アークナイツ：エンドフィールド",
+        "ワルファリン",
+        "NYLON JAPAN",
+        "ファッション誌"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261229p": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "サイバーフォーミュラ",
+        "VRChat",
+        "アスラーダG.S.X",
+        "バーチャル展示会"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261230d": {
+      "category": "読書",
+      "importance": 2,
+      "keywords": [
+        "クレヨンしんちゃん",
+        "Kindleセール",
+        "マンガ",
+        "割引"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261230c": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "The Survivalists",
+        "サバイバルクラフトゲーム",
+        "無料配布",
+        "インディーゲーム"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261230h": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "ラーメン発見伝",
+        "マンガ",
+        "無料キャンペーン",
+        "グルメ"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261229y": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "FF14",
+        "サウンドトラック",
+        "YouTube配信",
+        "スクウェア・エニックス"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-13-ways-to-spring-clean-when-youre-lazy/": {
+      "category": "生活・社会",
+      "importance": 3,
+      "keywords": [
+        "大掃除",
+        "ライフハック",
+        "片付け",
+        "掃除"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 話題 で、全体の約17%を占めています。",
     "テクノロジー 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 64 件で、全体の約21%です。",
+    "重要度4以上の記事は 66 件で、全体の約22%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
