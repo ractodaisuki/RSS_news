@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-30T05:56:32.379618Z",
-  "generated_label": "2026/12/30 14:56",
+  "generated_at": "2026-12-30T06:02:29.315910Z",
+  "generated_label": "2026/12/30 15:02",
   "total_articles": 300,
   "tag_counts": {
     "アウトドア": 45,
     "車中泊": 43,
     "RVパーク": 40,
-    "話題": 37,
-    "テクノロジー": 35,
-    "SNS・ネット": 33,
+    "話題": 39,
+    "テクノロジー": 34,
+    "SNS・ネット": 32,
     "グルメ": 28,
     "エンタメ": 26,
     "国際": 25,
     "Web更新": 23,
     "グラビア": 23,
     "読書": 23,
-    "AI": 21,
+    "AI": 20,
     "ガジェット": 19,
     "リリース": 19,
     "事件・事故": 19,
     "メディア": 18,
     "政治": 18,
+    "生活・社会": 18,
     "アニメ": 17,
-    "生活・社会": 17,
     "キャンピングカー": 15,
-    "ゲーム": 15,
+    "ゲーム": 14,
     "科学・研究": 14,
     "ポータブル電源": 13,
     "アプリ": 12,
     "経済": 12,
-    "災害": 10,
+    "災害": 11,
     "防災": 9,
     "防災・避難": 9,
     "スポーツ": 7,
@@ -56,22 +56,22 @@
     "自動車": 1
   },
   "source_counts": {
-    "alfalfalfa.com": 49,
-    "はてなブックマーク": 33,
+    "alfalfalfa.com": 50,
+    "はてなブックマーク": 32,
     "Web監視": 23,
     "Gizmodo Japan": 17,
     "電ファミニコゲーマー": 15,
+    "映画.com": 13,
     "Gigazine": 12,
     "SOTOBIRA RVパーク": 12,
     "SOTOBIRA 車中泊": 12,
-    "映画.com": 12,
     "BE-PAL": 10,
     "ポッカキット": 10,
     "Lmaga.jp": 9,
     "SOTOBIRA ポータブル電源": 9,
     "SOTOBIRA 車中泊避難": 9,
-    "Togetter": 8,
     "Qiita": 7,
+    "Togetter": 7,
     "ライフハッカー・ジャパン": 7,
     "窓の杜": 7,
     "AUTOMATON": 6,
@@ -88,10 +88,10 @@
   },
   "importance_counts": {
     "1": 5,
-    "2": 79,
-    "3": 163,
-    "4": 32,
-    "5": 21
+    "2": 78,
+    "3": 166,
+    "4": 31,
+    "5": 20
   },
   "daily_counts": {
     "2024-01-11": 1,
@@ -151,8 +151,8 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-28": 1,
-    "2026-12-29": 87,
-    "2026-12-30": 147
+    "2026-12-29": 85,
+    "2026-12-30": 149
   },
   "top_tags": [
     {
@@ -169,15 +169,15 @@
     },
     {
       "tag": "話題",
-      "count": 37
+      "count": 39
     },
     {
       "tag": "テクノロジー",
-      "count": 35
+      "count": 34
     },
     {
       "tag": "SNS・ネット",
-      "count": 33
+      "count": 32
     },
     {
       "tag": "グルメ",
@@ -191,11 +191,11 @@
   "top_sources": [
     {
       "source": "alfalfalfa.com",
-      "count": 49
+      "count": 50
     },
     {
       "source": "はてなブックマーク",
-      "count": 33
+      "count": 32
     },
     {
       "source": "Web監視",
@@ -210,15 +210,15 @@
       "count": 15
     },
     {
+      "source": "映画.com",
+      "count": 13
+    },
+    {
       "source": "Gigazine",
       "count": 12
     },
     {
       "source": "SOTOBIRA RVパーク",
-      "count": 12
-    },
-    {
-      "source": "SOTOBIRA 車中泊",
       "count": 12
     }
   ],
@@ -80517,12 +80517,243 @@
         "Amazonセール",
         "高音質"
       ]
+    },
+    "https://alfalfalfa.com/articles/11156420.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "相撲部",
+        "女子マネージャー",
+        "話題",
+        "ネット記事"
+      ]
+    },
+    "https://eiga.com/news/20261230/5/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "BYE BYE LOVE 探偵はBARにいる",
+        "大泉洋",
+        "メイキング映像",
+        "映画"
+      ]
+    },
+    "https://gigazine.net/news/20261230-most-beautiful-faces-2026/": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "世界で最も美しい顔",
+        "TC Candler",
+        "エンタメ",
+        "ランキング"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261230g": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ルックバック",
+        "藤本タツキ",
+        "ABEMA",
+        "アニメ映画",
+        "無料放送"
+      ]
+    },
+    "https://gigazine.net/news/20261230-several-short-walks-blood-sugar/": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "ウォーキング",
+        "血糖値",
+        "運動",
+        "研究"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156697.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "鬼滅の刃",
+        "AI動画",
+        "アニメ業界",
+        "生成AI",
+        "著作権"
+      ]
+    },
+    "https://qiita.com/jksoft/items/511fe769f39e963f9288?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Qiita",
+        "AI",
+        "振り返り",
+        "アプリ開発",
+        "プログラミング"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1134958/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "小倉ホットケーキ",
+        "食品サンプル",
+        "SNS",
+        "話題",
+        "Lmaga.jp"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/topic/2168634.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "2026年",
+        "サービス",
+        "ガジェット",
+        "レビュー"
+      ]
+    },
+    "https://togetter.com/li/2791971": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "CROSS FM",
+        "溝口勇児",
+        "堀江貴文",
+        "SNS炎上",
+        "スポンサー"
+      ]
+    },
+    "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168740.html": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Lenovo",
+        "Androidタブレット",
+        "Amazonセール",
+        "お買い得情報"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2168098.html": {
+      "category": "IT",
+      "importance": 2,
+      "keywords": [
+        "au PAY",
+        "KDDI",
+        "Pontaポイント",
+        "山口県",
+        "キャンペーン"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1134652/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "スヌーピー",
+        "福袋",
+        "PEANUTS Cafe",
+        "大阪",
+        "神戸"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156426.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "アイドル",
+        "ライブ",
+        "撮影可能ライブ",
+        "オタク"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156615.html": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "ドスパラ",
+        "PCクリーニング",
+        "引っ越し術",
+        "SNS"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156703.html": {
+      "category": "国際",
+      "importance": 3,
+      "keywords": [
+        "米津玄師",
+        "台湾",
+        "中国",
+        "炎上"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156750.html": {
+      "category": "事件・事故",
+      "importance": 4,
+      "keywords": [
+        "トラック",
+        "アンパンマン列車",
+        "衝突事故",
+        "高松市",
+        "JR予讃線"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156421.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "吉岡里帆",
+        "女子アナ",
+        "話題",
+        "画像"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-iphone-20-pro-larger-size/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "iPhone",
+        "Apple",
+        "スマートフォン",
+        "リーク情報",
+        "バッテリー"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-bitplay-gizmart-sacoche-custom-color/": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "サコッシュ",
+        "ギズマート",
+        "別注カラー",
+        "バッグ"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1129005/": {
+      "category": "話題",
+      "importance": 3,
+      "keywords": [
+        "京都",
+        "切り絵",
+        "アーケード",
+        "SNS",
+        "新春"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156408.html": {
+      "category": "国際",
+      "importance": 3,
+      "keywords": [
+        "日本共産党",
+        "キューバ",
+        "米国",
+        "外交"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは アウトドア で、全体の約15%を占めています。",
     "車中泊 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 53 件で、全体の約18%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約16%を占めています。"
+    "重要度4以上の記事は 51 件で、全体の約17%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
