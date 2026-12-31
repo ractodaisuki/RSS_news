@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-31T11:16:14.996167Z",
-  "generated_label": "2026/12/31 20:16",
+  "generated_at": "2026-12-31T14:16:02.147895Z",
+  "generated_label": "2026/12/31 23:16",
   "total_articles": 300,
   "tag_counts": {
-    "エンタメ": 52,
-    "テクノロジー": 48,
-    "話題": 44,
-    "SNS・ネット": 35,
-    "生活・社会": 27,
-    "グルメ": 25,
-    "ゲーム": 25,
+    "話題": 48,
+    "エンタメ": 47,
+    "テクノロジー": 46,
+    "SNS・ネット": 36,
+    "生活・社会": 33,
+    "グルメ": 24,
+    "ゲーム": 24,
     "Web更新": 23,
+    "アニメ": 22,
     "RVパーク": 19,
-    "アニメ": 19,
     "リリース": 19,
     "メディア": 18,
-    "グラビア": 17,
+    "AI": 16,
+    "アプリ": 16,
     "国際": 16,
     "読書": 16,
-    "事件・事故": 15,
-    "アプリ": 14,
-    "AI": 13,
+    "グラビア": 15,
+    "科学・研究": 13,
     "ガジェット": 12,
-    "スポーツ": 11,
-    "プログラミング": 11,
+    "スポーツ": 12,
+    "事件・事故": 12,
     "アウトドア": 9,
-    "科学・研究": 9,
+    "政治": 9,
+    "経済": 9,
     "防災": 9,
-    "政治": 8,
     "ビジネス": 7,
-    "経済": 7,
-    "旅行": 6,
+    "プログラミング": 7,
+    "旅行": 7,
+    "新作ゲーム": 5,
     "自動車": 5,
     "規制・法律": 5,
-    "医療・薬": 4,
-    "ゲームハード": 3,
-    "新作ゲーム": 3,
+    "医療・薬": 3,
     "車中泊DIY": 3,
-    "金融": 3,
-    "セキュリティ": 2,
+    "ゲームハード": 2,
     "健康": 2,
+    "災害": 2,
+    "金融": 2,
     "IT": 1,
     "その他": 1,
     "イベント": 1,
+    "セキュリティ": 1,
     "ポータブル電源": 1,
     "個人開発": 1,
     "広報誌": 1,
-    "災害": 1,
     "芸能": 1,
     "車中泊": 1,
     "防災・避難": 1
@@ -56,21 +56,21 @@
     "はてなブックマーク": 36,
     "電ファミニコゲーマー": 27,
     "Web監視": 23,
-    "映画.com": 21,
+    "映画.com": 22,
     "Gizmodo Japan": 20,
-    "Qiita": 19,
     "Lmaga.jp": 15,
-    "Gigazine": 13,
+    "Qiita": 15,
+    "Gigazine": 14,
+    "ライフハッカー・ジャパン": 14,
     "BE-PAL": 12,
-    "ライフハッカー・ジャパン": 11,
     "ポッカキット": 10,
-    "AUTOMATON": 8,
     "Togetter": 8,
+    "AUTOMATON": 7,
     "オモコロ": 6,
     "ケータイ Watch": 6,
-    "WIRED Japan": 4,
+    "PC Watch": 4,
     "ITmedia NEWS": 3,
-    "PC Watch": 3,
+    "WIRED Japan": 3,
     "デイリーポータルZ": 3,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1
@@ -78,9 +78,9 @@
   "importance_counts": {
     "1": 3,
     "2": 59,
-    "3": 179,
+    "3": 178,
     "4": 46,
-    "5": 13
+    "5": 14
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -104,37 +104,37 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-29": 1,
-    "2026-12-30": 62,
-    "2026-12-31": 217
+    "2026-12-30": 38,
+    "2026-12-31": 241
   },
   "top_tags": [
     {
-      "tag": "エンタメ",
-      "count": 52
-    },
-    {
-      "tag": "テクノロジー",
+      "tag": "話題",
       "count": 48
     },
     {
-      "tag": "話題",
-      "count": 44
+      "tag": "エンタメ",
+      "count": 47
+    },
+    {
+      "tag": "テクノロジー",
+      "count": 46
     },
     {
       "tag": "SNS・ネット",
-      "count": 35
+      "count": 36
     },
     {
       "tag": "生活・社会",
-      "count": 27
+      "count": 33
     },
     {
       "tag": "グルメ",
-      "count": 25
+      "count": 24
     },
     {
       "tag": "ゲーム",
-      "count": 25
+      "count": 24
     },
     {
       "tag": "Web更新",
@@ -160,22 +160,112 @@
     },
     {
       "source": "映画.com",
-      "count": 21
+      "count": 22
     },
     {
       "source": "Gizmodo Japan",
       "count": 20
     },
     {
-      "source": "Qiita",
-      "count": 19
+      "source": "Lmaga.jp",
+      "count": 15
     },
     {
-      "source": "Lmaga.jp",
+      "source": "Qiita",
       "count": 15
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "『メルブラ』新作『MELTY BLOOD: TWI-LUMINA』弓塚さつきのキャラPVが公開！トラックや電車を投げまくる",
+      "link": "https://news.denfaminicogamer.jp/news/261231s",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/31 23:12",
+      "importance": 4,
+      "tags": [
+        "新作ゲーム",
+        "話題"
+      ]
+    },
+    {
+      "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
+      "link": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
+      "source": "Gigazine",
+      "published_label": "2026/12/31 23:00",
+      "importance": 4,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "title": "『Fate/EXTRA Record』オープニング映像が公開、主題歌はアーティスト・saeco氏と照井順政氏による「月翳」。ショートギャグアニメ「『Fate/EXTRA Record』岸波白野はわからせたい」の第1話も公開",
+      "link": "https://news.denfaminicogamer.jp/news/261231b",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/31 22:35",
+      "importance": 5,
+      "tags": [
+        "アニメ"
+      ]
+    },
+    {
+      "title": "タイトーのアーケードゲームやガラケー向けゲームを3個まとめてNintendo Switchに移植した「レインボー★パラソルコレクション」プレイレビュー",
+      "link": "https://gigazine.net/news/20261231-rainbow-parasol/",
+      "source": "Gigazine",
+      "published_label": "2026/12/31 21:30",
+      "importance": 4,
+      "tags": [
+        "ゲームハード",
+        "読書",
+        "グルメ",
+        "新作ゲーム"
+      ]
+    },
+    {
+      "title": "生成AIに毎月いくら払える？ 約8割が「0円」と回答",
+      "link": "https://alfalfalfa.com/articles/11157205.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2026/12/31 21:01",
+      "importance": 4,
+      "tags": [
+        "AI",
+        "科学・研究",
+        "生活・社会"
+      ]
+    },
+    {
+      "title": "今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた",
+      "link": "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/",
+      "source": "Gizmodo Japan",
+      "published_label": "2026/12/31 21:00",
+      "importance": 4,
+      "tags": [
+        "AI",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "「お前、タヌキにならねーか？」27年7月放送開始 主人公の化けタヌキ役に矢野奨吾、女性会社員役に鈴代紗弓 メインスタッフも発表",
+      "link": "https://eiga.com/news/20261231/14/",
+      "source": "映画.com",
+      "published_label": "2026/12/31 21:00",
+      "importance": 5,
+      "tags": [
+        "アニメ",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+      "link": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/31 20:37",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "AI",
+        "アプリ"
+      ]
+    },
     {
       "title": "髙市首相「私のなりすましに注意してください」",
       "link": "https://alfalfalfa.com/articles/11157180.html",
@@ -195,97 +285,6 @@
       "importance": 4,
       "tags": [
         "AI"
-      ]
-    },
-    {
-      "title": "韓国発の漫画「よくある令嬢転生だと思ったのに」TVアニメ化決定 メインスタッフも発表",
-      "link": "https://eiga.com/news/20261231/12/",
-      "source": "映画.com",
-      "published_label": "2026/12/31 19:00",
-      "importance": 5,
-      "tags": [
-        "アニメ",
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "お肉まみれのおせち「肉づくし重」を買ってきたので食べてみたよレビュー",
-      "link": "https://gigazine.net/news/20261231-oniku-osechi/",
-      "source": "Gigazine",
-      "published_label": "2026/12/31 18:20",
-      "importance": 4,
-      "tags": [
-        "グルメ",
-        "読書"
-      ]
-    },
-    {
-      "title": "不倫したが親権を得た元嫁がネグレクトするので娘たちが逃げてきたので養ってる、だが養育費は払わねばならない家裁の決定を嘆く呟きがしんどすぎる…どうすりゃいいの？",
-      "link": "https://togetter.com/li/2792953",
-      "source": "Togetter",
-      "published_label": "2026/12/31 17:54",
-      "importance": 4,
-      "tags": [
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "ChromeにもFirefoxにも依存しないブラウザ「Ladybird」のWindows版がついに登場したので使ってみた、BlinkでもGeckoでもない独自エンジン採用ブラウザ",
-      "link": "https://gigazine.net/news/20261231-ladybird-windows/",
-      "source": "Gigazine",
-      "published_label": "2026/12/31 17:49",
-      "importance": 4,
-      "tags": [
-        "テクノロジー",
-        "読書",
-        "グルメ"
-      ]
-    },
-    {
-      "title": "【悲報】貧困の2人死亡 一人は借金でがん治療断念 一人はエアコン買えず脱水症状で",
-      "link": "https://alfalfalfa.com/articles/11157128.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/31 17:15",
-      "importance": 4,
-      "tags": [
-        "医療・薬",
-        "事件・事故",
-        "経済",
-        "生活・社会"
-      ]
-    },
-    {
-      "title": "「RTA in Japan Winter 2026」が閉幕。目隠し『スーパーマリオ64』など7日間で約90タイトルを走り抜ける、次回「RTA in Japan Summer 2027」は2027年8月9日に開催決定",
-      "link": "https://news.denfaminicogamer.jp/news/261231o",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/31 17:04",
-      "importance": 5,
-      "tags": [
-        "車中泊DIY",
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "【悲報】アメリカさん、中国車の販売を2042年まで禁止ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
-      "link": "https://alfalfalfa.com/articles/11157115.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/31 16:00",
-      "importance": 4,
-      "tags": [
-        "国際",
-        "規制・法律",
-        "自動車"
-      ]
-    },
-    {
-      "title": "【無料】舞台『HUNTER×HUNTER』の「THE STAGE 3」が無料公開。高人気のグリード・アイランド編“で、合体”シーンも忠実に再現。2027年1月1日午後12時まで",
-      "link": "https://news.denfaminicogamer.jp/news/261231n",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/31 15:42",
-      "importance": 4,
-      "tags": [
-        "国際",
-        "話題"
       ]
     }
   ],
@@ -316,11 +315,11 @@
     },
     {
       "pair": "アニメ × エンタメ",
-      "count": 11
+      "count": 13
     },
     {
       "pair": "グルメ × 読書",
-      "count": 10
+      "count": 11
     }
   ],
   "gemini_analyses": {
@@ -84218,12 +84217,201 @@
         "活動休止",
         "音楽"
       ]
+    },
+    "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "Muse",
+        "Hermes Agent",
+        "PC Watch",
+        "エージェント"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157056.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "気象予報士",
+        "動画",
+        "ネット話題"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/36348.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "第二次世界大戦",
+        "歴史",
+        "ドイツ",
+        "戦争",
+        "少女"
+      ]
+    },
+    "https://eiga.com/news/20261231/14/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "お前、タヌキにならねーか？",
+        "矢野奨吾",
+        "鈴代紗弓",
+        "テレビアニメ"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231b": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "Fate/EXTRA Record",
+        "リメイク",
+        "新作ゲーム",
+        "アニメ",
+        "主題歌"
+      ]
+    },
+    "https://www.afpbb.com/articles/-/3669631": {
+      "category": "国際",
+      "importance": 4,
+      "keywords": [
+        "トランプ米大統領",
+        "台湾",
+        "半導体輸出規制",
+        "米中関係",
+        "専門家分析"
+      ]
+    },
+    "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "Apple Silicon",
+        "Aurora Silicon",
+        "Linux",
+        "オープンソース"
+      ]
+    },
+    "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271": {
+      "category": "個人開発",
+      "importance": 3,
+      "keywords": [
+        "Claude Code",
+        "M365 Copilot",
+        "Chrome拡張",
+        "アプリ開発",
+        "Qiita"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231s": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "MELTY BLOOD: TWI-LUMINA",
+        "弓塚さつき",
+        "メルブラ",
+        "キャラクターPV"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231m": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "暁のヨナ",
+        "無料公開",
+        "花とゆめ",
+        "マンガ"
+      ]
+    },
+    "https://gigazine.net/news/20261231-oniku-osechi/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "おせち",
+        "肉づくし重",
+        "博多久松",
+        "グルメ",
+        "レビュー"
+      ]
+    },
+    "https://www.gizmodo.jp/article/claude-max-best-buy-2026/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Claude",
+        "サブスク",
+        "AI",
+        "業務効率化"
+      ]
+    },
+    "https://gigazine.net/news/20261231-rainbow-parasol/": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "レインボー★パラソルコレクション",
+        "タイトー",
+        "Nintendo Switch",
+        "アーケードゲーム"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157205.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "生成AI",
+        "利用実態",
+        "調査結果",
+        "NTTドコモ",
+        "モバイル社会研究所"
+      ]
+    },
+    "https://qiita.com/Hiro_lcnc/items/e6fed97f837c82c05795?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "AB-730",
+        "Microsoft Copilot",
+        "資格試験",
+        "勉強方法",
+        "Qiita"
+      ]
+    },
+    "https://www.gizmodo.jp/article/googke-pixel-phone-call-screeening-mnl/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Pixel",
+        "通話スクリーニング",
+        "AI",
+        "スマートフォン"
+      ]
+    },
+    "https://www.bepal.net/archives/748673": {
+      "category": "アウトドア",
+      "importance": 2,
+      "keywords": [
+        "SOUTHERNPORT",
+        "コーナン",
+        "焚火",
+        "サイドテーブル",
+        "BE-PAL"
+      ]
+    },
+    "https://www.bepal.net/archives/749160": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "phenix",
+        "フェニックス",
+        "フラッフィージャケット",
+        "アウトドア",
+        "ジャケット"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは エンタメ で、全体の約17%を占めています。",
-    "テクノロジー 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 59 件で、全体の約20%です。",
+    "最も多いテーマは 話題 で、全体の約16%を占めています。",
+    "エンタメ 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 60 件で、全体の約20%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
