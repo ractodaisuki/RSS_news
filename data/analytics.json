@@ -1,91 +1,89 @@
 {
-  "generated_at": "2026-12-31T00:03:44.503281Z",
-  "generated_label": "2026/12/31 09:03",
+  "generated_at": "2026-12-31T05:56:25.247199Z",
+  "generated_label": "2026/12/31 14:56",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 50,
-    "テクノロジー": 45,
-    "エンタメ": 39,
-    "SNS・ネット": 33,
-    "ゲーム": 28,
-    "Web更新": 25,
+    "エンタメ": 53,
+    "話題": 52,
+    "テクノロジー": 50,
+    "ゲーム": 34,
+    "SNS・ネット": 32,
     "アニメ": 24,
-    "生活・社会": 22,
-    "グラビア": 21,
-    "グルメ": 21,
-    "科学・研究": 21,
-    "AI": 19,
+    "生活・社会": 24,
+    "Web更新": 23,
+    "グラビア": 22,
     "RVパーク": 19,
+    "グルメ": 19,
     "リリース": 19,
     "メディア": 18,
-    "国際": 18,
-    "読書": 18,
-    "ガジェット": 15,
+    "国際": 15,
     "アプリ": 14,
-    "事件・事故": 11,
-    "プログラミング": 10,
-    "政治": 9,
+    "ガジェット": 14,
+    "読書": 14,
+    "科学・研究": 13,
+    "事件・事故": 12,
+    "政治": 12,
+    "AI": 11,
+    "アウトドア": 11,
+    "スポーツ": 11,
     "防災": 9,
     "経済": 8,
-    "アウトドア": 7,
-    "スポーツ": 7,
-    "旅行": 7,
-    "規制・法律": 7,
-    "ビジネス": 6,
-    "セキュリティ": 5,
+    "プログラミング": 7,
+    "ビジネス": 5,
     "災害": 5,
     "自動車": 5,
+    "セキュリティ": 4,
+    "新作ゲーム": 4,
+    "旅行": 4,
+    "規制・法律": 4,
+    "ゲームハード": 3,
     "健康": 3,
-    "新作ゲーム": 3,
-    "ゲームハード": 2,
+    "医療・薬": 3,
+    "金融": 3,
     "個人開発": 2,
     "芸能": 2,
-    "車中泊DIY": 2,
-    "金融": 2,
     "防災・避難": 2,
     "IT": 1,
     "Web開発": 1,
-    "その他": 1,
     "ひもとく": 1,
     "イベント": 1,
     "ベストセラー": 1,
     "ポータブル電源": 1,
-    "医療・薬": 1,
     "広報誌": 1,
     "愛でる": 1
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 35,
-    "Web監視": 25,
+    "はてなブックマーク": 38,
+    "電ファミニコゲーマー": 28,
+    "Web監視": 23,
+    "映画.com": 21,
     "Gizmodo Japan": 20,
-    "Qiita": 20,
-    "電ファミニコゲーマー": 17,
-    "映画.com": 15,
     "BE-PAL": 12,
     "Lmaga.jp": 12,
-    "Gigazine": 11,
+    "Qiita": 11,
+    "ライフハッカー・ジャパン": 11,
+    "Gigazine": 10,
     "ポッカキット": 10,
+    "AUTOMATON": 9,
     "Togetter": 9,
-    "ケータイ Watch": 9,
-    "ライフハッカー・ジャパン": 9,
-    "AUTOMATON": 8,
-    "PC Watch": 7,
-    "窓の杜": 7,
+    "ケータイ Watch": 6,
     "ITmedia NEWS": 5,
-    "WIRED Japan": 5,
-    "Impress Watch": 4,
+    "デイリーポータルZ": 5,
+    "窓の杜": 5,
+    "WIRED Japan": 4,
     "オモコロ": 4,
-    "デイリーポータルZ": 4,
-    "J-CASTトレンド": 1,
+    "PC Watch": 3,
+    "J-CASTトレンド": 2,
+    "Impress Watch": 1,
     "NHK NEWS WEB": 1
   },
   "importance_counts": {
     "1": 4,
-    "2": 63,
-    "3": 181,
-    "4": 33,
-    "5": 19
+    "2": 62,
+    "3": 177,
+    "4": 40,
+    "5": 17
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -108,35 +106,30 @@
     "2026-11-18": 1,
     "2026-12-04": 1,
     "2026-12-24": 1,
-    "2026-12-28": 1,
     "2026-12-29": 1,
-    "2026-12-30": 219,
-    "2026-12-31": 59
+    "2026-12-30": 130,
+    "2026-12-31": 149
   },
   "top_tags": [
     {
+      "tag": "エンタメ",
+      "count": 53
+    },
+    {
       "tag": "話題",
-      "count": 50
+      "count": 52
     },
     {
       "tag": "テクノロジー",
-      "count": 45
-    },
-    {
-      "tag": "エンタメ",
-      "count": 39
-    },
-    {
-      "tag": "SNS・ネット",
-      "count": 33
+      "count": 50
     },
     {
       "tag": "ゲーム",
-      "count": 28
+      "count": 34
     },
     {
-      "tag": "Web更新",
-      "count": 25
+      "tag": "SNS・ネット",
+      "count": 32
     },
     {
       "tag": "アニメ",
@@ -144,7 +137,11 @@
     },
     {
       "tag": "生活・社会",
-      "count": 22
+      "count": 24
+    },
+    {
+      "tag": "Web更新",
+      "count": 23
     }
   ],
   "top_sources": [
@@ -154,145 +151,142 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 35
+      "count": 38
+    },
+    {
+      "source": "電ファミニコゲーマー",
+      "count": 28
     },
     {
       "source": "Web監視",
-      "count": 25
+      "count": 23
+    },
+    {
+      "source": "映画.com",
+      "count": 21
     },
     {
       "source": "Gizmodo Japan",
       "count": 20
     },
     {
-      "source": "Qiita",
-      "count": 20
-    },
-    {
-      "source": "電ファミニコゲーマー",
-      "count": 17
-    },
-    {
-      "source": "映画.com",
-      "count": 15
-    },
-    {
       "source": "BE-PAL",
+      "count": 12
+    },
+    {
+      "source": "Lmaga.jp",
       "count": 12
     }
   ],
   "recent_high_importance": [
     {
-      "title": "米マイアミ大学が「人は移動するほど幸せを感じる」と研究で判明 距離ではなく新しい場所や経験を増やすことが重要と話題に",
-      "link": "https://alfalfalfa.com/articles/11156974.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/31 08:30",
-      "importance": 5,
+      "title": "夜が明けない町で“なくしもの”を探すゲーム『いるかのいるまち -Isolation Dolphin Tank-』Steamで発売開始。静けさに満ちた世界で住人たちはなにを失ってしまったのか",
+      "link": "https://news.denfaminicogamer.jp/news/261231j",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/31 14:11",
+      "importance": 4,
       "tags": [
-        "科学・研究",
-        "生活・社会",
+        "ゲーム"
+      ]
+    },
+    {
+      "title": "ムキムキな「霊夢」「魔理沙」たちが殴り合う東方二次創作ゲーム『東方肉弾幕』製品版がBOOTHにて販売開始。おなじみの少女たちが鍛え上げた肉体とスペルで戦う3D対戦アクション",
+      "link": "https://news.denfaminicogamer.jp/news/261231i",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/31 12:45",
+      "importance": 4,
+      "tags": [
+        "ゲーム"
+      ]
+    },
+    {
+      "title": "『エヴァ』30周年フェスで上映されたアスカ主役の短編アニメ、YouTubeでの公開は2026年12月31日まで。庵野秀明氏が企画・脚本・総監修をつとめる惣流・式波ふたりのアスカが対面する番外編",
+      "link": "https://news.denfaminicogamer.jp/news/261231h",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/31 12:43",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット",
+        "アニメ"
+      ]
+    },
+    {
+      "title": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
+      "link": "https://note.com/suthio/n/n19184f0b19e5",
+      "source": "はてなブックマーク",
+      "published_label": "2026/12/31 12:32",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "AI"
+      ]
+    },
+    {
+      "title": "大人気女性向けノベルゲーム『古書店街の橋姫』と『大穢』の舞台化が決定！『古書店街の橋姫』は2028年1月に上演予定",
+      "link": "https://news.denfaminicogamer.jp/news/261231v",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/31 12:00",
+      "importance": 4,
+      "tags": [
+        "ゲーム",
         "話題"
       ]
     },
     {
-      "title": "泥を体に塗ってカモフラージュする新種のクモが日本の妖怪にちなんで「泥田坊」と名付けられる",
-      "link": "https://gigazine.net/news/20261231-cryptothele-dorotabo-spider/",
-      "source": "Gigazine",
-      "published_label": "2026/12/31 08:00",
-      "importance": 4,
-      "tags": [
-        "科学・研究"
-      ]
-    },
-    {
-      "title": "AIエージェントは「褒めて伸ばす」のが正解なのか？",
-      "link": "https://wired.jp/article/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "source": "WIRED Japan",
-      "published_label": "2026/12/31 08:00",
-      "importance": 4,
-      "tags": [
-        "AI",
-        "ビジネス",
-        "グラビア"
-      ]
-    },
-    {
-      "title": "「定価1万円の最前列を35万円で転売」 STARTO社関連チケットで約760万円を売り上げた女性が明かす高額転売の実態（1/3） | エンタメ ねとらぼ",
-      "link": "https://nlab.itmedia.co.jp/cont/articles/4169111/",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/31 06:15",
-      "importance": 4,
-      "tags": [
-        "エンタメ",
-        "規制・法律"
-      ]
-    },
-    {
-      "title": "【速報】キューバ外相が米国との外交関係断絶を発表 米軍攻撃後の宣言に「そりゃそうなる」「泥沼化しそう」と衝撃広がる【HotComment】",
-      "link": "https://alfalfalfa.com/articles/11156673.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2026/12/31 01:30",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "source": "ITmedia NEWS",
+      "published_label": "2026/12/31 12:00",
       "importance": 5,
       "tags": [
-        "国際"
-      ]
-    },
-    {
-      "title": "「スマホ法」施行1年、小林史明議員に聞く――公式サイトへの外部誘導は手数料なしに、民間の“一歩”も期待",
-      "link": "https://k-tai.watch.impress.co.jp/docs/interview/2168773.html",
-      "source": "ケータイ Watch",
-      "published_label": "2026/12/31 00:00",
-      "importance": 4,
-      "tags": [
-        "ガジェット",
+        "科学・研究",
         "AI",
-        "テクノロジー",
-        "規制・法律"
+        "生活・社会"
       ]
     },
     {
-      "title": "“ウメハラ”初の単独長編ドキュメンタリー映画『ReBEAST』が公開延期。2027年1月29日から「2027年公開予定」に変更",
-      "link": "https://news.denfaminicogamer.jp/news/261230q",
+      "title": "「やよい軒」2026年に一番売れた定食は？ 昨年に続き…ランキングで不動の1位を発表",
+      "link": "https://www.lmaga.jp/news/2026/12/1134771/",
+      "source": "Lmaga.jp",
+      "published_label": "2026/12/31 11:30",
+      "importance": 5,
+      "tags": [
+        "話題",
+        "グルメ"
+      ]
+    },
+    {
+      "title": "【SCP】Dクラス職員として「サイト-13」を調査する協力型ホラーゲーム『SCP: Insanity』発表。2027年第1四半期にSteamにて早期アクセスを予定",
+      "link": "https://news.denfaminicogamer.jp/news/261231f",
       "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/30 23:49",
+      "published_label": "2026/12/31 11:26",
       "importance": 4,
       "tags": [
-        "エンタメ"
+        "ゲーム"
       ]
     },
     {
-      "title": "月と地球を結ぶSpaceXの月通信ネットワーク「LunarLink」計画",
-      "link": "https://gigazine.net/news/20261230-spacex-lunarlink/",
+      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
+      "link": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
       "source": "Gigazine",
-      "published_label": "2026/12/30 23:40",
+      "published_label": "2026/12/31 11:00",
       "importance": 4,
       "tags": [
-        "テクノロジー",
-        "アプリ"
+        "科学・研究",
+        "生活・社会"
       ]
     },
     {
-      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
-      "link": "https://gigazine.net/news/20261230-open-notebook/",
-      "source": "Gigazine",
-      "published_label": "2026/12/30 23:00",
-      "importance": 5,
+      "title": "【無料】アニメ『アイドルマスター』全25話の無料公開がYouTubeにてスタート。同じく無料公開中のアニメ『デレマス』とあわせて2作品を楽しめる",
+      "link": "https://news.denfaminicogamer.jp/news/261231d",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2026/12/31 10:06",
+      "importance": 4,
       "tags": [
-        "AI",
+        "SNS・ネット",
+        "アニメ",
         "グラビア",
-        "テクノロジー",
-        "読書"
-      ]
-    },
-    {
-      "title": "【心理テスト】2027年のうちに訪れたい、あなたの「開運神社」診断",
-      "link": "https://www.lifehacker.jp/article/2612_psychological_test_shrine/",
-      "source": "ライフハッカー・ジャパン",
-      "published_label": "2026/12/30 23:00",
-      "importance": 4,
-      "tags": [
-        "医療・薬",
-        "旅行"
+        "ゲーム"
       ]
     }
   ],
@@ -322,8 +316,8 @@
       "count": 18
     },
     {
-      "pair": "アニメ × ゲーム",
-      "count": 10
+      "pair": "アニメ × エンタメ",
+      "count": 12
     },
     {
       "pair": "RVパーク × 防災",
@@ -83282,12 +83276,261 @@
         "皮肉",
         "トラブル"
       ]
+    },
+    "https://www.po-kaki-to.com/archives/36045.html": {
+      "category": "エンタメ",
+      "importance": 1,
+      "keywords": [
+        "ポッカキット",
+        "流出動画",
+        "アダルト"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157060.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "女の子",
+        "可愛い",
+        "画像",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156698.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "榮倉奈々",
+        "画像",
+        "話題",
+        "エンタメ"
+      ]
+    },
+    "https://gigazine.net/news/20261231-jumbo-takarakuji-1134/": {
+      "category": "話題",
+      "importance": 3,
+      "keywords": [
+        "年末ジャンボ宝くじ",
+        "宝くじ",
+        "当せん番号",
+        "抽選"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/31/2000004461/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "ChatGPT",
+        "Google検索",
+        "生成AI",
+        "学習効果",
+        "研究"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1134771/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "やよい軒",
+        "定食",
+        "ランキング",
+        "年間販売数"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/kikakuthetower/261231k": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "七つの大罪：Origin",
+        "メリオダス",
+        "アップデート",
+        "新作ゲーム",
+        "スマホゲーム"
+      ]
+    },
+    "https://x.com/SpidermanMovieJ/status/2138297897859059728": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "スパイダーマン",
+        "日本レコード大賞",
+        "Mrs. GREEN APPLE",
+        "誤投稿",
+        "謝罪"
+      ]
+    },
+    "https://eiga.com/news/20261231/3/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "映画会社",
+        "興行成績",
+        "通信簿",
+        "A24",
+        "米バラエティ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157027.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "見世物小屋",
+        "頭のない少女オルガ",
+        "1930年代",
+        "都市伝説"
+      ]
+    },
+    "https://note.com/suthio/n/n19184f0b19e5": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "ソフトウェア開発",
+        "生産性",
+        "ソフトウェアエンジニア"
+      ]
+    },
+    "https://studiomasakaki.com/articles/13180167/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AIエージェント",
+        "セキュリティ",
+        "自衛策"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2612/31/2000004474/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Genspark",
+        "SecondBrain VoicePad",
+        "音声入力",
+        "AI",
+        "ガジェット"
+      ]
+    },
+    "https://gigazine.net/news/20261231-cio-smartcoby-slim-ii-wireless-2-ss5k/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "モバイルバッテリー",
+        "CIO",
+        "MagSafe",
+        "半固体バッテリー"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231h": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "エヴァンゲリオン",
+        "アスカ",
+        "庵野秀明",
+        "短編アニメ",
+        "30周年フェス"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231f": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "SCP",
+        "ホラーゲーム",
+        "Steam",
+        "早期アクセス",
+        "SCP: Insanity"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231d": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "アイドルマスター",
+        "アニメ",
+        "無料公開",
+        "デレマス",
+        "YouTube"
+      ]
+    },
+    "https://figlab-practice.shrewdlyre16.chatgpt.site/": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "認知行動療法",
+        "セルフケア",
+        "メンタルヘルス",
+        "ツール"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231v": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "古書店街の橋姫",
+        "大穢",
+        "舞台化",
+        "ノベルゲーム"
+      ]
+    },
+    "https://dailyportalz.jp/kiji/best_internet_article_2026": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "デイリーポータルZ",
+        "インターネット",
+        "話題",
+        "コラム"
+      ]
+    },
+    "https://www.docswell.com/s/3402128/K3JP6M-2026-12-29-214841": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "形式検証",
+        "プログラミング",
+        "ソフトウェア"
+      ]
+    },
+    "https://www.cnn.co.jp/usa/35257164.html": {
+      "category": "国際",
+      "importance": 4,
+      "keywords": [
+        "CIA",
+        "キューバ",
+        "ドローン",
+        "アメリカ",
+        "トランプ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157099.html": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "天皇陛下",
+        "高市早苗",
+        "政治",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157023.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "島崎遥香",
+        "元AKB48",
+        "ぱるる",
+        "芸能人"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは 話題 で、全体の約17%を占めています。",
-    "テクノロジー 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 52 件で、全体の約17%です。",
+    "最も多いテーマは エンタメ で、全体の約18%を占めています。",
+    "話題 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 57 件で、全体の約19%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
