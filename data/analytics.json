@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-31T05:56:25.247199Z",
-  "generated_label": "2026/12/31 14:56",
+  "generated_at": "2026-12-31T06:02:53.938571Z",
+  "generated_label": "2026/12/31 15:02",
   "total_articles": 300,
   "tag_counts": {
     "エンタメ": 53,
     "話題": 52,
     "テクノロジー": 50,
     "ゲーム": 34,
-    "SNS・ネット": 32,
+    "SNS・ネット": 31,
     "アニメ": 24,
     "生活・社会": 24,
     "Web更新": 23,
     "グラビア": 22,
+    "グルメ": 21,
     "RVパーク": 19,
-    "グルメ": 19,
     "リリース": 19,
     "メディア": 18,
-    "国際": 15,
+    "国際": 16,
+    "読書": 15,
     "アプリ": 14,
-    "ガジェット": 14,
-    "読書": 14,
-    "科学・研究": 13,
+    "ガジェット": 13,
     "事件・事故": 12,
     "政治": 12,
+    "科学・研究": 12,
     "AI": 11,
     "アウトドア": 11,
     "スポーツ": 11,
@@ -61,18 +61,18 @@
     "Gizmodo Japan": 20,
     "BE-PAL": 12,
     "Lmaga.jp": 12,
+    "Gigazine": 11,
     "Qiita": 11,
     "ライフハッカー・ジャパン": 11,
-    "Gigazine": 10,
     "ポッカキット": 10,
     "AUTOMATON": 9,
     "Togetter": 9,
     "ケータイ Watch": 6,
     "ITmedia NEWS": 5,
     "デイリーポータルZ": 5,
-    "窓の杜": 5,
     "WIRED Japan": 4,
     "オモコロ": 4,
+    "窓の杜": 4,
     "PC Watch": 3,
     "J-CASTトレンド": 2,
     "Impress Watch": 1,
@@ -81,8 +81,8 @@
   "importance_counts": {
     "1": 4,
     "2": 62,
-    "3": 177,
-    "4": 40,
+    "3": 176,
+    "4": 41,
     "5": 17
   },
   "daily_counts": {
@@ -107,8 +107,8 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-29": 1,
-    "2026-12-30": 130,
-    "2026-12-31": 149
+    "2026-12-30": 127,
+    "2026-12-31": 152
   },
   "top_tags": [
     {
@@ -129,7 +129,7 @@
     },
     {
       "tag": "SNS・ネット",
-      "count": 32
+      "count": 31
     },
     {
       "tag": "アニメ",
@@ -179,6 +179,19 @@
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+      "link": "https://gigazine.net/news/20261231-crawl4ai/",
+      "source": "Gigazine",
+      "published_label": "2026/12/31 15:00",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "読書",
+        "グルメ",
+        "アプリ"
+      ]
+    },
     {
       "title": "夜が明けない町で“なくしもの”を探すゲーム『いるかのいるまち -Isolation Dolphin Tank-』Steamで発売開始。静けさに満ちた世界で住人たちはなにを失ってしまったのか",
       "link": "https://news.denfaminicogamer.jp/news/261231j",
@@ -274,19 +287,6 @@
       "tags": [
         "科学・研究",
         "生活・社会"
-      ]
-    },
-    {
-      "title": "【無料】アニメ『アイドルマスター』全25話の無料公開がYouTubeにてスタート。同じく無料公開中のアニメ『デレマス』とあわせて2作品を楽しめる",
-      "link": "https://news.denfaminicogamer.jp/news/261231d",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/31 10:06",
-      "importance": 4,
-      "tags": [
-        "SNS・ネット",
-        "アニメ",
-        "グラビア",
-        "ゲーム"
       ]
     }
   ],
@@ -83525,12 +83525,453 @@
         "ぱるる",
         "芸能人"
       ]
+    },
+    "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "AlphaFold",
+        "タンパク質構造予測",
+        "数学者",
+        "科学研究"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231i": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "東方肉弾幕",
+        "東方Project",
+        "二次創作ゲーム",
+        "3D対戦アクション",
+        "BOOTH"
+      ]
+    },
+    "https://gigazine.net/news/20261231-gigazine-kindle-ranking-2026/": {
+      "category": "読書",
+      "importance": 2,
+      "keywords": [
+        "GIGAZINE",
+        "Kindle",
+        "ランキング",
+        "電子書籍",
+        "2026年"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231j": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "いるかのいるまち",
+        "Steam",
+        "インディーゲーム",
+        "電ファミニコゲーマー"
+      ]
+    },
+    "https://gigazine.net/news/20261231-crawl4ai/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIエージェント",
+        "スクレイピング",
+        "Crawl4AI",
+        "オープンソース",
+        "データ抽出"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-evopower-system-neo-review/": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "スティック掃除機",
+        "Shark",
+        "EVOPOWER SYSTEM NEO+",
+        "ロボット掃除機",
+        "家電レビュー"
+      ]
+    },
+    "https://eiga.com/news/20261231/6/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "アニメビジネス",
+        "映画ちいかわ",
+        "超かぐや姫！",
+        "アニメスタジオ買収",
+        "数土直志"
+      ]
+    },
+    "https://president.jp/articles/-/125621": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "神亀酒造",
+        "藤沢とちぎや",
+        "平井順一",
+        "酒販店",
+        "日本酒"
+      ]
+    },
+    "https://www.bepal.net/archives/717006": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "2人用タープ",
+        "デュオキャンプ",
+        "コールマン",
+        "キャンプ道具",
+        "BE-PAL"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156982.html": {
+      "category": "SNS・ネット",
+      "importance": 3,
+      "keywords": [
+        "LUUP",
+        "ひき逃げ",
+        "アカウント停止",
+        "炎上",
+        "シェアサイクル"
+      ]
+    },
+    "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "Mac",
+        "不具合",
+        "外観モード",
+        "ウィンドウ",
+        "パフォーマンス低下"
+      ]
+    },
+    "https://eiga.com/news/20261231/4/": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "Netflix",
+        "アニメ",
+        "おすすめ",
+        "一気見",
+        "配信"
+      ]
+    },
+    "https://eiga.com/news/20261231/2/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "星旅少年",
+        "坂月さかな",
+        "TVアニメ化",
+        "潘めぐみ",
+        "亜細亜堂"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2168593.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "特殊詐欺",
+        "スマホ",
+        "番号偽装",
+        "SIM悪用",
+        "セキュリティ対策"
+      ]
+    },
+    "https://qiita.com/piijey/items/5e60a15028b305d2f285?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIくささ",
+        "slop",
+        "生成AI",
+        "Qiita",
+        "文章"
+      ]
+    },
+    "https://www.j-cast.com/trend/2026/12/31520096.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "トミカ",
+        "タカラトミー",
+        "福宴トミカ",
+        "おせち料理"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1135233/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "福袋",
+        "築地銀だこ",
+        "たこ焼き",
+        "お得情報"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155682.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "女子アナ",
+        "新人",
+        "写真",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156979.html": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "雪印コーヒー",
+        "値上げ",
+        "話題",
+        "飲料"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/kikakuthetower/261231x": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "ブラウザゲーム",
+        "無料ゲーム",
+        "インディーゲーム",
+        "SNS話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157059.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "女子アナ",
+        "グラビアアイドル",
+        "衣装交換",
+        "ネット騒然"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11155982.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "高野麻里佳",
+        "声優",
+        "美人",
+        "ファンアプリ"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/36048-2.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "ポッカキット",
+        "動画",
+        "話題"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/36118-2.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "ポッカキット",
+        "ショッキングサイト",
+        "インターネット",
+        "SNS・ネット",
+        "海外"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/36249.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "リビア砂漠",
+        "気温58℃",
+        "行方不明",
+        "事件・事故"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/36050.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "映画",
+        "女優",
+        "動画",
+        "エンタメ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157081.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "プロレスラー",
+        "合コン",
+        "女子プロレスラー",
+        "スポーツ"
+      ]
+    },
+    "https://note.com/kaien/n/nc8cf8e877195": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "若者",
+        "フィクション",
+        "ヒット作",
+        "必然性の美学",
+        "エンタメ"
+      ]
+    },
+    "https://www.bepal.net/archives/765744": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "ゆず",
+        "調味料",
+        "レシピ",
+        "さしすせそ",
+        "BE-PAL"
+      ]
+    },
+    "https://eiga.com/news/20261231/17/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ロボット・ドリームズ",
+        "Eテレ",
+        "地上波初放送",
+        "アニメ映画"
+      ]
+    },
+    "https://www.bepal.net/archives/606107": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "キャンプ",
+        "コット",
+        "簡易ベッド",
+        "アウトドア",
+        "売れ筋ランキング"
+      ]
+    },
+    "https://togetter.com/li/2792417": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "コミケ",
+        "東横INN",
+        "コスプレ",
+        "金券"
+      ]
+    },
+    "https://pc.watch.impress.co.jp/docs/topic/feature/2168688.html": {
+      "category": "自動車",
+      "importance": 3,
+      "keywords": [
+        "スズキ",
+        "e SKY",
+        "EV",
+        "軽自動車",
+        "電費"
+      ]
+    },
+    "https://www.bepal.net/archives/760009": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "スノーピーク",
+        "ジャーナルスタンダード",
+        "ダウンジャケット",
+        "アウトドア"
+      ]
+    },
+    "https://www.fnn.jp/articles/-/1180917": {
+      "category": "国際",
+      "importance": 4,
+      "keywords": [
+        "トランプ大統領",
+        "キューバ",
+        "軍事攻撃",
+        "模型",
+        "国際情勢"
+      ]
+    },
+    "https://anond.hatelabo.jp/20261230233652": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIエージェント",
+        "プログラマ",
+        "コーディング",
+        "ITエンジニア"
+      ]
+    },
+    "https://www.bepal.net/archives/766452": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "キャンプギア",
+        "BE-PALアウトドアアワード",
+        "アウトドア",
+        "野外道具"
+      ]
+    },
+    "https://togetter.com/li/2792473": {
+      "category": "生活・社会",
+      "importance": 2,
+      "keywords": [
+        "ホテル",
+        "トラブル",
+        "接客",
+        "SNS・ネット",
+        "体験談"
+      ]
+    },
+    "https://eiga.com/news/20261231/5/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "アベンジャーズ ドゥームズデイ",
+        "マーベル",
+        "ネタバレ対策",
+        "映画"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11156981.html": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "ミスド",
+        "食べ放題",
+        "ミスタードーナツ",
+        "話題"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-holiday-office-hours-best-toys-2026/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "電子工作",
+        "知育玩具",
+        "音楽",
+        "ガジェット",
+        "クリスマスプレゼント"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-how_to_set_goals_continue-xnl/": {
+      "category": "生活・社会",
+      "importance": 2,
+      "keywords": [
+        "目標の立て方",
+        "習慣化",
+        "目標設定",
+        "継続のコツ"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは エンタメ で、全体の約18%を占めています。",
     "話題 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 57 件で、全体の約19%です。",
+    "重要度4以上の記事は 58 件で、全体の約19%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
