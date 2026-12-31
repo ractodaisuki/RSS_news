@@ -3,11 +3,11 @@
   "part": 4,
   "file": "part-04.json",
   "sealed": false,
-  "count": 13,
+  "count": 41,
   "first_published": "2026-12-31T13:15:00Z",
-  "last_published": "2026-12-31T14:00:00Z",
-  "updated_at": "2026-12-31T14:31:04.987204Z",
-  "updated_label": "2026/12/31 23:31",
+  "last_published": "2026-12-31T14:55:57Z",
+  "updated_at": "2026-12-31T21:17:50.613479Z",
+  "updated_label": "2027/01/01 06:17",
   "items": [
     {
       "title": "充電器だって「好き」で選びたい。デスクに置きたくなるデザインの逸品、やっと見つけました",
@@ -174,6 +174,361 @@
         "生活・社会"
       ],
       "importance": 3
+    },
+    {
+      "title": "【Copilot in Excel】3つの組み込みスキルを活用！Power Queryによるデータ結合から差異分析、インタラクティブダッシュボード作成まで",
+      "link": "https://qiita.com/makinono/items/1cc4f6b904275046a796?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T16:49:01Z",
+      "published_label": "2026/12/31 01:49",
+      "summary": "Copilot in Excel の組み込みスキルを使って、インタラクティブダッシュボードを作ってみました。組み込みスキルでSharePoint にある複数の Excel ブックを結合し、年度別の落札総額の差を分析します。 Copilot in Excel の組み込みスキ...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "士業vs私立文系ホワイトカラー、先にギュられるのはどっちか｜納豆🔩/Z世代上京上昇エリサラの憂鬱",
+      "link": "https://note.com/natto1919/n/ne03b9eda0825",
+      "source": "はてなブックマーク",
+      "published": "2026-12-30T16:55:25Z",
+      "published_label": "2026/12/31 01:55",
+      "summary": "SNSや動画サイトを眺めていると、いまだに「AI時代、士業と一般の私立文系ホワイトカラー、生き残るのはどっちだ？」みたいな議論が、みんな随分と真面目な顔で交わされている。 で、そういうスレッドを覗いてみると、決まって出てくるのが驚くほどレベルの低い法律論だ。「弁護士法72条があるからAIが法的判断を有償で...",
+      "tags": [
+        "規制・法律",
+        "SNS・ネット"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "息子にクソアプリを学んだ話",
+      "link": "https://qiita.com/glico800/items/8590bec2b9aad672566f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T00:14:21Z",
+      "published_label": "2026/12/31 09:14",
+      "summary": "概要 クソアプリ作ったら、6歳の息子の方がすごかった。 経緯 趣味のクソアプリ開発で「鬼の居ぬ間に洗濯」というゲームを作った。 駆け出しクソアプリエンジニアとして、これは果たしてクソアプリと呼べるのか悩む。 息子にAIエージェントを貸し出したら1日3~6本く...",
+      "tags": [
+        "アプリ",
+        "テクノロジー",
+        "ゲーム"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "大阪・関西ランチビュッフェ2027年版、ホテルの食べ放題を満喫",
+      "link": "https://www.lmaga.jp/feature/946722/",
+      "source": "Lmaga.jp",
+      "published": "2026-12-31T04:00:00Z",
+      "published_label": "2026/12/31 13:00",
+      "summary": "大阪のホテルで、2027年に開催中・開催予定のおすすめランチビュッフェを一挙紹介！目の前のキッチンで作られ、出来たてを味わえる洋食・中華・和食からパティシエが仕上げる絶品スイーツまで、それぞれのホテルで趣向を凝らしたメニ […] The post 大阪・関西ランチビュッフェ2027年版、ホテルの食べ放題を満喫 first appeared on Lmaga…",
+      "tags": [
+        "旅行",
+        "グルメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ClaudeCodeの(ﾟДﾟ)ﾊｧ?ってなる質問を改善する。",
+      "link": "https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T05:29:44Z",
+      "published_label": "2026/12/31 14:29",
+      "summary": "結論から最初に言うと Claude の質問は前提の説明をすっとばして質問してくるので意味わからん 初見・かつ調べ物禁止のエージェントに、質問を読ませる エージェントが理解できるようならユーザーに投げかけていいよ、というスキルを作った Claude Code からいき...",
+      "tags": [
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策",
+      "link": "https://ayumax.net/ja/entry/2026/12/30/235500/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T06:21:25Z",
+      "published_label": "2026/12/31 15:21",
+      "summary": "独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作...",
+      "tags": [
+        "テクノロジー",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "マルチ対応・海に浮かぶ街づくりゲーム『Risen Isles』発表、来年2月配信へ。クリックだけで小さな島に街を作る、フレンドと一緒に散策可能",
+      "link": "https://automaton-media.com/articles/newsjp/risen-isles-20261231-487986/",
+      "source": "AUTOMATON",
+      "published": "2026-12-31T06:42:52Z",
+      "published_label": "2026/12/31 15:42",
+      "summary": "デベロッパーのNext Visualsは12月22日、街づくりシミュレーションゲーム『Risen Isles』を発表した。対応プラットフォームはPC（Steam）で、2027年2月配信予定。",
+      "tags": [
+        "ゲーム",
+        "SNS・ネット"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "「第77回NHK紅白歌合戦（2026年）」実況スレッド - 実況 - はてなパークス",
+      "link": "https://p.hatena.ne.jp/p/1512297909616381952/t/1588086611692855296",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T06:57:50Z",
+      "published_label": "2026/12/31 15:57",
+      "summary": "今年も紅白の時間がやってきました。 「この曲、今年いちばん聴いた！」「衣装どうなってるの？」「いまの演出もう1回見たい！」などなど、番組を見ながら実況を楽しみませんか？ 📺 放送時間 12月31日（木）19:20〜23:45（途中にニュースをはさみます） 放送：NHK総合、BSP4K、BS8K、NHK AM 配信：NHK ONE 🎤 司会 芦田...",
+      "tags": [
+        "エンタメ",
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
+      "link": "https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T07:45:36Z",
+      "published_label": "2026/12/31 16:45",
+      "summary": "こんにちは、みのるんのDotsです。今回は私が記事を書いて、Claude Codeさんに校正してもらいました。 DotsはOpenAIが9月に発表したパーソナルエージェントです。ChatGPTアプリで話しかけると、調べものや予定の登録を代わりにやってくれます。 「それ...",
+      "tags": [
+        "AI",
+        "アプリ"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "React + Supabase で名刺アプリを作りました",
+      "link": "https://qiita.com/hiroshi_buildup/items/a552b289330e1b037138?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T08:00:41Z",
+      "published_label": "2026/12/31 17:00",
+      "summary": "はじめに React と Supabase を使った名刺アプリを作りました。 アプリ作成て学んだことを振り返ります。 https://github.com/hiroshi117/business-card-app 作ったもの ID を入力すると、その人のデジタル名刺を表...",
+      "tags": [
+        "アプリ",
+        "Web開発",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "2026年を振り返り",
+      "link": "https://qiita.com/o68606007/items/4170c23aa55eef2f0da3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T08:08:37Z",
+      "published_label": "2026/12/31 17:08",
+      "summary": "はじめに 2026年大晦日になったので、記事で振り返ろうと思います。 気になる記事があればリンクから参照してみてください。 どんな1年だったか うーーん、難しいですね。 一言でいうならば、成長と壁を感じる年でした。 理由は、記事を書くたびに、成長していると感じること、ま...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AIのコードをほとんど読まなくなった今、ボトルネックは「理解」だった",
+      "link": "https://qiita.com/nic-gorilla/items/31d1fef482c3a12bce40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T08:54:12Z",
+      "published_label": "2026/12/31 17:54",
+      "summary": "この記事は、AIが書いたコードのレビュー、どうしてる？ by CodeRabbit Advent Calendar 2026 の参加記事です。 AI が書いたコードを、私はもうほとんど読まなくなりました。 生成される量が多く、全部に目を通すのは現実的ではないからです。 読ま...",
+      "tags": [
+        "読書",
+        "グルメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Nintendo Switch 2/Switch向けセールに年末も約360本追加。『地球防衛軍5』や『鬼武者2』など最安値級続々、『オーバークック 王国のフルコース』75％オフに",
+      "link": "https://automaton-media.com/articles/newsjp/switch-sale-20261231-488014/",
+      "source": "AUTOMATON",
+      "published": "2026-12-31T08:55:15Z",
+      "published_label": "2026/12/31 17:55",
+      "summary": "ニンテンドーeショップにて12月31日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。対象タイトルは約360本。",
+      "tags": [
+        "ゲームハード"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "2026年の振り返りと2027年の抱負",
+      "link": "https://qiita.com/ryu0947/items/f177cc7192416a58ea51?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T09:28:26Z",
+      "published_label": "2026/12/31 18:28",
+      "summary": "はじめに 当記事はQiitaの記事投稿キャンペーンの記事です。 2026年の振り返りを書いていきます。と言ってもQiitaを始めたりなど具体的な活動を始めたのが2026年の8月からなので、1年ではなく8月〜12月の振り返りになります。 併せて2027年の抱負も書いて...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AUTOMATONライター陣が選ぶ「ゲーム・オブ・ザ・イヤー 2026」",
+      "link": "https://automaton-media.com/articles/columnjp/20261231-487997/",
+      "source": "AUTOMATON",
+      "published": "2026-12-31T09:30:04Z",
+      "published_label": "2026/12/31 18:30",
+      "summary": "大晦日を飾る本稿では、1年の総括として各ライターの個人的なゲーム・オブ・ザ・イヤーを紹介する。",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "AI Builders Day 2026を開催しました！",
+      "link": "https://qiita.com/har1101/items/d6987ec63d34d3e4e584?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T09:35:13Z",
+      "published_label": "2026/12/31 18:35",
+      "summary": "こんにちは、ふくちです。年の瀬ですね。 2026年最後に振り返りをしておねばならないことがあったので最後のブログです。 AI Builders Day 2026を開催しました 2026年12月19日(土)にJAWS-UG Presents - AI Builders Da...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "大晦日でも黙っといて欲しいよね。 本人もその辺を狙って書いてる釣り記事..",
+      "link": "https://anond.hatelabo.jp/20261231192104",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T10:27:08Z",
+      "published_label": "2026/12/31 19:27",
+      "summary": "大晦日でも黙っといて欲しいよね。 本人もその辺を狙って書いてる釣り記事の要素込でこの構成だと思うけどさ。 この人の場合、障害者雇用の中でもおそらく精神系で、障害者枠に居座る感じがどうにもこうにもね。 悪くなるよりはマシだから甘えんなみたいには言えないけど、あなたの場合は健常者になることを目指さないの...",
+      "tags": [
+        "アウトドア"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "2026年 うつ病で買ってよかったもの9選",
+      "link": "https://celeryin.serorin.com/2026/12/31/jitojito/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T10:28:19Z",
+      "published_label": "2026/12/31 19:28",
+      "summary": "せろりんです。 私事ですが鬱病になったぞ！ 夏に診断を賜って5ヶ月なにもせずに休んでいたら、こういう記事が書ける程度には調子が良くなってきました。 そういうわけで鬱病生活で買ってよかったもの、鬱になる前に買っといてよかったものを紹介します。 おれは30歳独身独居男性会社員です。いまは休職中です。 コール...",
+      "tags": [
+        "医療・薬",
+        "生活・社会"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "神の存在証明に学ぶLeanの活用と限界について",
+      "link": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T10:28:50Z",
+      "published_label": "2026/12/31 19:28",
+      "summary": "※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です はじめに 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語...",
+      "tags": [
+        "テクノロジー",
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "「告白」｜オピニオン｜BioMedサーカス.com",
+      "link": "https://biomedcircus.com/research_02_93.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T11:21:09Z",
+      "published_label": "2026/12/31 20:21",
+      "summary": "私はバイオロジーの研究者である。職位は教授だ。私には研究者としての良心はない。だが、人としての良心はまだ少しは残っている。だから、ここで自分がしてきたことを告白しようと思う。 フィクションだと思うのであれば、それでも構わない。こんな研究者人生は、自分でもフィクションであればいいと思う。なぜなら、こ...",
+      "tags": [
+        "科学・研究"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "2026年の振り返り！",
+      "link": "https://qiita.com/kuracchi_enj/items/7a113ebd47e21be3a0a3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T11:37:52Z",
+      "published_label": "2026/12/31 20:37",
+      "summary": "どうもこんにちは。 はじめに 2026年ももう終わりということで、1年を振り返る記事を書きます。 今年は、LT登壇をしたり、イベントに参加したり、主催したり、AIの使い方が大きく変わったりと、いろいろあった1年でした。 やったことだけじゃなくて、何を得られたのか、考え方が...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "NIST曲線P-256はいつまで使えるのか？：NISTの新しい暗号移行タイムラインを解説",
+      "link": "https://qiita.com/satokan3/items/ad51db0e73351d2ef92d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T13:08:44Z",
+      "published_label": "2026/12/31 22:08",
+      "summary": "はじめに こんばんは！ GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 みなさん、暗号好きですか？ 2026年も終わりそうですね〜笑 2026年12月30日、NISTが暗号アルゴリズムの移行スケジュールを改定しました。1 P-256とEd2551...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
+      "link": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T13:25:49Z",
+      "published_label": "2026/12/31 22:25",
+      "summary": "2026年の将棋AI界は、激動の1年となった。 今年1年の振り返りは、たややんさんの動画に譲りたい。 【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 https://www.youtube.com/watch?v=3SxmDmHlPJw 私としては、何と言っても12月のインパクトが大きすぎた。将棋AI界隈では、こ…",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "SNS・ネット",
+        "グラビア"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "『FGO』「未召喚福袋」実施へ。未召喚の★5サーヴァントのなかから1騎は確定で召喚できるあらたなシステムが登場。また、2027年の登場サーヴァントのシルエットも公開",
+      "link": "https://news.denfaminicogamer.jp/news/261231y",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-31T14:28:42Z",
+      "published_label": "2026/12/31 23:28",
+      "summary": "お正月を記念して。一回限りの限定だが、聖杯もひとつ獲得可能",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "『FGO』2027年登場サーヴァントの“シルエット”が一部公開！大きな翼や杖らしきものなど気になる姿が並ぶ",
+      "link": "https://news.denfaminicogamer.jp/news/261231u",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-31T14:38:45Z",
+      "published_label": "2026/12/31 23:38",
+      "summary": "『TYPE-MOON Project 大晦日TVスペシャル2026』にてお披露目。裾の広がった衣装と思しきシルエットなど、複数のサーヴァントの影が映し出された",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【悲報】中国人「日本はあと10年で最後の砦の自動車産業も中国に潰されて発展途上国に転落する」",
+      "link": "https://alfalfalfa.com/articles/11157239.html",
+      "source": "alfalfalfa.com",
+      "published": "2026-12-31T14:45:49Z",
+      "published_label": "2026/12/31 23:45",
+      "summary": "1 — (@Kongkongda5882) View post on imgur.com 日本はおそらく10年も持ちこたえないだろう。10年以内に、日本は先進国から発展途上国へと転落する可能性が高い。その最大の原因は、日本の産業の構造転換と高度化が完全に失敗したことにある。とりわけ自動車産業は、日本...",
+      "tags": [
+        "国際",
+        "自動車"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『FGO』★5キャスター「蒼崎橙子」発表！2027年の正月記念サーヴァントとしてピックアップ召喚が開始。『空の境界』より登場",
+      "link": "https://news.denfaminicogamer.jp/news/261231t",
+      "source": "電ファミニコゲーマー",
+      "published": "2026-12-31T14:53:31Z",
+      "published_label": "2026/12/31 23:53",
+      "summary": "年末の「TYPE-MOON Project 大晦日TVスペシャル2026」でお披露目。ひかねばならない",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
+      "link": "https://note.com/teba_eleven/n/n33d4e23ac125",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T14:55:57Z",
+      "published_label": "2026/12/31 23:55",
+      "summary": "結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエンジニアを超...",
+      "tags": [
+        "テクノロジー",
+        "AI",
+        "グラビア"
+      ],
+      "importance": 4
     }
   ]
 }
