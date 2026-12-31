@@ -3,11 +3,11 @@
   "part": 4,
   "file": "part-04.json",
   "sealed": false,
-  "count": 58,
+  "count": 64,
   "first_published": "2026-12-30T11:30:46Z",
-  "last_published": "2026-12-30T13:08:49Z",
-  "updated_at": "2026-12-31T05:56:25.201271Z",
-  "updated_label": "2026/12/31 14:56",
+  "last_published": "2026-12-30T14:09:16Z",
+  "updated_at": "2026-12-31T11:16:12.374702Z",
+  "updated_label": "2026/12/31 20:16",
   "items": [
     {
       "title": "【速報】水谷隼さん、億り人へ",
@@ -741,6 +741,80 @@
         "健康"
       ],
       "importance": 4
+    },
+    {
+      "title": "日本語プログラミング言語なでしこ２互換実装(C#. NETCore版)の現地点（改定）",
+      "link": "https://qiita.com/mylifewithviolin/items/379f4ed51039f44bbd2a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T07:06:03Z",
+      "published_label": "2026/12/30 16:06",
+      "summary": "はじめに 日本語プログラミング言語なでしこ２(C#. NETmono版)のC#. NETCore版互換実装を進めています。いったん互換実装のゴールを言語仕様（内部仕様）として策定いたしまして、現実装がそれに鑑みてどの程度進行しているのかを診断して、その後実装案をv2に改定...",
+      "tags": [
+        "プログラミング",
+        "医療・薬"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "日本語プログラミング言語なでしこでもデバッガでステップ実行したい！（なでしこ２互換コンパイラDAPをコードエディタ連携PoC）",
+      "link": "https://qiita.com/mylifewithviolin/items/3e91b374516ade0f43a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T07:28:38Z",
+      "published_label": "2026/12/30 16:28",
+      "summary": "はじめに 日本語プログラミング言語なでしこユーザーのみなさまは「日本語プログラミング言語なでしこでもデバッガでステップ実行したい！」と思われたことはございませんか？ 日本語プログラミング言語なでしこ２(C#. NETmono版)のC#. NETCore版互換実装の許諾をな...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "日本語プログラミング言語なでしこのアドベントカレンダー2026（シリーズ２）の最終日",
+      "link": "https://qiita.com/mylifewithviolin/items/078632d28de9e33b7a8a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T08:06:15Z",
+      "published_label": "2026/12/30 17:06",
+      "summary": "はじめに 日本語プログラミング言語なでしこのアドベントカレンダーは例年シリーズ２は誰も起こさず、シリーズ１をいろいろな方がきっちり２５日埋めていくという印象ですが、今年２０２６のシリーズ１では、なでしこ３(LLVM Zig版）開発者の@soramikanさんが２枠記事を予...",
+      "tags": [
+        "プログラミング",
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ElixirChipの鼓動⑦ 2つのデータセンターがElixirChipで動き始める ～君は高速分散データ処理とエッジコンピューティングの未来を見る ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+      "link": "https://qiita.com/piacerex/items/681239c933d8f81a21d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T11:51:10Z",
+      "published_label": "2026/12/30 20:51",
+      "summary": "この記事は、Elixir Advent Calendar 2026 その2 の20日目です piacere です、ご覧いただいてありがとございます 前回 は、ElixirChipが、現実世界のどのような課題に対し、どのように活用され始めているのか？ … この1年間の社会...",
+      "tags": [
+        "生活・社会"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ループエンジニアリングのコツ。AIに点数で選ばせると、良くなった版を捨ててしまう場合がある",
+      "link": "https://qiita.com/Haradasn/items/7d912498b69c6a7b345c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T13:12:44Z",
+      "published_label": "2026/12/30 22:12",
+      "summary": "人は一度も口を出していません まず、結果です。 左は、AIが自分の出力を一度も見ずに作った1回目です。右は、AIだけで「描く、評価する、直す」を回し、4回直した版です。最初にお題と決まりを渡したあと、途中の版に人は何も言っていません。 灯りの主役: 左は奥の白い窓に...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AB-730の勉強方法｜試験範囲・難易度・2週間の学習計画とCopilotの使い分け【2027年1月改訂対応】",
+      "link": "https://qiita.com/Hiro_lcnc/items/e6fed97f837c82c05795?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T14:09:16Z",
+      "published_label": "2026/12/30 23:09",
+      "summary": "この記事の要点 AB-730 は、Microsoft Copilot を毎日の仕事で使いこなす力を問う、初級の試験です。 コードを書く力は求められません。試験時間は45分、合格点は700点です。 範囲は「基礎」「プロンプトとチャット」「コンテンツと会議」「エージェン...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
     }
   ]
 }
