@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-31T14:16:02.147895Z",
-  "generated_label": "2026/12/31 23:16",
+  "generated_at": "2026-12-31T14:31:04.988281Z",
+  "generated_label": "2026/12/31 23:31",
   "total_articles": 300,
   "tag_counts": {
     "話題": 48,
     "エンタメ": 47,
     "テクノロジー": 46,
     "SNS・ネット": 36,
-    "生活・社会": 33,
-    "グルメ": 24,
+    "生活・社会": 34,
     "ゲーム": 24,
     "Web更新": 23,
-    "アニメ": 22,
+    "グルメ": 23,
+    "アニメ": 21,
     "RVパーク": 19,
     "リリース": 19,
     "メディア": 18,
+    "国際": 17,
     "AI": 16,
     "アプリ": 16,
-    "国際": 16,
     "読書": 16,
     "グラビア": 15,
     "科学・研究": 13,
     "ガジェット": 12,
-    "スポーツ": 12,
-    "事件・事故": 12,
+    "スポーツ": 11,
+    "事件・事故": 11,
+    "政治": 10,
+    "経済": 10,
     "アウトドア": 9,
-    "政治": 9,
-    "経済": 9,
     "防災": 9,
     "ビジネス": 7,
     "プログラミング": 7,
     "旅行": 7,
-    "新作ゲーム": 5,
+    "規制・法律": 6,
     "自動車": 5,
-    "規制・法律": 5,
+    "新作ゲーム": 4,
     "医療・薬": 3,
+    "災害": 3,
     "車中泊DIY": 3,
     "ゲームハード": 2,
     "健康": 2,
-    "災害": 2,
     "金融": 2,
     "IT": 1,
     "その他": 1,
@@ -53,32 +53,32 @@
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 36,
+    "はてなブックマーク": 37,
     "電ファミニコゲーマー": 27,
     "Web監視": 23,
     "映画.com": 22,
     "Gizmodo Japan": 20,
     "Lmaga.jp": 15,
     "Qiita": 15,
+    "ライフハッカー・ジャパン": 15,
     "Gigazine": 14,
-    "ライフハッカー・ジャパン": 14,
     "BE-PAL": 12,
     "ポッカキット": 10,
-    "Togetter": 8,
     "AUTOMATON": 7,
+    "Togetter": 7,
     "オモコロ": 6,
     "ケータイ Watch": 6,
     "PC Watch": 4,
     "ITmedia NEWS": 3,
     "WIRED Japan": 3,
-    "デイリーポータルZ": 3,
+    "デイリーポータルZ": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1
   },
   "importance_counts": {
     "1": 3,
-    "2": 59,
-    "3": 178,
+    "2": 58,
+    "3": 179,
     "4": 46,
     "5": 14
   },
@@ -126,11 +126,7 @@
     },
     {
       "tag": "生活・社会",
-      "count": 33
-    },
-    {
-      "tag": "グルメ",
-      "count": 24
+      "count": 34
     },
     {
       "tag": "ゲーム",
@@ -138,6 +134,10 @@
     },
     {
       "tag": "Web更新",
+      "count": 23
+    },
+    {
+      "tag": "グルメ",
       "count": 23
     }
   ],
@@ -148,7 +148,7 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 36
+      "count": 37
     },
     {
       "source": "電ファミニコゲーマー",
@@ -319,7 +319,7 @@
     },
     {
       "pair": "グルメ × 読書",
-      "count": 11
+      "count": 10
     }
   ],
   "gemini_analyses": {
@@ -84405,6 +84405,205 @@
         "フラッフィージャケット",
         "アウトドア",
         "ジャケット"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/": {
+      "category": "AI",
+      "importance": 2,
+      "keywords": [
+        "ChatGPT",
+        "ベストバイ",
+        "生成AI",
+        "ガジェット"
+      ]
+    },
+    "https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145": {
+      "category": "読書",
+      "importance": 2,
+      "keywords": [
+        "非技術書",
+        "読書",
+        "おすすめ本",
+        "ブログ"
+      ]
+    },
+    "https://k0kubun.hatenablog.com/entry/2026-summary": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "k0kubun",
+        "個人開発",
+        "AI",
+        "論文"
+      ]
+    },
+    "https://eiga.com/news/20261231/9/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "ハリウッド",
+        "AI",
+        "映画",
+        "ブラピ",
+        "トム・クルーズ"
+      ]
+    },
+    "https://qiita.com/nogataka/items/c0e892ba919e4d59c3a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "プログラミング",
+        "チェックツール",
+        "日本語文章"
+      ]
+    },
+    "https://qiita.com/Haradasn/items/6e66e8268a4ecb0dc060?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIエージェント",
+        "AWS Greenlight",
+        "プログラミング",
+        "技術記事"
+      ]
+    },
+    "https://zenn.dev/isamisushi/articles/597133d71880c6": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI駆動開発",
+        "2026年",
+        "エンジニア",
+        "OSS",
+        "プログラミング"
+      ]
+    },
+    "https://qiita.com/masno_soy/items/053f37ddb277a3be7ea8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Aurora PostgreSQL",
+        "監査ログ",
+        "CloudWatch Logs",
+        "データベース"
+      ]
+    },
+    "https://qiita.com/piacerex/items/681239c933d8f81a21d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "ElixirChip",
+        "データセンター",
+        "分散データ処理",
+        "エッジコンピューティング"
+      ]
+    },
+    "https://gigazine.net/news/20261231-all-access-ranking/": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "GIGAZINE",
+        "ランキング",
+        "X",
+        "YouTube",
+        "アクセス"
+      ]
+    },
+    "https://qiita.com/Haradasn/items/890fbdfaca196db9a73c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "AWS Lambda",
+        "MicroVMs",
+        "クラウド",
+        "プログラミング",
+        "Qiita"
+      ]
+    },
+    "https://www.gizmodo.jp/article/nasa-earth-countdown-2027/": {
+      "category": "科学・研究",
+      "importance": 3,
+      "keywords": [
+        "NASA",
+        "地球観測衛星",
+        "2027年",
+        "カウントダウン"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/psplus-20261231-487922/": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "PS Plus",
+        "フリープレイ",
+        "PS5",
+        "PS4",
+        "ゴースト・オブ・ヨウテイ"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1105357/": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "西川貴教",
+        "滋賀土産",
+        "NHK紅白歌合戦",
+        "話題"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-lifehacker-editor-habits-to-quit-2026/": {
+      "category": "生活・社会",
+      "importance": 2,
+      "keywords": [
+        "ライフハッカー",
+        "習慣",
+        "ライフハック",
+        "仕事術",
+        "暮らし"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-home-bakery-revival/": {
+      "category": "生活・社会",
+      "importance": 2,
+      "keywords": [
+        "ホームベーカリー",
+        "調理家電",
+        "お餅",
+        "生活ハック",
+        "ライフハッカー"
+      ]
+    },
+    "https://www.gizmodo.jp/article/dune-autonomous-soil-probing-robot/": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "Dune",
+        "チューリッヒ工科大学",
+        "自律型プローブ",
+        "地盤調査",
+        "ロボット"
+      ]
+    },
+    "https://www.47news.jp/15456259.html": {
+      "category": "スポーツ",
+      "importance": 3,
+      "keywords": [
+        "生体情報",
+        "バイオバンク",
+        "トップアスリート",
+        "ゲノム",
+        "スポーツ医学"
+      ]
+    },
+    "https://www.yutorism.jp/entry/HatenaStarRanking2026": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "はてなブログ",
+        "はてなスター",
+        "ゆとりずむ",
+        "ブログ記事"
       ]
     }
   },
