@@ -1,85 +1,83 @@
 {
-  "generated_at": "2026-12-31T21:17:50.623864Z",
-  "generated_label": "2027/01/01 06:17",
+  "generated_at": "2027-01-01T00:01:07.331091Z",
+  "generated_label": "2027/01/01 09:01",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 50,
-    "エンタメ": 40,
-    "テクノロジー": 36,
-    "SNS・ネット": 33,
-    "ゲーム": 31,
-    "生活・社会": 26,
-    "グルメ": 24,
-    "Web更新": 22,
+    "話題": 51,
+    "エンタメ": 43,
+    "テクノロジー": 33,
+    "ゲーム": 32,
+    "SNS・ネット": 29,
+    "グルメ": 25,
+    "生活・社会": 24,
+    "Web更新": 21,
     "RVパーク": 19,
     "リリース": 19,
+    "事件・事故": 19,
     "メディア": 18,
-    "アニメ": 17,
-    "スポーツ": 16,
-    "AI": 15,
-    "アプリ": 15,
-    "事件・事故": 14,
-    "ガジェット": 13,
-    "グラビア": 13,
-    "科学・研究": 13,
-    "読書": 13,
-    "プログラミング": 12,
-    "国際": 12,
+    "AI": 17,
+    "アニメ": 16,
+    "ガジェット": 15,
+    "国際": 15,
+    "読書": 15,
+    "スポーツ": 14,
+    "アプリ": 12,
+    "グラビア": 12,
+    "経済": 12,
+    "科学・研究": 10,
     "アウトドア": 9,
-    "経済": 9,
+    "プログラミング": 9,
     "防災": 9,
     "旅行": 8,
+    "政治": 7,
     "ビジネス": 6,
-    "政治": 6,
-    "規制・法律": 6,
-    "新作ゲーム": 5,
+    "自動車": 6,
+    "医療・薬": 4,
     "災害": 4,
-    "自動車": 4,
     "芸能": 4,
+    "規制・法律": 4,
+    "金融": 4,
     "ゲームハード": 3,
-    "医療・薬": 3,
+    "新作ゲーム": 3,
     "車中泊DIY": 3,
-    "金融": 2,
-    "IT": 1,
     "Web開発": 1,
-    "その他": 1,
     "イベント": 1,
     "ポータブル電源": 1,
-    "健康": 1,
     "広報誌": 1,
     "車中泊": 1,
     "防災・避難": 1
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 36,
-    "電ファミニコゲーマー": 26,
-    "Web監視": 22,
-    "Qiita": 19,
-    "Gizmodo Japan": 17,
-    "Lmaga.jp": 17,
-    "映画.com": 17,
-    "ケータイ Watch": 14,
-    "Gigazine": 13,
+    "はてなブックマーク": 34,
+    "電ファミニコゲーマー": 28,
+    "Web監視": 21,
+    "Lmaga.jp": 20,
+    "映画.com": 20,
+    "Gizmodo Japan": 18,
+    "Gigazine": 14,
+    "Qiita": 14,
     "BE-PAL": 12,
-    "AUTOMATON": 11,
+    "ケータイ Watch": 12,
     "ライフハッカー・ジャパン": 11,
+    "AUTOMATON": 10,
     "ポッカキット": 10,
     "Togetter": 5,
-    "オモコロ": 5,
-    "PC Watch": 4,
-    "WIRED Japan": 3,
-    "デイリーポータルZ": 3,
+    "WIRED Japan": 4,
+    "オモコロ": 4,
+    "デイリーポータルZ": 4,
+    "窓の杜": 3,
     "ITmedia NEWS": 2,
     "Impress Watch": 1,
     "J-CASTトレンド": 1,
-    "NHK NEWS WEB": 1
+    "NHK NEWS WEB": 1,
+    "PC Watch": 1
   },
   "importance_counts": {
-    "1": 1,
+    "1": 3,
     "2": 65,
-    "3": 176,
-    "4": 45,
+    "3": 170,
+    "4": 49,
     "5": 13
   },
   "daily_counts": {
@@ -104,41 +102,41 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-29": 1,
-    "2026-12-31": 230,
-    "2027-01-01": 49
+    "2026-12-31": 193,
+    "2027-01-01": 86
   },
   "top_tags": [
     {
       "tag": "話題",
-      "count": 50
+      "count": 51
     },
     {
       "tag": "エンタメ",
-      "count": 40
+      "count": 43
     },
     {
       "tag": "テクノロジー",
-      "count": 36
-    },
-    {
-      "tag": "SNS・ネット",
       "count": 33
     },
     {
       "tag": "ゲーム",
-      "count": 31
+      "count": 32
     },
     {
-      "tag": "生活・社会",
-      "count": 26
+      "tag": "SNS・ネット",
+      "count": 29
     },
     {
       "tag": "グルメ",
+      "count": 25
+    },
+    {
+      "tag": "生活・社会",
       "count": 24
     },
     {
       "tag": "Web更新",
-      "count": 22
+      "count": 21
     }
   ],
   "top_sources": [
@@ -148,34 +146,98 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 36
+      "count": 34
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 26
+      "count": 28
     },
     {
       "source": "Web監視",
-      "count": 22
-    },
-    {
-      "source": "Qiita",
-      "count": 19
-    },
-    {
-      "source": "Gizmodo Japan",
-      "count": 17
+      "count": 21
     },
     {
       "source": "Lmaga.jp",
-      "count": 17
+      "count": 20
     },
     {
       "source": "映画.com",
-      "count": 17
+      "count": 20
+    },
+    {
+      "source": "Gizmodo Japan",
+      "count": 18
+    },
+    {
+      "source": "Gigazine",
+      "count": 14
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "「TANK CHAIR-戦車椅子-」Season2が製作決定、27年放送予定 ビジュアル＆PV公開",
+      "link": "https://eiga.com/news/20270101/3/",
+      "source": "映画.com",
+      "published_label": "2027/01/01 09:00",
+      "importance": 5,
+      "tags": [
+        "アニメ",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "なぜ薬は苦いのか？",
+      "link": "https://gigazine.net/news/20270101-why-medicine-bitter/",
+      "source": "Gigazine",
+      "published_label": "2027/01/01 08:00",
+      "importance": 4,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "title": "イギリスでたばこ販売禁止法案が2027年から施行へ",
+      "link": "https://alfalfalfa.com/articles/11157382.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2027/01/01 07:30",
+      "importance": 4,
+      "tags": [
+        "規制・法律",
+        "政治"
+      ]
+    },
+    {
+      "title": "実写映画『シティーハンター2』が2027年4月10日よりNetflixで世界独占配信。獠と香が肩を並べる“元旦アート”が公開",
+      "link": "https://news.denfaminicogamer.jp/news/270101m",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2027/01/01 07:00",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "【悲報】電ファミニコゲーマー、新作麻雀ゲーム『BAOJONG』を紹介するも「パクリでは」「AI盗用では」と批判殺到",
+      "link": "https://alfalfalfa.com/articles/11157145.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2027/01/01 06:30",
+      "importance": 4,
+      "tags": [
+        "ゲーム",
+        "AI"
+      ]
+    },
+    {
+      "title": "鴨川に定着「病院ユニクロ」 着替え、退院時の服はお任せ 院外からも意外な需要（千葉日報オンライン） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/9dd19369392e6c8d26efc18ea1d3994011003300",
+      "source": "はてなブックマーク",
+      "published_label": "2027/01/01 06:17",
+      "importance": 4,
+      "tags": [
+        "医療・薬"
+      ]
+    },
     {
       "title": "【保存版】2027年上半期、システム障害や物流の混乱に警戒を…魔女・カメリアマキが教える「激動の時代」を生き延びる知恵",
       "link": "https://www.lmaga.jp/news/2027/01/1131288/",
@@ -184,6 +246,18 @@
       "importance": 5,
       "tags": [
         "国際"
+      ]
+    },
+    {
+      "title": "三菱UFJやみずほ、個人情報｢持たず｣に転換 8000万口座サイバー防御 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUB152AV0V11C26A2000000/",
+      "source": "はてなブックマーク",
+      "published_label": "2027/01/01 05:03",
+      "importance": 4,
+      "tags": [
+        "経済",
+        "AI",
+        "金融"
       ]
     },
     {
@@ -207,79 +281,6 @@
       "tags": [
         "経済",
         "グルメ"
-      ]
-    },
-    {
-      "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
-      "link": "https://note.com/teba_eleven/n/n33d4e23ac125",
-      "source": "はてなブックマーク",
-      "published_label": "2026/12/31 23:55",
-      "importance": 4,
-      "tags": [
-        "テクノロジー",
-        "AI",
-        "グラビア"
-      ]
-    },
-    {
-      "title": "『FGO』★5キャスター「蒼崎橙子」発表！2027年の正月記念サーヴァントとしてピックアップ召喚が開始。『空の境界』より登場",
-      "link": "https://news.denfaminicogamer.jp/news/261231t",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/31 23:53",
-      "importance": 4,
-      "tags": [
-        "ゲーム"
-      ]
-    },
-    {
-      "title": "『FGO』2027年登場サーヴァントの“シルエット”が一部公開！大きな翼や杖らしきものなど気になる姿が並ぶ",
-      "link": "https://news.denfaminicogamer.jp/news/261231u",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/31 23:38",
-      "importance": 4,
-      "tags": [
-        "ゲーム"
-      ]
-    },
-    {
-      "title": "『FGO』「未召喚福袋」実施へ。未召喚の★5サーヴァントのなかから1騎は確定で召喚できるあらたなシステムが登場。また、2027年の登場サーヴァントのシルエットも公開",
-      "link": "https://news.denfaminicogamer.jp/news/261231y",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/31 23:28",
-      "importance": 4,
-      "tags": [
-        "ゲーム"
-      ]
-    },
-    {
-      "title": "『メルブラ』新作『MELTY BLOOD: TWI-LUMINA』弓塚さつきのキャラPVが公開！トラックや電車を投げまくる",
-      "link": "https://news.denfaminicogamer.jp/news/261231s",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/31 23:12",
-      "importance": 4,
-      "tags": [
-        "新作ゲーム",
-        "話題"
-      ]
-    },
-    {
-      "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
-      "link": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
-      "source": "Gigazine",
-      "published_label": "2026/12/31 23:00",
-      "importance": 4,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "title": "『Fate/EXTRA Record』オープニング映像が公開、主題歌はアーティスト・saeco氏と照井順政氏による「月翳」。ショートギャグアニメ「『Fate/EXTRA Record』岸波白野はわからせたい」の第1話も公開",
-      "link": "https://news.denfaminicogamer.jp/news/261231b",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2026/12/31 22:35",
-      "importance": 5,
-      "tags": [
-        "アニメ"
       ]
     }
   ],
@@ -309,11 +310,11 @@
       "count": 18
     },
     {
-      "pair": "RVパーク × 防災",
-      "count": 9
+      "pair": "グルメ × 読書",
+      "count": 10
     },
     {
-      "pair": "Web更新 × 防災",
+      "pair": "RVパーク × 防災",
       "count": 9
     }
   ],
@@ -84850,12 +84851,287 @@
         "カメリア・マキ",
         "運勢"
       ]
+    },
+    "https://www.po-kaki-to.com/archives/36300.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "ハメ撮り",
+        "泥酔",
+        "流出",
+        "事件",
+        "新入生"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157227.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "バブル期",
+        "女性",
+        "レベチ",
+        "ネット話題"
+      ]
+    },
+    "https://eiga.com/news/20270101/3/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "TANK CHAIR-戦車椅子-",
+        "Season2",
+        "アニメ化",
+        "やしろ学",
+        "新作アニメ"
+      ]
+    },
+    "https://celeryin.serorin.com/2026/12/31/jitojito/": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "うつ病",
+        "買ってよかったもの",
+        "休職",
+        "生活改善"
+      ]
+    },
+    "https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "ClaudeCode",
+        "AI",
+        "プログラミング",
+        "エージェント"
+      ]
+    },
+    "https://mq1.dev/entry/P3T88MOdMBMY": {
+      "category": "AI",
+      "importance": 2,
+      "keywords": [
+        "Claude",
+        "AI",
+        "個人開発",
+        "雑記"
+      ]
+    },
+    "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "GPT-6.3 Astra",
+        "将棋AI",
+        "やねうら王",
+        "水匠"
+      ]
+    },
+    "https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "LINEヤフー",
+        "地方自治体",
+        "AI活用",
+        "デジタル格差",
+        "総務省"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231t": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "FGO",
+        "蒼崎橙子",
+        "空の境界",
+        "サーヴァント",
+        "正月記念"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157145.html": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "電ファミニコゲーマー",
+        "BAOJONG",
+        "麻雀ゲーム",
+        "AI",
+        "パクリ批判"
+      ]
+    },
+    "https://gigazine.net/news/20270101-why-medicine-bitter/": {
+      "category": "医療・薬",
+      "importance": 3,
+      "keywords": [
+        "薬",
+        "苦味",
+        "医療",
+        "成分",
+        "理由"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157382.html": {
+      "category": "規制・法律",
+      "importance": 4,
+      "keywords": [
+        "イギリス",
+        "たばこ",
+        "販売禁止",
+        "法案",
+        "施行"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/270101m": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "シティーハンター",
+        "Netflix",
+        "実写映画",
+        "鈴木亮平",
+        "森田望智"
+      ]
+    },
+    "https://news.yahoo.co.jp/articles/9dd19369392e6c8d26efc18ea1d3994011003300": {
+      "category": "医療・薬",
+      "importance": 3,
+      "keywords": [
+        "ユニクロ",
+        "亀田総合病院",
+        "鴨川市",
+        "入院",
+        "病院内店舗"
+      ]
+    },
+    "https://qiita.com/ryu0947/items/f177cc7192416a58ea51?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 2,
+      "keywords": [
+        "Qiita",
+        "振り返り",
+        "抱負",
+        "プログラミング",
+        "個人開発"
+      ]
+    },
+    "https://qiita.com/o68606007/items/4170c23aa55eef2f0da3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 2,
+      "keywords": [
+        "2026年",
+        "振り返り",
+        "Qiita",
+        "開発",
+        "成長"
+      ]
+    },
+    "https://qiita.com/nic-gorilla/items/31d1fef482c3a12bce40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "コードレビュー",
+        "プログラミング",
+        "生産性"
+      ]
+    },
+    "https://qiita.com/satokan3/items/236c064dc12b5b55d351?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "CRYPTREC",
+        "暗号リスト",
+        "ML-DSA-44",
+        "耐量子計算機暗号",
+        "セキュリティ"
+      ]
+    },
+    "https://qiita.com/hiroshi_buildup/items/a552b289330e1b037138?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "Web開発",
+      "importance": 3,
+      "keywords": [
+        "React",
+        "Supabase",
+        "名刺アプリ",
+        "個人開発"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/kikakuthetower/270101c": {
+      "category": "インディーゲーム",
+      "importance": 2,
+      "keywords": [
+        "Cairn",
+        "登山ゲーム",
+        "電ファミニコゲーマー",
+        "ゲームライター"
+      ]
+    },
+    "https://biomedcircus.com/research_02_93.html": {
+      "category": "科学・研究",
+      "importance": 3,
+      "keywords": [
+        "バイオロジー",
+        "研究者",
+        "告白",
+        "オピニオン",
+        "研究倫理"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/261231e": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "ゴースト・オブ・ヨウテイ",
+        "冥人奇譚",
+        "PS Plus",
+        "フリープレイ",
+        "協力マルチ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157062.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "Netflix",
+        "日本ドラマ",
+        "年末年始",
+        "九条の大罪",
+        "地面師たち"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1135262/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "不二家",
+        "ケーキ",
+        "割引",
+        "グルメ"
+      ]
+    },
+    "https://omocoro.jp/radio/604517/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "オモコロ",
+        "かまみく",
+        "みくのしん",
+        "ラジオ"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/36017.html": {
+      "category": "事件・事故",
+      "importance": 2,
+      "keywords": [
+        "トー横女子",
+        "話題",
+        "事件",
+        "SNS・ネット"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 話題 で、全体の約17%を占めています。",
     "エンタメ 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 58 件で、全体の約19%です。",
+    "重要度4以上の記事は 62 件で、全体の約21%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }

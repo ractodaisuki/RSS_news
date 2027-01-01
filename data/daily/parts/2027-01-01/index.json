@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2026-12-31T21:17:50.622596Z",
-  "updated_label": "2027/01/01 06:17",
-  "count": 49,
+  "updated_at": "2027-01-01T00:01:07.328679Z",
+  "updated_label": "2027/01/01 09:01",
+  "count": 89,
   "part_count": 1,
   "byte_budget": 71680,
   "parts": [
@@ -10,13 +10,13 @@
       "part": 1,
       "file": "part-01.json",
       "path": "data/daily/parts/2027-01-01/part-01.json",
-      "count": 49,
-      "bytes": 33720,
+      "count": 89,
+      "bytes": 64794,
       "sealed": false,
       "first_published": "2026-12-31T15:00:00Z",
-      "last_published": "2026-12-31T21:15:00Z",
+      "last_published": "2027-01-01T00:00:00Z",
       "first_label": "2027/01/01 00:00",
-      "last_label": "2027/01/01 06:15"
+      "last_label": "2027/01/01 09:00"
     }
   ]
 }
