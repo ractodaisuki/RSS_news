@@ -3,11 +3,11 @@
   "part": 4,
   "file": "part-04.json",
   "sealed": false,
-  "count": 52,
+  "count": 54,
   "first_published": "2026-12-31T13:15:00Z",
-  "last_published": "2026-12-31T14:46:19Z",
-  "updated_at": "2027-01-01T06:02:27.382756Z",
-  "updated_label": "2027/01/01 15:02",
+  "last_published": "2026-12-31T11:47:10Z",
+  "updated_at": "2027-01-01T11:16:02.144857Z",
+  "updated_label": "2027/01/01 20:16",
   "items": [
     {
       "title": "充電器だって「好き」で選びたい。デスクに置きたくなるデザインの逸品、やっと見つけました",
@@ -678,6 +678,31 @@
         "経済",
         "政治",
         "エンタメ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "TypeScriptの認可ロジックをLean 4で形式検証するハンズオン【Lean初心者向け】",
+      "link": "https://qiita.com/shun123/items/452a73f9d81bead3b39f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T08:02:44Z",
+      "published_label": "2026/12/31 17:02",
+      "summary": "はじめに 「誰が記事を編集できるか」を判定するルールをLeanで書き直し、決めた表のとおりであることを証明します。アプリのTypeScriptは、そのLeanの答えと一致するかをテストで確かめます。TypeScriptが書ければ、Leanは初めてで構いません。 Lean ...",
+      "tags": [
+        "プログラミング",
+        "アプリ"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ElixirChipの鼓動⑧ 製造業／海運業がElixirChipでクラウド事業者に化ける ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+      "link": "https://qiita.com/piacerex/items/3acad0784713d0caed1f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T11:47:10Z",
+      "published_label": "2026/12/31 20:47",
+      "summary": "この記事は、Elixir Advent Calendar 2026 その2 の21日目です piacere です、ご覧いただいてありがとございます 前回 は、昨年のQiita Conference登壇の本丸でもある「ElixirChipによるデータセンター」が現実のもの...",
+      "tags": [
+        "プログラミング"
       ],
       "importance": 3
     }

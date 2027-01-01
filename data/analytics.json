@@ -1,76 +1,75 @@
 {
-  "generated_at": "2027-01-01T06:22:41.952258Z",
-  "generated_label": "2027/01/01 15:22",
+  "generated_at": "2027-01-01T11:16:02.166842Z",
+  "generated_label": "2027/01/01 20:16",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 47,
-    "エンタメ": 36,
-    "生活・社会": 30,
-    "SNS・ネット": 29,
-    "ゲーム": 29,
-    "テクノロジー": 29,
-    "事件・事故": 23,
+    "話題": 41,
+    "エンタメ": 38,
+    "SNS・ネット": 33,
+    "テクノロジー": 26,
+    "国際": 26,
+    "生活・社会": 26,
+    "ゲーム": 25,
     "Web更新": 22,
-    "グルメ": 21,
+    "グルメ": 22,
     "RVパーク": 20,
-    "国際": 20,
     "リリース": 19,
     "メディア": 18,
-    "経済": 17,
-    "AI": 15,
+    "事件・事故": 18,
+    "経済": 18,
+    "AI": 17,
+    "政治": 16,
     "アニメ": 15,
-    "政治": 14,
-    "読書": 14,
+    "読書": 15,
+    "アウトドア": 13,
     "ガジェット": 13,
-    "アウトドア": 11,
+    "アプリ": 12,
     "グラビア": 11,
     "旅行": 11,
-    "アプリ": 10,
-    "スポーツ": 10,
-    "科学・研究": 9,
+    "科学・研究": 11,
+    "プログラミング": 10,
+    "スポーツ": 9,
     "防災": 9,
-    "プログラミング": 7,
-    "新作ゲーム": 5,
-    "自動車": 5,
-    "規制・法律": 5,
+    "新作ゲーム": 7,
+    "災害": 5,
+    "ゲームハード": 4,
     "ビジネス": 4,
-    "災害": 4,
-    "ゲームハード": 3,
-    "医療・薬": 3,
-    "芸能": 3,
-    "車中泊DIY": 3,
-    "金融": 3,
-    "防災・避難": 3,
-    "車中泊": 2,
-    "Web開発": 1,
+    "芸能": 4,
+    "規制・法律": 4,
+    "金融": 4,
+    "健康": 3,
+    "自動車": 3,
+    "Web開発": 2,
+    "車中泊DIY": 2,
+    "防災・避難": 2,
     "イベント": 1,
     "キャンピングカー": 1,
     "ポータブル電源": 1,
-    "健康": 1,
     "広報誌": 1,
     "文芸": 1,
     "文芸時評": 1,
-    "考える": 1
+    "考える": 1,
+    "車中泊": 1
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 36,
-    "電ファミニコゲーマー": 29,
+    "はてなブックマーク": 34,
+    "電ファミニコゲーマー": 26,
     "Web監視": 22,
-    "Lmaga.jp": 20,
-    "Gizmodo Japan": 18,
-    "映画.com": 18,
-    "ケータイ Watch": 14,
+    "Gizmodo Japan": 19,
+    "Lmaga.jp": 19,
+    "映画.com": 16,
+    "Qiita": 14,
+    "ライフハッカー・ジャパン": 14,
+    "ケータイ Watch": 13,
     "BE-PAL": 12,
-    "Gigazine": 12,
-    "Qiita": 12,
-    "ライフハッカー・ジャパン": 12,
+    "Gigazine": 11,
+    "Togetter": 10,
     "ポッカキット": 10,
-    "Togetter": 8,
-    "AUTOMATON": 7,
-    "オモコロ": 5,
-    "デイリーポータルZ": 4,
-    "Impress Watch": 3,
+    "AUTOMATON": 8,
+    "オモコロ": 7,
+    "Impress Watch": 4,
+    "デイリーポータルZ": 3,
     "窓の杜": 3,
     "WIRED Japan": 2,
     "J-CASTトレンド": 1,
@@ -78,11 +77,11 @@
     "PC Watch": 1
   },
   "importance_counts": {
-    "1": 2,
-    "2": 73,
-    "3": 161,
-    "4": 46,
-    "5": 18
+    "1": 4,
+    "2": 75,
+    "3": 167,
+    "4": 32,
+    "5": 22
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -106,37 +105,37 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-29": 1,
-    "2026-12-31": 118,
-    "2027-01-01": 161
+    "2026-12-31": 66,
+    "2027-01-01": 213
   },
   "top_tags": [
     {
       "tag": "話題",
-      "count": 47
+      "count": 41
     },
     {
       "tag": "エンタメ",
-      "count": 36
-    },
-    {
-      "tag": "生活・社会",
-      "count": 30
+      "count": 38
     },
     {
       "tag": "SNS・ネット",
-      "count": 29
-    },
-    {
-      "tag": "ゲーム",
-      "count": 29
+      "count": 33
     },
     {
       "tag": "テクノロジー",
-      "count": 29
+      "count": 26
     },
     {
-      "tag": "事件・事故",
-      "count": 23
+      "tag": "国際",
+      "count": 26
+    },
+    {
+      "tag": "生活・社会",
+      "count": 26
+    },
+    {
+      "tag": "ゲーム",
+      "count": 25
     },
     {
       "tag": "Web更新",
@@ -150,143 +149,148 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 36
+      "count": 34
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 29
+      "count": 26
     },
     {
       "source": "Web監視",
       "count": 22
     },
     {
-      "source": "Lmaga.jp",
-      "count": 20
+      "source": "Gizmodo Japan",
+      "count": 19
     },
     {
-      "source": "Gizmodo Japan",
-      "count": 18
+      "source": "Lmaga.jp",
+      "count": 19
     },
     {
       "source": "映画.com",
-      "count": 18
+      "count": 16
     },
     {
-      "source": "ケータイ Watch",
+      "source": "Qiita",
       "count": 14
     }
   ],
   "recent_high_importance": [
     {
-      "title": "新作アイドルゲーム『スタートゥユー』の新グループ「PH:X」がお披露目。初のプレイ映像も公開され、2027年1月12日からはクローズドβテストも開催",
-      "link": "https://news.denfaminicogamer.jp/news/270101f",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2027/01/01 12:49",
+      "title": "【動画】3年前のAIの実力wwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+      "link": "https://alfalfalfa.com/articles/11157540.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2027/01/01 20:15",
       "importance": 4,
       "tags": [
-        "ゲーム",
-        "グラビア",
+        "AI"
+      ]
+    },
+    {
+      "title": "記者たちの逆スパイ作戦。ハッカーに偽の機密資料を渡してGPSで追跡",
+      "link": "https://www.gizmodo.jp/article/journalist-reverse-spy-operation-hacker-gps/",
+      "source": "Gizmodo Japan",
+      "published_label": "2027/01/01 20:00",
+      "importance": 4,
+      "tags": [
+        "政治",
+        "国際",
+        "規制・法律"
+      ]
+    },
+    {
+      "title": "重機をロボが動かす。建設現場へフィジカルAI導入、人材不足の解決策となるか",
+      "link": "https://www.gizmodo.jp/article/physical-ai-construction-robot/",
+      "source": "Gizmodo Japan",
+      "published_label": "2027/01/01 19:00",
+      "importance": 5,
+      "tags": [
         "テクノロジー",
-        "SNS・ネット"
+        "ビジネス",
+        "科学・研究"
       ]
     },
     {
-      "title": "中国の仙人伝説をテーマにしたローグライトARPG『一紙登仙』Steamストアページが公開。平面の景色を奥行きのある切り絵の世界に切り替え、父の足跡をたどる旅に出る",
-      "link": "https://news.denfaminicogamer.jp/news/270101a",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2027/01/01 12:00",
-      "importance": 4,
+      "title": "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え",
+      "link": "https://www.watch.impress.co.jp/docs/news/2168844.html",
+      "source": "Impress Watch",
+      "published_label": "2027/01/01 18:59",
+      "importance": 5,
       "tags": [
-        "国際"
+        "テクノロジー",
+        "国際",
+        "グラビア"
       ]
     },
     {
-      "title": "ホラー映画『巨頭ｵ』新年を記念して年賀状ビジュアルを公開。デカイ額に注連縄をお飾りして2027年の幕開けをお祝い",
-      "link": "https://news.denfaminicogamer.jp/news/270101e",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2027/01/01 12:00",
-      "importance": 4,
-      "tags": [
-        "エンタメ",
-        "アニメ"
-      ]
-    },
-    {
-      "title": "宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに",
-      "link": "https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work/",
+      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+      "link": "https://gigazine.net/news/20270101-9router/",
       "source": "Gigazine",
-      "published_label": "2027/01/01 12:00",
-      "importance": 4,
+      "published_label": "2027/01/01 18:00",
+      "importance": 5,
       "tags": [
-        "科学・研究",
-        "経済"
+        "経済",
+        "テクノロジー",
+        "AI",
+        "読書"
       ]
     },
     {
-      "title": "伊藤英明×染谷将太×井筒和幸監督「国境」年賀状ビジュアル公開！ 新年のご挨拶コメントも",
-      "link": "https://eiga.com/news/20270101/6/",
+      "title": "「アベンジャーズ シークレット・ウォーズ」から「ゼルダの伝説」まで、2027年公開の期待作",
+      "link": "https://eiga.com/news/20270101/8/",
       "source": "映画.com",
-      "published_label": "2027/01/01 12:00",
+      "published_label": "2027/01/01 18:00",
       "importance": 5,
       "tags": [
         "エンタメ"
       ]
     },
     {
-      "title": "「映画ちいかわ」トクマルシューゴによる“音楽のひみつ”＆「机さする」ノンクレジットエンディング公開",
-      "link": "https://eiga.com/news/20270101/11/",
+      "title": "「アオアシ Season2」第2クール、Eテレで27年4月放送開始 27年1月2、3日に第1クールを再放送",
+      "link": "https://eiga.com/news/20270101/10/",
       "source": "映画.com",
-      "published_label": "2027/01/01 12:00",
+      "published_label": "2027/01/01 17:00",
       "importance": 5,
       "tags": [
-        "エンタメ",
         "アニメ",
-        "話題"
+        "エンタメ"
       ]
     },
     {
-      "title": "辺野古活動家「国と戦う、こんなに楽しいことない」",
-      "link": "https://alfalfalfa.com/articles/11157398.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2027/01/01 11:30",
+      "title": "AI「間違って全データを消してしまいました。申し訳ありません」",
+      "link": "https://www.gizmodo.jp/article/2612-ai-agent-deletes-database/",
+      "source": "Gizmodo Japan",
+      "published_label": "2027/01/01 16:00",
       "importance": 4,
       "tags": [
-        "政治",
-        "健康",
-        "規制・法律",
+        "AI",
         "事件・事故"
       ]
     },
     {
-      "title": "【ディズニープラス2027年1月配信作】山田孝之がストーリーテラーを務める「ナイト・テイルズ・クラブ」が登場！「闇金ウシジマくん」「勇者ヨシヒコ」も配信決定",
-      "link": "https://eiga.com/news/20270101/5/",
-      "source": "映画.com",
-      "published_label": "2027/01/01 11:00",
+      "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+      "link": "https://gigazine.net/news/20270101-grok-5-beta/",
+      "source": "Gigazine",
+      "published_label": "2027/01/01 15:54",
+      "importance": 5,
+      "tags": [
+        "新作ゲーム",
+        "AI",
+        "アプリ",
+        "グラビア"
+      ]
+    },
+    {
+      "title": "【悲報】NMB48山本彩さん、AIで結婚発表してしまい炎上WWWWWWWWWWWWWWWW",
+      "link": "https://alfalfalfa.com/articles/11157448.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2027/01/01 15:30",
       "importance": 5,
       "tags": [
         "SNS・ネット",
-        "アプリ"
-      ]
-    },
-    {
-      "title": "カラオケで退勤前にエンジンをかけて放置、車に戻ったら後部座席で寝ている「知らん子」が…→警察へ通報、酔っ払いの未成年客だと判明、売ってしまった自分も犯罪者かも？",
-      "link": "https://togetter.com/li/2793294",
-      "source": "Togetter",
-      "published_label": "2027/01/01 10:22",
-      "importance": 5,
-      "tags": [
-        "事件・事故"
-      ]
-    },
-    {
-      "title": "『銀河特急 ミルキー☆サブウェイ』舞台化が決定、2027年3月30日より上演！コミカライズ版は2027年春より新章が公開",
-      "link": "https://news.denfaminicogamer.jp/news/270101b",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2027/01/01 10:10",
-      "importance": 4,
-      "tags": [
-        "ゲーム"
+        "ゲーム",
+        "エンタメ"
       ]
     }
   ],
@@ -85833,12 +85837,266 @@
         "流出動画",
         "SNS"
       ]
+    },
+    "https://alfalfalfa.com/articles/11157223.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "佳子さま",
+        "皇室",
+        "神対応"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/36559.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "話題",
+        "海外ニュース",
+        "エンタメ"
+      ]
+    },
+    "https://gigazine.net/news/20270101-grok-5-beta/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Grok 5",
+        "SpaceXSI",
+        "AIモデル",
+        "ベータ版"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2168844.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "Grok 5",
+        "SpaceX",
+        "Tesla",
+        "大規模言語モデル",
+        "GPT-6.3"
+      ]
+    },
+    "https://eiga.com/news/20270101/10/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "アオアシ",
+        "Season2",
+        "NHK Eテレ",
+        "アニメ化",
+        "放送情報"
+      ]
+    },
+    "https://eiga.com/news/20270101/8/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "2027年公開",
+        "期待作",
+        "アベンジャーズ",
+        "ゼルダの伝説",
+        "映画"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157448.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "山本彩",
+        "NMB48",
+        "AI",
+        "炎上",
+        "結婚発表"
+      ]
+    },
+    "https://gigazine.net/news/20270101-9router/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "AIエージェント",
+        "オープンソース",
+        "API",
+        "9Router",
+        "トークン"
+      ]
+    },
+    "https://www.gizmodo.jp/article/physical-ai-construction-robot/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "フィジカルAI",
+        "建設現場",
+        "ロボット",
+        "人材不足",
+        "資本業務提携"
+      ]
+    },
+    "https://www.gizmodo.jp/article/2612-ai-agent-deletes-database/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "Cursor",
+        "データベース",
+        "トラブル"
+      ]
+    },
+    "https://note.com/goroman/n/n6716ea83390b": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "生存戦略",
+        "テクノロジー",
+        "メンタルヘルス"
+      ]
+    },
+    "https://www.docker.com/ja-jp/blog/best-tools-claude-code/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Claude Code",
+        "Docker",
+        "プログラミング",
+        "開発ツール",
+        "AI"
+      ]
+    },
+    "https://www.cheriovodka.com/entry/2026/12/31/224943": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "異国料理",
+        "ZINE",
+        "東京",
+        "食文化",
+        "リスト"
+      ]
+    },
+    "https://togetter.com/li/2793520": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "ボンボン坂高校演劇部",
+        "週刊少年ジャンプ",
+        "90年代",
+        "漫画",
+        "話題"
+      ]
+    },
+    "https://qiita.com/kkwork/items/3fc6c609c520daa91050?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "プロンプト",
+        "社内業務",
+        "Qiita",
+        "プログラミング"
+      ]
+    },
+    "https://qiita.com/piacerex/items/3acad0784713d0caed1f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Elixir",
+        "分散データ処理",
+        "エッジコンピューティング",
+        "製造業",
+        "クラウド事業者"
+      ]
+    },
+    "https://www.bepal.net/archives/749394": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "PETZL",
+        "ペツル",
+        "アクティック",
+        "ヘッドランプ",
+        "アウトドア"
+      ]
+    },
+    "https://www.bepal.net/archives/749390": {
+      "category": "アウトドア",
+      "importance": 2,
+      "keywords": [
+        "PETZL",
+        "ペツル",
+        "ティカ コア",
+        "ヘッドランプ",
+        "アウトドア"
+      ]
+    },
+    "https://qiita.com/shun123/items/452a73f9d81bead3b39f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "TypeScript",
+        "Lean 4",
+        "形式検証",
+        "認可ロジック",
+        "ハンズオン"
+      ]
+    },
+    "https://www.bepal.net/archives/727118": {
+      "category": "アウトドア",
+      "importance": 2,
+      "keywords": [
+        "アイスエイジ・トレイル",
+        "ハイキング",
+        "BE-PAL",
+        "アウトドア"
+      ]
+    },
+    "https://qiita.com/Git_Dayori/items/185cc5edab1c466632a2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "GitHub",
+        "MCP",
+        "gridcraft",
+        "cursor",
+        "プログラミング"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157453.html": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "ちいかわ",
+        "画像",
+        "SNS"
+      ]
+    },
+    "https://www.47news.jp/15459578.html": {
+      "category": "経済",
+      "importance": 4,
+      "keywords": [
+        "中国恒大集団",
+        "破産宣告",
+        "恒大地産集団",
+        "不動産開発",
+        "中国経済"
+      ]
+    },
+    "https://www.nikkei.com/article/DGXZQOUE045BU0U6A201C2000000/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "富野由悠季",
+        "AI",
+        "ガンダム",
+        "アニメ制作",
+        "日本経済新聞"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは 話題 で、全体の約16%を占めています。",
-    "重要度4以上の記事は 64 件で、全体の約21%です。",
-    "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。",
-    "RVパーク × Web更新 の組み合わせが 19 件あり、分野横断の話題が見られます。"
+    "最も多いテーマは 話題 で、全体の約14%を占めています。",
+    "エンタメ 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 54 件で、全体の約18%です。",
+    "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
