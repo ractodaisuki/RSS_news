@@ -1,50 +1,51 @@
 {
-  "generated_at": "2027-01-01T11:16:02.166842Z",
-  "generated_label": "2027/01/01 20:16",
+  "generated_at": "2027-01-01T14:31:49.398771Z",
+  "generated_label": "2027/01/01 23:31",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 41,
-    "エンタメ": 38,
-    "SNS・ネット": 33,
-    "テクノロジー": 26,
-    "国際": 26,
-    "生活・社会": 26,
-    "ゲーム": 25,
+    "話題": 44,
+    "エンタメ": 41,
+    "SNS・ネット": 37,
+    "テクノロジー": 27,
+    "生活・社会": 27,
+    "ゲーム": 26,
+    "国際": 25,
     "Web更新": 22,
-    "グルメ": 22,
+    "グルメ": 21,
     "RVパーク": 20,
     "リリース": 19,
     "メディア": 18,
-    "事件・事故": 18,
-    "経済": 18,
-    "AI": 17,
-    "政治": 16,
-    "アニメ": 15,
-    "読書": 15,
-    "アウトドア": 13,
+    "アニメ": 17,
+    "経済": 16,
+    "AI": 14,
+    "事件・事故": 14,
+    "政治": 14,
+    "読書": 14,
     "ガジェット": 13,
-    "アプリ": 12,
-    "グラビア": 11,
-    "旅行": 11,
-    "科学・研究": 11,
-    "プログラミング": 10,
-    "スポーツ": 9,
+    "アウトドア": 12,
+    "アプリ": 11,
+    "プログラミング": 11,
+    "スポーツ": 10,
+    "旅行": 10,
+    "グラビア": 9,
+    "科学・研究": 9,
     "防災": 9,
     "新作ゲーム": 7,
+    "金融": 6,
     "災害": 5,
     "ゲームハード": 4,
     "ビジネス": 4,
     "芸能": 4,
     "規制・法律": 4,
-    "金融": 4,
     "健康": 3,
-    "自動車": 3,
-    "Web開発": 2,
+    "自動車": 2,
     "車中泊DIY": 2,
     "防災・避難": 2,
+    "Web開発": 1,
     "イベント": 1,
     "キャンピングカー": 1,
     "ポータブル電源": 1,
+    "医療・薬": 1,
     "広報誌": 1,
     "文芸": 1,
     "文芸時評": 1,
@@ -53,35 +54,35 @@
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 34,
-    "電ファミニコゲーマー": 26,
+    "はてなブックマーク": 35,
+    "電ファミニコゲーマー": 27,
     "Web監視": 22,
-    "Gizmodo Japan": 19,
+    "Gizmodo Japan": 20,
     "Lmaga.jp": 19,
     "映画.com": 16,
-    "Qiita": 14,
     "ライフハッカー・ジャパン": 14,
+    "Gigazine": 13,
     "ケータイ Watch": 13,
     "BE-PAL": 12,
-    "Gigazine": 11,
-    "Togetter": 10,
+    "Qiita": 12,
     "ポッカキット": 10,
     "AUTOMATON": 8,
+    "Togetter": 7,
     "オモコロ": 7,
     "Impress Watch": 4,
-    "デイリーポータルZ": 3,
+    "デイリーポータルZ": 4,
     "窓の杜": 3,
-    "WIRED Japan": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
-    "PC Watch": 1
+    "PC Watch": 1,
+    "WIRED Japan": 1
   },
   "importance_counts": {
     "1": 4,
-    "2": 75,
-    "3": 167,
-    "4": 32,
-    "5": 22
+    "2": 74,
+    "3": 164,
+    "4": 33,
+    "5": 25
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -105,36 +106,36 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-29": 1,
-    "2026-12-31": 66,
-    "2027-01-01": 213
+    "2026-12-31": 51,
+    "2027-01-01": 228
   },
   "top_tags": [
     {
       "tag": "話題",
-      "count": 41
+      "count": 44
     },
     {
       "tag": "エンタメ",
-      "count": 38
+      "count": 41
     },
     {
       "tag": "SNS・ネット",
-      "count": 33
+      "count": 37
     },
     {
       "tag": "テクノロジー",
+      "count": 27
+    },
+    {
+      "tag": "生活・社会",
+      "count": 27
+    },
+    {
+      "tag": "ゲーム",
       "count": 26
     },
     {
       "tag": "国際",
-      "count": 26
-    },
-    {
-      "tag": "生活・社会",
-      "count": 26
-    },
-    {
-      "tag": "ゲーム",
       "count": 25
     },
     {
@@ -149,11 +150,11 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 34
+      "count": 35
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 26
+      "count": 27
     },
     {
       "source": "Web監視",
@@ -161,7 +162,7 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 19
+      "count": 20
     },
     {
       "source": "Lmaga.jp",
@@ -172,11 +173,89 @@
       "count": 16
     },
     {
-      "source": "Qiita",
+      "source": "ライフハッカー・ジャパン",
       "count": 14
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "2027年1月1日から精神疾患の呼称変更 「障害」から「症」へ 発達障害→神経発達症群",
+      "link": "https://alfalfalfa.com/articles/11157559.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2027/01/01 22:30",
+      "importance": 5,
+      "tags": [
+        "医療・薬",
+        "国際",
+        "生活・社会"
+      ]
+    },
+    {
+      "title": "『ルパン三世』原作が2027年で誕生60周年！ 「ワルサーP38」や「ルパン三世 EPISODE:0 ファーストコンタクト」など、歴代TVスペシャルのオープニング映像がYouTubeで公開",
+      "link": "https://news.denfaminicogamer.jp/news/270101s",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2027/01/01 22:02",
+      "importance": 5,
+      "tags": [
+        "SNS・ネット",
+        "アニメ"
+      ]
+    },
+    {
+      "title": "世界石投げ選手権大会での不正行為スキャンダル",
+      "link": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
+      "source": "Gigazine",
+      "published_label": "2027/01/01 22:00",
+      "importance": 4,
+      "tags": [
+        "スポーツ",
+        "話題"
+      ]
+    },
+    {
+      "title": "『超かぐや姫！』新年開幕から新展開。カバー楽曲「ハッピーシンセサイザ」のMVが“デュエット版”で公開スタート、レトロデジタルな映像で画面比率も“4:3”という凝りよう",
+      "link": "https://news.denfaminicogamer.jp/news/270101p",
+      "source": "電ファミニコゲーマー",
+      "published_label": "2027/01/01 21:00",
+      "importance": 5,
+      "tags": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "title": "「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選",
+      "link": "https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/",
+      "source": "Gigazine",
+      "published_label": "2027/01/01 21:00",
+      "importance": 4,
+      "tags": [
+        "科学・研究",
+        "生活・社会",
+        "グルメ"
+      ]
+    },
+    {
+      "title": "「中国が技術を盗んでる！」と言ってたアメリカ、その逆もやってました",
+      "link": "https://www.gizmodo.jp/article/us-intelligence-sharing-ai-secrets-china/",
+      "source": "Gizmodo Japan",
+      "published_label": "2027/01/01 21:00",
+      "importance": 4,
+      "tags": [
+        "国際",
+        "テクノロジー",
+        "AI"
+      ]
+    },
+    {
+      "title": "元ニートが障害者雇用で5年働き「生きるのって簡単。自炊と家事と仕事だけで満足できる」と悟ったことを書いたはてな匿名ダイアリーに共感が集まる",
+      "link": "https://togetter.com/li/2793570",
+      "source": "Togetter",
+      "published_label": "2027/01/01 20:39",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット"
+      ]
+    },
     {
       "title": "【動画】3年前のAIの実力wwwwwwwwwwwwwwwwwwwwwwwwwwwww",
       "link": "https://alfalfalfa.com/articles/11157540.html",
@@ -209,88 +288,6 @@
         "テクノロジー",
         "ビジネス",
         "科学・研究"
-      ]
-    },
-    {
-      "title": "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え",
-      "link": "https://www.watch.impress.co.jp/docs/news/2168844.html",
-      "source": "Impress Watch",
-      "published_label": "2027/01/01 18:59",
-      "importance": 5,
-      "tags": [
-        "テクノロジー",
-        "国際",
-        "グラビア"
-      ]
-    },
-    {
-      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
-      "link": "https://gigazine.net/news/20270101-9router/",
-      "source": "Gigazine",
-      "published_label": "2027/01/01 18:00",
-      "importance": 5,
-      "tags": [
-        "経済",
-        "テクノロジー",
-        "AI",
-        "読書"
-      ]
-    },
-    {
-      "title": "「アベンジャーズ シークレット・ウォーズ」から「ゼルダの伝説」まで、2027年公開の期待作",
-      "link": "https://eiga.com/news/20270101/8/",
-      "source": "映画.com",
-      "published_label": "2027/01/01 18:00",
-      "importance": 5,
-      "tags": [
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "「アオアシ Season2」第2クール、Eテレで27年4月放送開始 27年1月2、3日に第1クールを再放送",
-      "link": "https://eiga.com/news/20270101/10/",
-      "source": "映画.com",
-      "published_label": "2027/01/01 17:00",
-      "importance": 5,
-      "tags": [
-        "アニメ",
-        "エンタメ"
-      ]
-    },
-    {
-      "title": "AI「間違って全データを消してしまいました。申し訳ありません」",
-      "link": "https://www.gizmodo.jp/article/2612-ai-agent-deletes-database/",
-      "source": "Gizmodo Japan",
-      "published_label": "2027/01/01 16:00",
-      "importance": 4,
-      "tags": [
-        "AI",
-        "事件・事故"
-      ]
-    },
-    {
-      "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
-      "link": "https://gigazine.net/news/20270101-grok-5-beta/",
-      "source": "Gigazine",
-      "published_label": "2027/01/01 15:54",
-      "importance": 5,
-      "tags": [
-        "新作ゲーム",
-        "AI",
-        "アプリ",
-        "グラビア"
-      ]
-    },
-    {
-      "title": "【悲報】NMB48山本彩さん、AIで結婚発表してしまい炎上WWWWWWWWWWWWWWWW",
-      "link": "https://alfalfalfa.com/articles/11157448.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2027/01/01 15:30",
-      "importance": 5,
-      "tags": [
-        "SNS・ネット",
-        "ゲーム",
-        "エンタメ"
       ]
     }
   ],
@@ -86091,12 +86088,255 @@
         "アニメ制作",
         "日本経済新聞"
       ]
+    },
+    "https://www.po-kaki-to.com/archives/36440.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "トー横女子",
+        "エロ動画",
+        "SNS・ネット",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157549.html": {
+      "category": "生活・社会",
+      "importance": 5,
+      "keywords": [
+        "餅",
+        "喉に詰まらせる",
+        "東京消防庁",
+        "救急搬送",
+        "正月"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157559.html": {
+      "category": "医療・薬",
+      "importance": 5,
+      "keywords": [
+        "精神疾患",
+        "呼称変更",
+        "ICD-11",
+        "神経発達症群",
+        "厚生労働省"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/270101p": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "超かぐや姫！",
+        "ハッピーシンセサイザ",
+        "カバー楽曲",
+        "MV",
+        "電ファミニコゲーマー"
+      ]
+    },
+    "https://www.gizmodo.jp/article/us-intelligence-sharing-ai-secrets-china/": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "CIA",
+        "OpenAI",
+        "Google",
+        "AI競争",
+        "機密情報"
+      ]
+    },
+    "https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "コーヒー",
+        "カフェイン",
+        "健康影響",
+        "栄養",
+        "研究"
+      ]
+    },
+    "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/": {
+      "category": "スポーツ",
+      "importance": 2,
+      "keywords": [
+        "世界石投げ選手権大会",
+        "ストーンスキミング",
+        "不正行為",
+        "スコットランド",
+        "スキャンダル"
+      ]
+    },
+    "https://togetter.com/li/2793570": {
+      "category": "生活・社会",
+      "importance": 3,
+      "keywords": [
+        "障害者雇用",
+        "ニート",
+        "はてな匿名ダイアリー",
+        "生き方",
+        "共感"
+      ]
+    },
+    "https://www.gizmodo.jp/article/journalist-reverse-spy-operation-hacker-gps/": {
+      "category": "セキュリティ",
+      "importance": 3,
+      "keywords": [
+        "ハッカー",
+        "内部告発",
+        "GPS",
+        "サイバー攻撃",
+        "中国"
+      ]
+    },
+    "https://www.bepal.net/archives/765189": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "しぶんぎ座流星群",
+        "天体観測",
+        "金星",
+        "アウトドア",
+        "夜空"
+      ]
+    },
+    "https://zenn.dev/karamage/articles/49662933e2b0ae": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI駆動開発",
+        "新言語Blood",
+        "プログラミング",
+        "ソフトウェア開発"
+      ]
+    },
+    "https://www.gamespark.jp/article/2027/01/01/176673.html": {
+      "category": "ゲーム",
+      "importance": 3,
+      "keywords": [
+        "怒首領蜂",
+        "弾幕STG",
+        "シューティングゲーム",
+        "Game*Spark",
+        "周年特集"
+      ]
+    },
+    "https://note.com/soramame_kusa/n/n757f4709d951": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "マンション",
+        "不動産市況",
+        "一次取得者",
+        "住宅購入",
+        "経済予測"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157462.html": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "尾田栄一郎",
+        "ワンピース",
+        "漫画",
+        "ジャンプ編集部"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1132020/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "お年玉プレゼント",
+        "大起水産",
+        "生ずわいがに",
+        "Lmaga.jp",
+        "キャンペーン"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1132449/": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "＝LOVE",
+        "さんまのまんま",
+        "明石家さんま",
+        "紅白歌合戦"
+      ]
+    },
+    "https://celeryin.serorin.com/2026/07/27/mate/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "マテ茶",
+        "グルメ",
+        "飲み物"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1132924/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "カメリア・マキ",
+        "魔女占い",
+        "2027年上半期",
+        "おうし座",
+        "運勢"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1132943/": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "占い",
+        "運勢",
+        "かに座",
+        "2027年上半期",
+        "魔女占い"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1132928/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "魔女占い",
+        "カメリア・マキ",
+        "2027年上半期",
+        "ふたご座"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/36020.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "海外SNS",
+        "動画",
+        "反応",
+        "話題"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/36549.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "女子高生",
+        "殺人事件",
+        "モンゴル",
+        "閲覧注意"
+      ]
+    },
+    "https://www.gizmodo.jp/article/elecom-nestout-series-b-outdoor-power-bank/": {
+      "category": "ポータブル電源",
+      "importance": 3,
+      "keywords": [
+        "エレコム",
+        "モバイルバッテリー",
+        "アウトドア",
+        "NESTOUT"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは 話題 で、全体の約14%を占めています。",
+    "最も多いテーマは 話題 で、全体の約15%を占めています。",
     "エンタメ 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 54 件で、全体の約18%です。",
+    "重要度4以上の記事は 58 件で、全体の約19%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
