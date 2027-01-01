@@ -1,52 +1,54 @@
 {
-  "generated_at": "2027-01-01T17:16:00.334915Z",
-  "generated_label": "2027/01/02 02:16",
+  "generated_at": "2027-01-01T23:27:53.626453Z",
+  "generated_label": "2027/01/02 08:27",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 47,
-    "エンタメ": 42,
-    "SNS・ネット": 38,
-    "ゲーム": 29,
-    "テクノロジー": 28,
-    "生活・社会": 26,
-    "国際": 25,
-    "Web更新": 22,
+    "話題": 46,
+    "エンタメ": 41,
+    "SNS・ネット": 35,
+    "ゲーム": 33,
+    "テクノロジー": 31,
+    "国際": 30,
+    "Web更新": 21,
+    "アニメ": 21,
+    "生活・社会": 21,
     "RVパーク": 20,
-    "アニメ": 20,
     "リリース": 19,
-    "グルメ": 18,
     "メディア": 18,
-    "政治": 16,
+    "アプリ": 16,
+    "グルメ": 16,
     "読書": 16,
-    "経済": 15,
-    "ガジェット": 13,
-    "AI": 12,
-    "アウトドア": 12,
-    "事件・事故": 12,
-    "アプリ": 11,
-    "スポーツ": 11,
-    "旅行": 11,
-    "科学・研究": 10,
-    "プログラミング": 9,
+    "政治": 15,
+    "アウトドア": 13,
+    "グラビア": 13,
+    "事件・事故": 13,
+    "経済": 13,
+    "ガジェット": 12,
+    "スポーツ": 12,
+    "プログラミング": 12,
+    "科学・研究": 12,
+    "AI": 10,
     "防災": 9,
-    "グラビア": 8,
-    "新作ゲーム": 7,
-    "規制・法律": 7,
-    "金融": 6,
+    "新作ゲーム": 8,
+    "旅行": 8,
+    "規制・法律": 6,
+    "Web開発": 5,
     "災害": 5,
-    "ゲームハード": 4,
-    "ビジネス": 4,
+    "金融": 5,
+    "個人開発": 3,
     "健康": 3,
+    "ゲームハード": 2,
+    "ビジネス": 2,
+    "医療・薬": 2,
     "自動車": 2,
     "芸能": 2,
     "車中泊DIY": 2,
     "防災・避難": 2,
-    "Web開発": 1,
     "イベント": 1,
     "キャンピングカー": 1,
     "ポータブル電源": 1,
-    "医療・薬": 1,
     "広報誌": 1,
+    "教育": 1,
     "文芸": 1,
     "文芸時評": 1,
     "考える": 1,
@@ -54,35 +56,35 @@
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 35,
-    "電ファミニコゲーマー": 27,
-    "Web監視": 22,
-    "Gizmodo Japan": 20,
-    "Lmaga.jp": 19,
-    "映画.com": 16,
-    "ケータイ Watch": 14,
-    "ライフハッカー・ジャパン": 14,
-    "Gigazine": 13,
+    "はてなブックマーク": 36,
+    "電ファミニコゲーマー": 24,
+    "Web監視": 21,
+    "Lmaga.jp": 20,
+    "Qiita": 17,
+    "Gizmodo Japan": 16,
+    "ケータイ Watch": 15,
+    "映画.com": 15,
     "BE-PAL": 12,
-    "Qiita": 10,
+    "Gigazine": 12,
+    "ライフハッカー・ジャパン": 12,
+    "AUTOMATON": 10,
     "ポッカキット": 10,
-    "AUTOMATON": 8,
-    "Togetter": 8,
-    "オモコロ": 7,
-    "Impress Watch": 4,
+    "Togetter": 7,
+    "オモコロ": 6,
+    "Impress Watch": 5,
     "デイリーポータルZ": 4,
     "窓の杜": 3,
+    "WIRED Japan": 2,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
-    "PC Watch": 1,
-    "WIRED Japan": 1
+    "PC Watch": 1
   },
   "importance_counts": {
     "1": 4,
-    "2": 68,
-    "3": 166,
-    "4": 36,
-    "5": 26
+    "2": 66,
+    "3": 170,
+    "4": 32,
+    "5": 28
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -106,42 +108,42 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-29": 1,
-    "2026-12-31": 48,
-    "2027-01-01": 219,
-    "2027-01-02": 12
+    "2026-12-31": 18,
+    "2027-01-01": 206,
+    "2027-01-02": 55
   },
   "top_tags": [
     {
       "tag": "話題",
-      "count": 47
+      "count": 46
     },
     {
       "tag": "エンタメ",
-      "count": 42
+      "count": 41
     },
     {
       "tag": "SNS・ネット",
-      "count": 38
+      "count": 35
     },
     {
       "tag": "ゲーム",
-      "count": 29
+      "count": 33
     },
     {
       "tag": "テクノロジー",
-      "count": 28
-    },
-    {
-      "tag": "生活・社会",
-      "count": 26
+      "count": 31
     },
     {
       "tag": "国際",
-      "count": 25
+      "count": 30
     },
     {
       "tag": "Web更新",
-      "count": 22
+      "count": 21
+    },
+    {
+      "tag": "アニメ",
+      "count": 21
     }
   ],
   "top_sources": [
@@ -151,34 +153,77 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 35
+      "count": 36
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 27
+      "count": 24
     },
     {
       "source": "Web監視",
-      "count": 22
-    },
-    {
-      "source": "Gizmodo Japan",
-      "count": 20
+      "count": 21
     },
     {
       "source": "Lmaga.jp",
-      "count": 19
+      "count": 20
     },
     {
-      "source": "映画.com",
+      "source": "Qiita",
+      "count": 17
+    },
+    {
+      "source": "Gizmodo Japan",
       "count": 16
     },
     {
       "source": "ケータイ Watch",
-      "count": 14
+      "count": 15
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "米政府、耐量子暗号(PQC)への移行加速を要請 優先すべき暗号を明示",
+      "link": "https://www.watch.impress.co.jp/docs/news/2168840.html",
+      "source": "Impress Watch",
+      "published_label": "2027/01/02 08:00",
+      "importance": 5,
+      "tags": [
+        "政治",
+        "規制・法律",
+        "国際"
+      ]
+    },
+    {
+      "title": "吉沢亮「新しい年の幕開けにふさわしい映画」「国宝」インタビューが公開【本日放送】",
+      "link": "https://eiga.com/news/20270102/3/",
+      "source": "映画.com",
+      "published_label": "2027/01/02 08:00",
+      "importance": 5,
+      "tags": [
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "適応障害の人が忘れてはいけないこと。",
+      "link": "https://alfalfalfa.com/articles/11157565.html",
+      "source": "alfalfalfa.com",
+      "published_label": "2027/01/02 07:30",
+      "importance": 5,
+      "tags": [
+        "SNS・ネット",
+        "エンタメ"
+      ]
+    },
+    {
+      "title": "timelesz菊池風磨「うたおや」ステージ衣装のビジュアルが公開",
+      "link": "https://eiga.com/news/20270102/1/",
+      "source": "映画.com",
+      "published_label": "2027/01/02 06:00",
+      "importance": 5,
+      "tags": [
+        "エンタメ"
+      ]
+    },
     {
       "title": "ドカ食いダイスキ！ もちづきさん・第27話 | ヤングアニマルWeb",
       "link": "https://younganimal.com/episodes/a60ee0ac317a6",
@@ -206,6 +251,29 @@
       ]
     },
     {
+      "title": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ",
+      "link": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+      "source": "はてなブックマーク",
+      "published_label": "2027/01/01 23:48",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "アプリ",
+        "AI"
+      ]
+    },
+    {
+      "title": "2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ",
+      "link": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
+      "source": "はてなブックマーク",
+      "published_label": "2027/01/01 22:56",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "AI"
+      ]
+    },
+    {
       "title": "2027年1月1日から精神疾患の呼称変更 「障害」から「症」へ 発達障害→神経発達症群",
       "link": "https://alfalfalfa.com/articles/11157559.html",
       "source": "alfalfalfa.com",
@@ -226,71 +294,6 @@
       "tags": [
         "SNS・ネット",
         "アニメ"
-      ]
-    },
-    {
-      "title": "世界石投げ選手権大会での不正行為スキャンダル",
-      "link": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
-      "source": "Gigazine",
-      "published_label": "2027/01/01 22:00",
-      "importance": 4,
-      "tags": [
-        "スポーツ",
-        "話題"
-      ]
-    },
-    {
-      "title": "コミケでウキウキで買ったNTRエロ本が導入部分のみで「本編は年明けにFANZAで出します！！」と書いてあってほんまにくだらん→「DLC商法やん」「そんなもん買わせんなよ…」",
-      "link": "https://togetter.com/li/2793595",
-      "source": "Togetter",
-      "published_label": "2027/01/01 21:38",
-      "importance": 5,
-      "tags": [
-        "SNS・ネット"
-      ]
-    },
-    {
-      "title": "『超かぐや姫！』新年開幕から新展開。カバー楽曲「ハッピーシンセサイザ」のMVが“デュエット版”で公開スタート、レトロデジタルな映像で画面比率も“4:3”という凝りよう",
-      "link": "https://news.denfaminicogamer.jp/news/270101p",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2027/01/01 21:00",
-      "importance": 5,
-      "tags": [
-        "テクノロジー"
-      ]
-    },
-    {
-      "title": "「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選",
-      "link": "https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/",
-      "source": "Gigazine",
-      "published_label": "2027/01/01 21:00",
-      "importance": 4,
-      "tags": [
-        "科学・研究",
-        "生活・社会",
-        "グルメ"
-      ]
-    },
-    {
-      "title": "「中国が技術を盗んでる！」と言ってたアメリカ、その逆もやってました",
-      "link": "https://www.gizmodo.jp/article/us-intelligence-sharing-ai-secrets-china/",
-      "source": "Gizmodo Japan",
-      "published_label": "2027/01/01 21:00",
-      "importance": 4,
-      "tags": [
-        "国際",
-        "テクノロジー",
-        "AI"
-      ]
-    },
-    {
-      "title": "元ニートが障害者雇用で5年働き「生きるのって簡単。自炊と家事と仕事だけで満足できる」と悟ったことを書いたはてな匿名ダイアリーに共感が集まる",
-      "link": "https://togetter.com/li/2793570",
-      "source": "Togetter",
-      "published_label": "2027/01/01 20:39",
-      "importance": 4,
-      "tags": [
-        "SNS・ネット"
       ]
     }
   ],
@@ -320,11 +323,11 @@
       "count": 18
     },
     {
-      "pair": "RVパーク × 防災",
-      "count": 9
+      "pair": "アニメ × ゲーム",
+      "count": 11
     },
     {
-      "pair": "Web更新 × 防災",
+      "pair": "RVパーク × 防災",
       "count": 9
     }
   ],
@@ -86562,12 +86565,250 @@
         "価格転嫁",
         "物価"
       ]
+    },
+    "https://alfalfalfa.com/articles/11157368.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "南米",
+        "チアガール",
+        "動画",
+        "ネット話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157408.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "民族衣装",
+        "ディアンドル",
+        "アオザイ",
+        "画像"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157409.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "30代女性",
+        "セクシー",
+        "ネット騒然",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157410.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "森香澄",
+        "きつねダンス",
+        "芸能人",
+        "話題"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/36757.html": {
+      "category": "事件・事故",
+      "importance": 2,
+      "keywords": [
+        "性的拷問動画",
+        "個人活動",
+        "日本人女性",
+        "ポッカキット",
+        "閲覧注意"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/36709.html": {
+      "category": "事件・事故",
+      "importance": 2,
+      "keywords": [
+        "近親相姦",
+        "出産",
+        "妊娠",
+        "事件"
+      ]
+    },
+    "https://gigazine.net/news/20270102-teen-one-word-answer/": {
+      "category": "教育",
+      "importance": 3,
+      "keywords": [
+        "子ども",
+        "コミュニケーション",
+        "教育学",
+        "会話",
+        "子育て"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157367.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "漫画家",
+        "サイン会",
+        "話題",
+        "エンタメ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157377.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "美人画家",
+        "謎",
+        "ネット話題"
+      ]
+    },
+    "https://eiga.com/news/20270102/1/": {
+      "category": "芸能",
+      "importance": 3,
+      "keywords": [
+        "timelesz",
+        "菊池風磨",
+        "うたおや",
+        "ステージ衣装"
+      ]
+    },
+    "https://eiga.com/news/20270102/3/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "吉沢亮",
+        "国宝",
+        "映画",
+        "李相日",
+        "テレビ放送"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157565.html": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "適応障害",
+        "メンタルヘルス",
+        "ストレス",
+        "心身の健康"
+      ]
+    },
+    "https://anond.hatelabo.jp/20270101155953": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "ASD",
+        "発達障害",
+        "エンジニア",
+        "結婚"
+      ]
+    },
+    "https://qiita.com/hayao_k/items/3350a2c073a56d72910c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "Amazon Bedrock",
+        "AgentCore",
+        "構造化出力",
+        "JSONスキーマ"
+      ]
+    },
+    "https://qiita.com/taka_yayoi/items/968e66da95880c07903d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Databricks",
+        "Unity Catalog",
+        "データガバナンス",
+        "Qiita"
+      ]
+    },
+    "https://37signals.com/notice/2026-12-30/post-mortem": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "セキュリティ",
+        "インシデント",
+        "アカウント情報",
+        "ポストモーテム",
+        "脆弱性"
+      ]
+    },
+    "https://qiita.com/engineer_sei2220/items/20b3ae9665795d5489c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Python",
+        "自動売買",
+        "バックテスト",
+        "プログラミング",
+        "投資"
+      ]
+    },
+    "https://tonarinoyj.jp/episode/12207421984656688793": {
+      "category": "読書",
+      "importance": 2,
+      "keywords": [
+        "双龍",
+        "となりのヤングジャンプ",
+        "こういうのがいい",
+        "漫画",
+        "年賀イラスト"
+      ]
+    },
+    "https://note.com/elis_ragina/n/naa1d4328f13c": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "秋吉敏子",
+        "ジャズ",
+        "インタビュー",
+        "柳樂光隆",
+        "音楽"
+      ]
+    },
+    "https://eiga.com/news/20270102/2/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "ジュマンジ",
+        "映画",
+        "新作",
+        "アドベンチャー"
+      ]
+    },
+    "https://qiita.com/keikeigo/items/3fb9cf2fc4bdb851b4ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "個人開発",
+      "importance": 3,
+      "keywords": [
+        "個人開発",
+        "アプリ",
+        "Cloudflare Workers",
+        "Hono",
+        "LINE Messaging API"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157413.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "新人女子アナ",
+        "テレビ初出演",
+        "特技",
+        "動画"
+      ]
+    },
+    "https://www.gizmodo.jp/article/mobilepilot/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "自動運転",
+        "ボート",
+        "ハンドル",
+        "MobilePilot",
+        "ガジェット"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは 話題 で、全体の約16%を占めています。",
+    "最も多いテーマは 話題 で、全体の約15%を占めています。",
     "エンタメ 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 62 件で、全体の約21%です。",
+    "重要度4以上の記事は 60 件で、全体の約20%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2027-01-01T17:16:00.268015Z",
-  "updated_label": "2027/01/02 02:16",
-  "count": 332,
+  "updated_at": "2027-01-01T23:27:53.528597Z",
+  "updated_label": "2027/01/02 08:27",
+  "count": 334,
   "items": [
     {
       "title": "「スマホ法」施行1年、小林史明議員に聞く――公式サイトへの外部誘導は手数料なしに、民間の“一歩”も期待",
@@ -3935,6 +3935,18 @@
       "importance": 3
     },
     {
+      "title": "電脳空間にダイブするターミナル「HolonTerm」を作った",
+      "link": "https://qiita.com/nakaken0629/items/3edebcd01b4518f8bcd5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T13:06:21Z",
+      "published_label": "2026/12/31 22:06",
+      "summary": "HolonTermの概要 電脳空間に入り込んだかのような、サイバーパンク風の見た目のターミナル「HolonTerm」を作りました。 サーバーに接続するたびに新たなノードにつながる様子が、視覚的に演出されます。ssh を実行すると、接続先が電脳空間の奥の球体の中に新しいウィ...",
+      "tags": [
+        "プログラミング"
+      ],
+      "importance": 3
+    },
+    {
       "title": "NIST曲線P-256はいつまで使えるのか？：NISTの新しい暗号移行タイムラインを解説",
       "link": "https://qiita.com/satokan3/items/ad51db0e73351d2ef92d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -4007,6 +4019,18 @@
       "tags": [
         "ゲーム",
         "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Pythonで自動売買ルールを10年分バックテストしたら「ずっと持つ」に勝てなかった｜売買コストとデータ誤りの落とし穴",
+      "link": "https://qiita.com/engineer_sei2220/items/20b3ae9665795d5489c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T13:34:46Z",
+      "published_label": "2026/12/31 22:34",
+      "summary": "はじめに 「AI や自動売買で、寝ている間に稼げるのでは？」と思い、Python で売買ルールを作って過去データで検証（バックテスト）してみました。 結論から言うと、試したどのルールも「何もせずずっと持つ（バイ・アンド・ホールド）」に安定して勝てませんでした。 この記事で...",
+      "tags": [
+        "プログラミング"
       ],
       "importance": 3
     },
