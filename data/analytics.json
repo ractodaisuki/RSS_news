@@ -1,44 +1,44 @@
 {
-  "generated_at": "2027-01-01T14:31:49.398771Z",
-  "generated_label": "2027/01/01 23:31",
+  "generated_at": "2027-01-01T17:16:00.334915Z",
+  "generated_label": "2027/01/02 02:16",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 44,
-    "エンタメ": 41,
-    "SNS・ネット": 37,
-    "テクノロジー": 27,
-    "生活・社会": 27,
-    "ゲーム": 26,
+    "話題": 47,
+    "エンタメ": 42,
+    "SNS・ネット": 38,
+    "ゲーム": 29,
+    "テクノロジー": 28,
+    "生活・社会": 26,
     "国際": 25,
     "Web更新": 22,
-    "グルメ": 21,
     "RVパーク": 20,
+    "アニメ": 20,
     "リリース": 19,
+    "グルメ": 18,
     "メディア": 18,
-    "アニメ": 17,
-    "経済": 16,
-    "AI": 14,
-    "事件・事故": 14,
-    "政治": 14,
-    "読書": 14,
+    "政治": 16,
+    "読書": 16,
+    "経済": 15,
     "ガジェット": 13,
+    "AI": 12,
     "アウトドア": 12,
+    "事件・事故": 12,
     "アプリ": 11,
-    "プログラミング": 11,
-    "スポーツ": 10,
-    "旅行": 10,
-    "グラビア": 9,
-    "科学・研究": 9,
+    "スポーツ": 11,
+    "旅行": 11,
+    "科学・研究": 10,
+    "プログラミング": 9,
     "防災": 9,
+    "グラビア": 8,
     "新作ゲーム": 7,
+    "規制・法律": 7,
     "金融": 6,
     "災害": 5,
     "ゲームハード": 4,
     "ビジネス": 4,
-    "芸能": 4,
-    "規制・法律": 4,
     "健康": 3,
     "自動車": 2,
+    "芸能": 2,
     "車中泊DIY": 2,
     "防災・避難": 2,
     "Web開発": 1,
@@ -60,14 +60,14 @@
     "Gizmodo Japan": 20,
     "Lmaga.jp": 19,
     "映画.com": 16,
+    "ケータイ Watch": 14,
     "ライフハッカー・ジャパン": 14,
     "Gigazine": 13,
-    "ケータイ Watch": 13,
     "BE-PAL": 12,
-    "Qiita": 12,
+    "Qiita": 10,
     "ポッカキット": 10,
     "AUTOMATON": 8,
-    "Togetter": 7,
+    "Togetter": 8,
     "オモコロ": 7,
     "Impress Watch": 4,
     "デイリーポータルZ": 4,
@@ -79,10 +79,10 @@
   },
   "importance_counts": {
     "1": 4,
-    "2": 74,
-    "3": 164,
-    "4": 33,
-    "5": 25
+    "2": 68,
+    "3": 166,
+    "4": 36,
+    "5": 26
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -106,32 +106,33 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-29": 1,
-    "2026-12-31": 51,
-    "2027-01-01": 228
+    "2026-12-31": 48,
+    "2027-01-01": 219,
+    "2027-01-02": 12
   },
   "top_tags": [
     {
       "tag": "話題",
-      "count": 44
+      "count": 47
     },
     {
       "tag": "エンタメ",
-      "count": 41
+      "count": 42
     },
     {
       "tag": "SNS・ネット",
-      "count": 37
-    },
-    {
-      "tag": "テクノロジー",
-      "count": 27
-    },
-    {
-      "tag": "生活・社会",
-      "count": 27
+      "count": 38
     },
     {
       "tag": "ゲーム",
+      "count": 29
+    },
+    {
+      "tag": "テクノロジー",
+      "count": 28
+    },
+    {
+      "tag": "生活・社会",
       "count": 26
     },
     {
@@ -173,11 +174,37 @@
       "count": 16
     },
     {
-      "source": "ライフハッカー・ジャパン",
+      "source": "ケータイ Watch",
       "count": 14
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "ドカ食いダイスキ！ もちづきさん・第27話 | ヤングアニマルWeb",
+      "link": "https://younganimal.com/episodes/a60ee0ac317a6",
+      "source": "はてなブックマーク",
+      "published_label": "2027/01/02 00:09",
+      "importance": 4,
+      "tags": [
+        "読書",
+        "ゲーム",
+        "規制・法律",
+        "SNS・ネット"
+      ]
+    },
+    {
+      "title": "ドカ食いダイスキ！ もちづきさん・第27話 | ヤングアニマルWeb",
+      "link": "https://younganimal.com/episodes/d12d278791d09",
+      "source": "はてなブックマーク",
+      "published_label": "2027/01/02 00:04",
+      "importance": 4,
+      "tags": [
+        "読書",
+        "ゲーム",
+        "規制・法律",
+        "SNS・ネット"
+      ]
+    },
     {
       "title": "2027年1月1日から精神疾患の呼称変更 「障害」から「症」へ 発達障害→神経発達症群",
       "link": "https://alfalfalfa.com/articles/11157559.html",
@@ -210,6 +237,16 @@
       "tags": [
         "スポーツ",
         "話題"
+      ]
+    },
+    {
+      "title": "コミケでウキウキで買ったNTRエロ本が導入部分のみで「本編は年明けにFANZAで出します！！」と書いてあってほんまにくだらん→「DLC商法やん」「そんなもん買わせんなよ…」",
+      "link": "https://togetter.com/li/2793595",
+      "source": "Togetter",
+      "published_label": "2027/01/01 21:38",
+      "importance": 5,
+      "tags": [
+        "SNS・ネット"
       ]
     },
     {
@@ -254,40 +291,6 @@
       "importance": 4,
       "tags": [
         "SNS・ネット"
-      ]
-    },
-    {
-      "title": "【動画】3年前のAIの実力wwwwwwwwwwwwwwwwwwwwwwwwwwwww",
-      "link": "https://alfalfalfa.com/articles/11157540.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2027/01/01 20:15",
-      "importance": 4,
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "title": "記者たちの逆スパイ作戦。ハッカーに偽の機密資料を渡してGPSで追跡",
-      "link": "https://www.gizmodo.jp/article/journalist-reverse-spy-operation-hacker-gps/",
-      "source": "Gizmodo Japan",
-      "published_label": "2027/01/01 20:00",
-      "importance": 4,
-      "tags": [
-        "政治",
-        "国際",
-        "規制・法律"
-      ]
-    },
-    {
-      "title": "重機をロボが動かす。建設現場へフィジカルAI導入、人材不足の解決策となるか",
-      "link": "https://www.gizmodo.jp/article/physical-ai-construction-robot/",
-      "source": "Gizmodo Japan",
-      "published_label": "2027/01/01 19:00",
-      "importance": 5,
-      "tags": [
-        "テクノロジー",
-        "ビジネス",
-        "科学・研究"
       ]
     }
   ],
@@ -86331,12 +86334,240 @@
         "アウトドア",
         "NESTOUT"
       ]
+    },
+    "https://alfalfalfa.com/articles/11157359.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "美人画家",
+        "正体",
+        "話題",
+        "インターネット"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/270101s": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "ルパン三世",
+        "原作誕生60周年",
+        "ワルサーP38",
+        "TVスペシャル",
+        "YouTube"
+      ]
+    },
+    "https://togetter.com/li/2793595": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "コミケ",
+        "同人誌",
+        "DLC商法",
+        "Togetter",
+        "炎上"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157540.html": {
+      "category": "AI",
+      "importance": 2,
+      "keywords": [
+        "AI",
+        "動画",
+        "テクノロジー",
+        "話題"
+      ]
+    },
+    "https://younganimal.com/episodes/a60ee0ac317a6": {
+      "category": "読書",
+      "importance": 2,
+      "keywords": [
+        "ドカ食いダイスキ！ もちづきさん",
+        "ヤングアニマルWeb",
+        "漫画"
+      ]
+    },
+    "https://younganimal.com/episodes/d12d278791d09": {
+      "category": "読書",
+      "importance": 2,
+      "keywords": [
+        "ドカ食いダイスキ！もちづきさん",
+        "ヤングアニマルWeb",
+        "マンガ",
+        "Web連載"
+      ]
+    },
+    "https://mainichi.jp/articles/20270101/k00/00m/030/123000c": {
+      "category": "経済",
+      "importance": 4,
+      "keywords": [
+        "韓国",
+        "輸出額",
+        "経済",
+        "半導体",
+        "日本"
+      ]
+    },
+    "https://note.com/movie_review525/n/n0a002d38121d": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "映画",
+        "ワースト10",
+        "映画感想",
+        "ランキング"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157401.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "ゆりにゃ",
+        "YouTuber",
+        "SNS",
+        "話題"
+      ]
+    },
+    "https://shonenjumpplus.com/episode/14369603304938010627": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "少年ジャンプ＋",
+        "ときわ四葩",
+        "マンガ",
+        "来見沢善彦の愚行"
+      ]
+    },
+    "https://shonenjumpplus.com/episode/14369603304938010716": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "少年ジャンプ＋",
+        "深津ザオウ",
+        "あっ、悪魔ちゃん",
+        "マンガ"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1133021/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "お年玉プレゼント",
+        "阪急阪神ホテルズ",
+        "食事券",
+        "ランチ",
+        "ディナー"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1135290/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "あみだ池大黒",
+        "福袋",
+        "大阪銘菓",
+        "おこし"
+      ]
+    },
+    "https://eiga.com/news/20270101/7/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "Amazonプライムビデオ",
+        "映画",
+        "配信まとめ",
+        "ザ・スーパーマリオギャラクシー・ムービー"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157563.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "X民",
+        "テレビ",
+        "SNS",
+        "炎上",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157414.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "北関東系美女",
+        "画像",
+        "話題",
+        "エンタメ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157533.html": {
+      "category": "芸能",
+      "importance": 3,
+      "keywords": [
+        "M-1",
+        "離婚",
+        "NON STYLE",
+        "井上裕介"
+      ]
+    },
+    "https://www.lmaga.jp/news/2026/12/1134523/": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "魔女占い",
+        "占い",
+        "星座",
+        "運勢",
+        "カメリア・マキ"
+      ]
+    },
+    "https://www.4gamer.net/games/991/G999101/20261228008/": {
+      "category": "ゲームハード",
+      "importance": 3,
+      "keywords": [
+        "ストレージ",
+        "SSD",
+        "PS5",
+        "歴史",
+        "ゲーム"
+      ]
+    },
+    "https://www.bepal.net/archives/96078": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "アウトドアベンチ",
+        "キャンプ",
+        "おすすめ",
+        "機能",
+        "サイズ"
+      ]
+    },
+    "https://president.jp/articles/-/125372": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "ジェフ・ベゾス",
+        "ヨット",
+        "億万長者",
+        "カリブ海"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157470.html": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "値上げ",
+        "消費",
+        "商売",
+        "価格転嫁",
+        "物価"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは 話題 で、全体の約15%を占めています。",
+    "最も多いテーマは 話題 で、全体の約16%を占めています。",
     "エンタメ 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 58 件で、全体の約19%です。",
+    "重要度4以上の記事は 62 件で、全体の約21%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
