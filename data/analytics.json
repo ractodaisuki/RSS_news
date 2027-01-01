@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T06:02:30.001112Z",
-  "generated_label": "2027/01/01 15:02",
+  "generated_at": "2027-01-01T06:22:41.952258Z",
+  "generated_label": "2027/01/01 15:22",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 49,
-    "エンタメ": 35,
-    "生活・社会": 31,
-    "テクノロジー": 30,
+    "話題": 47,
+    "エンタメ": 36,
+    "生活・社会": 30,
+    "SNS・ネット": 29,
     "ゲーム": 29,
-    "SNS・ネット": 28,
+    "テクノロジー": 29,
+    "事件・事故": 23,
     "Web更新": 22,
-    "事件・事故": 22,
     "グルメ": 21,
     "RVパーク": 20,
+    "国際": 20,
     "リリース": 19,
-    "国際": 19,
     "メディア": 18,
     "経済": 17,
-    "AI": 16,
+    "AI": 15,
     "アニメ": 15,
     "政治": 14,
     "読書": 14,
@@ -26,15 +26,15 @@
     "グラビア": 11,
     "旅行": 11,
     "アプリ": 10,
-    "科学・研究": 10,
-    "スポーツ": 9,
+    "スポーツ": 10,
+    "科学・研究": 9,
     "防災": 9,
-    "プログラミング": 8,
+    "プログラミング": 7,
     "新作ゲーム": 5,
+    "自動車": 5,
     "規制・法律": 5,
     "ビジネス": 4,
     "災害": 4,
-    "自動車": 4,
     "ゲームハード": 3,
     "医療・薬": 3,
     "芸能": 3,
@@ -66,24 +66,23 @@
     "Qiita": 12,
     "ライフハッカー・ジャパン": 12,
     "ポッカキット": 10,
+    "Togetter": 8,
     "AUTOMATON": 7,
-    "Togetter": 7,
     "オモコロ": 5,
     "デイリーポータルZ": 4,
     "Impress Watch": 3,
     "窓の杜": 3,
     "WIRED Japan": 2,
-    "ITmedia NEWS": 1,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
     "PC Watch": 1
   },
   "importance_counts": {
     "1": 2,
-    "2": 72,
+    "2": 73,
     "3": 161,
     "4": 46,
-    "5": 19
+    "5": 18
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -107,40 +106,40 @@
     "2026-12-04": 1,
     "2026-12-24": 1,
     "2026-12-29": 1,
-    "2026-12-31": 122,
-    "2027-01-01": 157
+    "2026-12-31": 118,
+    "2027-01-01": 161
   },
   "top_tags": [
     {
       "tag": "話題",
-      "count": 49
+      "count": 47
     },
     {
       "tag": "エンタメ",
-      "count": 35
+      "count": 36
     },
     {
       "tag": "生活・社会",
-      "count": 31
+      "count": 30
     },
     {
-      "tag": "テクノロジー",
-      "count": 30
+      "tag": "SNS・ネット",
+      "count": 29
     },
     {
       "tag": "ゲーム",
       "count": 29
     },
     {
-      "tag": "SNS・ネット",
-      "count": 28
-    },
-    {
-      "tag": "Web更新",
-      "count": 22
+      "tag": "テクノロジー",
+      "count": 29
     },
     {
       "tag": "事件・事故",
+      "count": 23
+    },
+    {
+      "tag": "Web更新",
       "count": 22
     }
   ],
@@ -85579,11 +85578,266 @@
         "ネットフリックス",
         "TOKIO"
       ]
+    },
+    "https://news.denfaminicogamer.jp/news/270101b": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "銀河特急 ミルキー☆サブウェイ",
+        "舞台化",
+        "コミカライズ",
+        "松崎史也",
+        "電ファミニコゲーマー"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/270101a": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "一紙登仙",
+        "Steam",
+        "ローグライト",
+        "ARPG",
+        "インディーゲーム"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/topic/2166913.html": {
+      "category": "旅行",
+      "importance": 3,
+      "keywords": [
+        "年末年始",
+        "高速道路",
+        "渋滞",
+        "帰省",
+        "NEXCO"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2168594.html": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "楽天",
+        "初売り",
+        "楽天市場",
+        "セール",
+        "福袋"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157398.html": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "辺野古",
+        "活動家",
+        "反基地運動",
+        "政治"
+      ]
+    },
+    "https://www.chibanippo.co.jp//articles/1710025": {
+      "category": "生活・社会",
+      "importance": 3,
+      "keywords": [
+        "ユニクロ",
+        "病院",
+        "鴨川",
+        "地域貢献"
+      ]
+    },
+    "https://kyoba.hatenablog.com/entry/2026/12/31/130000": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "映画",
+        "ブログ",
+        "感想",
+        "2026年"
+      ]
+    },
+    "https://president.jp/articles/-/121288": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "伊藤忠",
+        "経営者",
+        "40代",
+        "キャリア",
+        "ビジネス"
+      ]
+    },
+    "https://www.bepal.net/archives/759510": {
+      "category": "車中泊",
+      "importance": 3,
+      "keywords": [
+        "車中泊",
+        "キャンピングカー",
+        "マナー",
+        "ヨーロッパ",
+        "RVパーク"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157297.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "テレビ",
+        "SNS",
+        "話題",
+        "動画"
+      ]
+    },
+    "https://wired.jp/article/2027-editors-letter/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "WIRED",
+        "AI",
+        "テクノロジー",
+        "編集長"
+      ]
+    },
+    "https://automaton-media.com/articles/columnjp/20261231-487997/": {
+      "category": "ゲーム",
+      "importance": 2,
+      "keywords": [
+        "AUTOMATON",
+        "ゲーム・オブ・ザ・イヤー",
+        "2026年",
+        "ゲーム",
+        "コラム"
+      ]
+    },
+    "https://qiita.com/satokan3/items/ad51db0e73351d2ef92d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "NIST",
+        "暗号移行",
+        "P-256",
+        "セキュリティ",
+        "暗号アルゴリズム"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157437.html": {
+      "category": "自動車",
+      "importance": 4,
+      "keywords": [
+        "SUBARU",
+        "インプレッサ",
+        "生産終了",
+        "自動車"
+      ]
+    },
+    "https://friday.kodansha.co.jp/article/490950": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "生活苦",
+        "事件",
+        "裁判",
+        "家族"
+      ]
+    },
+    "https://note.com/brainjuice901/n/n31785dca30d0": {
+      "category": "教育",
+      "importance": 2,
+      "keywords": [
+        "東大",
+        "凡人",
+        "アイデンティティ",
+        "挫折",
+        "教育"
+      ]
+    },
+    "https://togetter.com/li/2793337": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "紅白歌合戦",
+        "就職氷河期",
+        "出演者",
+        "世代"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/20270101-488035/": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "FGO",
+        "蒼崎橙子",
+        "新作サーヴァント",
+        "正月キャンペーン",
+        "ゲーム"
+      ]
+    },
+    "https://www.bepal.net/archives/578268": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "テント",
+        "おすすめ",
+        "ランキング",
+        "BE-PAL",
+        "キャンプ"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1133032/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "びっくりドンキー",
+        "お年玉プレゼント",
+        "お食事券",
+        "Lmaga.jp",
+        "ハンバーグ"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1132037/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "くら寿司",
+        "お年玉",
+        "プレゼント",
+        "食事券",
+        "無添加"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1133230/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "お年玉プレゼント",
+        "福井県小浜市",
+        "グルメ",
+        "越前がに",
+        "鯖街道セット"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157308.html": {
+      "category": "経済",
+      "importance": 4,
+      "keywords": [
+        "日本郵政",
+        "楽天グループ",
+        "特別損失",
+        "株価下落",
+        "決算"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/36384.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "TikToker",
+        "自殺",
+        "流出動画",
+        "SNS"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは 話題 で、全体の約16%を占めています。",
-    "重要度4以上の記事は 65 件で、全体の約22%です。",
+    "重要度4以上の記事は 64 件で、全体の約21%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。",
     "RVパーク × Web更新 の組み合わせが 19 件あり、分野横断の話題が見られます。"
   ]
