@@ -1,47 +1,47 @@
 {
-  "generated_at": "2027-01-01T23:27:53.626453Z",
-  "generated_label": "2027/01/02 08:27",
+  "generated_at": "2027-01-02T00:01:23.775570Z",
+  "generated_label": "2027/01/02 09:01",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 46,
-    "エンタメ": 41,
-    "SNS・ネット": 35,
+    "話題": 47,
+    "エンタメ": 40,
+    "SNS・ネット": 36,
     "ゲーム": 33,
     "テクノロジー": 31,
     "国際": 30,
+    "アニメ": 22,
+    "生活・社会": 22,
     "Web更新": 21,
-    "アニメ": 21,
-    "生活・社会": 21,
     "RVパーク": 20,
     "リリース": 19,
     "メディア": 18,
-    "アプリ": 16,
+    "アプリ": 17,
     "グルメ": 16,
     "読書": 16,
-    "政治": 15,
+    "政治": 14,
     "アウトドア": 13,
-    "グラビア": 13,
+    "スポーツ": 13,
+    "プログラミング": 13,
     "事件・事故": 13,
     "経済": 13,
     "ガジェット": 12,
-    "スポーツ": 12,
-    "プログラミング": 12,
-    "科学・研究": 12,
+    "グラビア": 12,
+    "科学・研究": 11,
     "AI": 10,
+    "新作ゲーム": 9,
     "防災": 9,
-    "新作ゲーム": 8,
     "旅行": 8,
     "規制・法律": 6,
     "Web開発": 5,
     "災害": 5,
     "金融": 5,
-    "個人開発": 3,
     "健康": 3,
+    "芸能": 3,
     "ゲームハード": 2,
     "ビジネス": 2,
+    "個人開発": 2,
     "医療・薬": 2,
     "自動車": 2,
-    "芸能": 2,
     "車中泊DIY": 2,
     "防災・避難": 2,
     "イベント": 1,
@@ -67,24 +67,25 @@
     "BE-PAL": 12,
     "Gigazine": 12,
     "ライフハッカー・ジャパン": 12,
-    "AUTOMATON": 10,
     "ポッカキット": 10,
+    "AUTOMATON": 9,
     "Togetter": 7,
     "オモコロ": 6,
     "Impress Watch": 5,
     "デイリーポータルZ": 4,
     "窓の杜": 3,
     "WIRED Japan": 2,
+    "ITmedia NEWS": 1,
     "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
     "PC Watch": 1
   },
   "importance_counts": {
     "1": 4,
-    "2": 66,
+    "2": 67,
     "3": 170,
-    "4": 32,
-    "5": 28
+    "4": 33,
+    "5": 26
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -109,21 +110,21 @@
     "2026-12-24": 1,
     "2026-12-29": 1,
     "2026-12-31": 18,
-    "2027-01-01": 206,
-    "2027-01-02": 55
+    "2027-01-01": 200,
+    "2027-01-02": 61
   },
   "top_tags": [
     {
       "tag": "話題",
-      "count": 46
+      "count": 47
     },
     {
       "tag": "エンタメ",
-      "count": 41
+      "count": 40
     },
     {
       "tag": "SNS・ネット",
-      "count": 35
+      "count": 36
     },
     {
       "tag": "ゲーム",
@@ -138,12 +139,12 @@
       "count": 30
     },
     {
-      "tag": "Web更新",
-      "count": 21
+      "tag": "アニメ",
+      "count": 22
     },
     {
-      "tag": "アニメ",
-      "count": 21
+      "tag": "生活・社会",
+      "count": 22
     }
   ],
   "top_sources": [
@@ -181,6 +182,28 @@
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "警察から修理に出してる自分の車が雪で立ち往生して道路脇に放置されていると連絡…詐欺かと思ったら車屋が無断で代車として貸し出してると判明してブチギレ",
+      "link": "https://togetter.com/li/2793810",
+      "source": "Togetter",
+      "published_label": "2027/01/02 08:36",
+      "importance": 4,
+      "tags": [
+        "事件・事故"
+      ]
+    },
+    {
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+      "link": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+      "source": "ITmedia NEWS",
+      "published_label": "2027/01/02 08:00",
+      "importance": 4,
+      "tags": [
+        "スポーツ",
+        "プログラミング",
+        "生活・社会"
+      ]
+    },
     {
       "title": "米政府、耐量子暗号(PQC)への移行加速を要請 優先すべき暗号を明示",
       "link": "https://www.watch.impress.co.jp/docs/news/2168840.html",
@@ -272,29 +295,6 @@
         "テクノロジー",
         "AI"
       ]
-    },
-    {
-      "title": "2027年1月1日から精神疾患の呼称変更 「障害」から「症」へ 発達障害→神経発達症群",
-      "link": "https://alfalfalfa.com/articles/11157559.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2027/01/01 22:30",
-      "importance": 5,
-      "tags": [
-        "医療・薬",
-        "国際",
-        "生活・社会"
-      ]
-    },
-    {
-      "title": "『ルパン三世』原作が2027年で誕生60周年！ 「ワルサーP38」や「ルパン三世 EPISODE:0 ファーストコンタクト」など、歴代TVスペシャルのオープニング映像がYouTubeで公開",
-      "link": "https://news.denfaminicogamer.jp/news/270101s",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2027/01/01 22:02",
-      "importance": 5,
-      "tags": [
-        "SNS・ネット",
-        "アニメ"
-      ]
     }
   ],
   "cross_tag_counts": [
@@ -324,7 +324,7 @@
     },
     {
       "pair": "アニメ × ゲーム",
-      "count": 11
+      "count": 12
     },
     {
       "pair": "RVパーク × 防災",
@@ -86803,12 +86803,231 @@
         "MobilePilot",
         "ガジェット"
       ]
+    },
+    "https://alfalfalfa.com/articles/11157407.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "後藤真希",
+        "パチンコ",
+        "画像",
+        "話題"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2168840.html": {
+      "category": "セキュリティ",
+      "importance": 5,
+      "keywords": [
+        "耐量子暗号",
+        "PQC",
+        "米国政府",
+        "暗号アルゴリズム",
+        "セキュリティ"
+      ]
+    },
+    "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "エンジニア",
+        "AI",
+        "2027年",
+        "プログラミング",
+        "キャリア"
+      ]
+    },
+    "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "C#",
+        "Win32",
+        "Windowsアプリ",
+        "Microsoft",
+        "開発フレームワーク"
+      ]
+    },
+    "https://www.itmedia.co.jp/news/article/2701/02/2000004289/": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "東京大学野球部",
+        "データ分析",
+        "AI",
+        "学生アナリスト",
+        "プログラミング"
+      ]
+    },
+    "https://togetter.com/li/2793810": {
+      "category": "自動車",
+      "importance": 3,
+      "keywords": [
+        "代車",
+        "無断使用",
+        "雪",
+        "トラブル",
+        "自動車修理"
+      ]
+    },
+    "https://yanmaga.jp/viewer/comics/MADE_IN_YAMATO/0f8116ff761ab4fefd1cdbd7285d0ab8?cid=06A0000000001025122M": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "MADE IN YAMATO",
+        "ヤンマガWeb",
+        "マンガ",
+        "筋トレ女子"
+      ]
+    },
+    "https://qiita.com/yuji-arakawa/items/84496c12f7109da7649e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Windows",
+        "WSL",
+        "音声対話",
+        "ガジェット",
+        "SDK"
+      ]
+    },
+    "https://tonarinoyj.jp/episode/12207421984660882073": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "もりぐちあきら",
+        "となりのヤングジャンプ",
+        "ラブコメディ",
+        "マンガ"
+      ]
+    },
+    "https://shonenjumpplus.com/episode/14369603304938010517": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "少年ジャンプ＋",
+        "極東魔導戦区",
+        "宮田大介",
+        "マンガ"
+      ]
+    },
+    "https://togetter.com/li/2793425": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "鏡餅",
+        "切り餅",
+        "みかん",
+        "SNS話題"
+      ]
+    },
+    "https://togetter.com/li/2793801": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "受験生",
+        "ゴミ屋敷",
+        "Togetter",
+        "SNS話題"
+      ]
+    },
+    "https://www.yomiuri.co.jp/national/20270101-GYT1T00014/": {
+      "category": "事件・事故",
+      "importance": 5,
+      "keywords": [
+        "陸上自衛隊",
+        "私的訓練",
+        "傷害容疑",
+        "逮捕",
+        "自衛隊OB"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/20270101-488088/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "エルデンリング",
+        "実写映画",
+        "Alex Garland",
+        "フロムソフトウェア"
+      ]
+    },
+    "https://qiita.com/chihineko/items/d3fab427f4be3a377c38?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Java",
+        "プログラミング",
+        "基本文法",
+        "初心者"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1131919/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "阪神梅田本店",
+        "初売り",
+        "福袋",
+        "グルメ",
+        "ひつじ"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/36517.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "東京五輪",
+        "金メダリスト",
+        "アスリート",
+        "動画流出"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1132966/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "カメリア・マキ",
+        "魔女占い",
+        "2027年上半期",
+        "おとめ座",
+        "占星術"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157464.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "政治家東進ハイスクール",
+        "話題",
+        "動画",
+        "SNS"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2701-best-books-2026-self/": {
+      "category": "読書",
+      "importance": 2,
+      "keywords": [
+        "毎日書評",
+        "2026年",
+        "5冊",
+        "ライフハッカー"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157607.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "粗品",
+        "社民党",
+        "支持率",
+        "ネット話題"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは 話題 で、全体の約15%を占めています。",
+    "最も多いテーマは 話題 で、全体の約16%を占めています。",
     "エンタメ 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 60 件で、全体の約20%です。",
+    "重要度4以上の記事は 59 件で、全体の約20%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
