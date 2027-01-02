@@ -1,10 +1,10 @@
 {
-  "state": "running",
-  "message": "RSS取得とWeb監視を実行中",
+  "state": "success",
+  "message": "更新成功（一部フィード取得失敗あり）",
   "last_started_at": "2027-01-02T06:00:18Z",
-  "last_completed_at": "2027-01-02T05:46:40Z",
-  "last_success_at": "2027-01-02T05:46:40Z",
+  "last_completed_at": "2027-01-02T06:01:30Z",
+  "last_success_at": "2027-01-02T06:01:30Z",
   "last_failure_at": "",
   "run_url": "https://github.com/ractodaisuki/RSS_news/actions/runs/53257305052",
-  "updated_at": "2027-01-02T06:00:18Z"
+  "updated_at": "2027-01-02T06:01:30Z"
 }

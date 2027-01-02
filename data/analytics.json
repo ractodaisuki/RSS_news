@@ -1,19 +1,19 @@
 {
-  "generated_at": "2027-01-02T05:46:36.768548Z",
-  "generated_label": "2027/01/02 14:46",
+  "generated_at": "2027-01-02T06:01:27.570019Z",
+  "generated_label": "2027/01/02 15:01",
   "total_articles": 300,
   "tag_counts": {
-    "エンタメ": 52,
+    "エンタメ": 50,
     "話題": 46,
-    "テクノロジー": 36,
+    "テクノロジー": 37,
     "SNS・ネット": 35,
-    "国際": 28,
-    "生活・社会": 27,
+    "国際": 29,
+    "生活・社会": 25,
     "Web更新": 21,
     "RVパーク": 20,
     "グルメ": 20,
-    "ゲーム": 20,
     "読書": 20,
+    "ゲーム": 19,
     "リリース": 19,
     "ガジェット": 18,
     "メディア": 18,
@@ -26,7 +26,7 @@
     "アニメ": 13,
     "科学・研究": 13,
     "政治": 12,
-    "事件・事故": 10,
+    "事件・事故": 11,
     "プログラミング": 9,
     "新作ゲーム": 9,
     "防災": 9,
@@ -83,9 +83,9 @@
   "importance_counts": {
     "1": 4,
     "2": 72,
-    "3": 166,
+    "3": 167,
     "4": 30,
-    "5": 28
+    "5": 27
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -110,13 +110,13 @@
     "2026-12-24": 1,
     "2026-12-29": 1,
     "2026-12-31": 1,
-    "2027-01-01": 155,
-    "2027-01-02": 123
+    "2027-01-01": 154,
+    "2027-01-02": 124
   },
   "top_tags": [
     {
       "tag": "エンタメ",
-      "count": 52
+      "count": 50
     },
     {
       "tag": "話題",
@@ -124,7 +124,7 @@
     },
     {
       "tag": "テクノロジー",
-      "count": 36
+      "count": 37
     },
     {
       "tag": "SNS・ネット",
@@ -132,11 +132,11 @@
     },
     {
       "tag": "国際",
-      "count": 28
+      "count": 29
     },
     {
       "tag": "生活・社会",
-      "count": 27
+      "count": 25
     },
     {
       "tag": "Web更新",
@@ -326,8 +326,8 @@
       "count": 10
     },
     {
-      "pair": "SNS・ネット × エンタメ",
-      "count": 10
+      "pair": "RVパーク × 防災",
+      "count": 9
     }
   ],
   "gemini_analyses": {
@@ -87244,12 +87244,203 @@
         "WAGYUMAFIA",
         "台湾"
       ]
+    },
+    "https://news.denfaminicogamer.jp/news/270102c": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "あらいぐまラスカル",
+        "無料公開",
+        "YouTube",
+        "50周年",
+        "世界名作劇場"
+      ]
+    },
+    "https://gigazine.net/news/20270102-elecom-egg-mouse/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "エレコム",
+        "EGG MOUSE",
+        "マウス",
+        "レビュー",
+        "ガジェット"
+      ]
+    },
+    "https://tamuramble.theletter.jp/posts/6a6da03a-9d86-4fb7-852d-1736c5b1e59b": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "知性",
+        "OpenAI",
+        "テクノロジー",
+        "未来"
+      ]
+    },
+    "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI環境",
+        "VPS",
+        "T3 Code",
+        "AIエージェント",
+        "開発"
+      ]
+    },
+    "https://qiita.com/satokan3/items/ad51db0e73351d2ef92d": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "NIST",
+        "P-256",
+        "暗号アルゴリズム",
+        "セキュリティ",
+        "移行タイムライン"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157602.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "X民",
+        "ネット民",
+        "海上封鎖",
+        "日本"
+      ]
+    },
+    "https://qiita.com/kizashilab/items/3779ae2d72e8c9e7b353?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AIエージェント",
+        "定期ジョブ",
+        "データ更新",
+        "エラー処理",
+        "システム運用"
+      ]
+    },
+    "https://eiga.com/news/20270102/5/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "SUKIYAKI 上を向いて歩こう",
+        "映画",
+        "689トリオ",
+        "楽曲配信",
+        "スペシャルパフォーマンス"
+      ]
+    },
+    "https://www.gizmodo.jp/article/standard-products-cross-body-bag/": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "スタンダードプロダクツ",
+        "クロスボディバッグ",
+        "タブレット",
+        "中綿入り",
+        "550円"
+      ]
+    },
+    "https://eiga.com/news/20270102/7/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "キル・ビル",
+        "種田陽平",
+        "クエンティン・タランティーノ",
+        "プロダクションデザイナー",
+        "映画"
+      ]
+    },
+    "https://eiga.com/news/20270102/15/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "午後のロードショー",
+        "尾木和佳奈",
+        "プロデューサー",
+        "映画",
+        "テレビ東京"
+      ]
+    },
+    "https://www.rakumachi.jp/news/column/412751": {
+      "category": "経済",
+      "importance": 3,
+      "keywords": [
+        "不動産",
+        "タワマン",
+        "不動産投資",
+        "価格下落"
+      ]
+    },
+    "https://togetter.com/li/2793893": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "紅白歌合戦",
+        "ピンク・レディー",
+        "SNS・ネット",
+        "話題",
+        "エピソード"
+      ]
+    },
+    "https://eiga.com/news/20270102/8/": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "アニメ",
+        "2026年",
+        "ランキング",
+        "フリーレン",
+        "薬屋のひとりごと"
+      ]
+    },
+    "https://omocoro.jp/radio/604225/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "オモコロ",
+        "ラジオ",
+        "モンゴルナイトフィーバー"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1134000/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "丸亀製麺",
+        "年明けうどん",
+        "期間限定",
+        "うどん"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1134175/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "魔女占い",
+        "てんびん座",
+        "2027年上半期",
+        "運勢",
+        "カメリア・マキ"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/36521.html": {
+      "category": "事件・事故",
+      "importance": 2,
+      "keywords": [
+        "流出",
+        "ハメ撮り",
+        "中国",
+        "SNS・ネット"
+      ]
     }
   },
   "insights": [
     "最も多いテーマは エンタメ で、全体の約17%を占めています。",
     "話題 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 58 件で、全体の約19%です。",
+    "重要度4以上の記事は 57 件で、全体の約19%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
