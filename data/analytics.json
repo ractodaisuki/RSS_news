@@ -1,46 +1,46 @@
 {
-  "generated_at": "2027-01-02T13:26:48.774123Z",
-  "generated_label": "2027/01/02 22:26",
+  "generated_at": "2027-01-02T14:32:13.196132Z",
+  "generated_label": "2027/01/02 23:32",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 46,
+    "話題": 47,
+    "テクノロジー": 45,
     "エンタメ": 43,
-    "テクノロジー": 43,
     "SNS・ネット": 40,
-    "国際": 33,
-    "生活・社会": 28,
+    "国際": 32,
+    "生活・社会": 30,
+    "グラビア": 23,
     "Web更新": 22,
-    "グラビア": 22,
     "RVパーク": 19,
-    "グルメ": 19,
+    "アニメ": 19,
     "リリース": 19,
+    "グルメ": 18,
     "メディア": 18,
-    "アニメ": 17,
     "事件・事故": 17,
-    "政治": 17,
     "科学・研究": 17,
     "アプリ": 16,
-    "AI": 15,
-    "ゲーム": 14,
+    "政治": 16,
+    "ゲーム": 15,
+    "AI": 14,
     "読書": 14,
-    "アウトドア": 12,
+    "アウトドア": 11,
     "ガジェット": 11,
+    "スポーツ": 11,
     "新作ゲーム": 11,
-    "スポーツ": 10,
-    "経済": 10,
+    "旅行": 9,
+    "経済": 9,
     "防災": 9,
     "Web開発": 8,
-    "旅行": 8,
     "車中泊DIY": 6,
     "金融": 6,
     "プログラミング": 5,
     "健康": 5,
     "個人開発": 4,
     "ゲームハード": 3,
+    "セキュリティ": 3,
     "ビジネス": 3,
     "芸能": 3,
     "規制・法律": 3,
-    "セキュリティ": 2,
     "医療・薬": 2,
     "災害": 2,
     "イベント": 1,
@@ -55,35 +55,35 @@
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 37,
+    "はてなブックマーク": 38,
     "電ファミニコゲーマー": 23,
     "Web監視": 22,
-    "Gizmodo Japan": 20,
-    "映画.com": 20,
+    "Gizmodo Japan": 19,
+    "映画.com": 19,
     "Lmaga.jp": 18,
-    "ライフハッカー・ジャパン": 15,
+    "ライフハッカー・ジャパン": 16,
+    "Gigazine": 14,
     "Qiita": 14,
-    "Gigazine": 13,
     "BE-PAL": 12,
+    "Togetter": 10,
     "ポッカキット": 10,
-    "Togetter": 9,
-    "AUTOMATON": 8,
+    "AUTOMATON": 7,
     "Impress Watch": 6,
     "オモコロ": 6,
     "WIRED Japan": 5,
     "デイリーポータルZ": 5,
-    "J-CASTトレンド": 2,
     "ケータイ Watch": 2,
     "ITmedia NEWS": 1,
+    "J-CASTトレンド": 1,
     "NHK NEWS WEB": 1,
     "PC Watch": 1
   },
   "importance_counts": {
-    "1": 5,
-    "2": 70,
-    "3": 173,
+    "1": 6,
+    "2": 68,
+    "3": 175,
     "4": 28,
-    "5": 24
+    "5": 23
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -108,20 +108,20 @@
     "2026-12-24": 1,
     "2026-12-29": 1,
     "2026-12-31": 1,
-    "2027-01-01": 69,
-    "2027-01-02": 209
+    "2027-01-01": 66,
+    "2027-01-02": 212
   },
   "top_tags": [
     {
       "tag": "話題",
-      "count": 46
-    },
-    {
-      "tag": "エンタメ",
-      "count": 43
+      "count": 47
     },
     {
       "tag": "テクノロジー",
+      "count": 45
+    },
+    {
+      "tag": "エンタメ",
       "count": 43
     },
     {
@@ -130,18 +130,18 @@
     },
     {
       "tag": "国際",
-      "count": 33
+      "count": 32
     },
     {
       "tag": "生活・社会",
-      "count": 28
-    },
-    {
-      "tag": "Web更新",
-      "count": 22
+      "count": 30
     },
     {
       "tag": "グラビア",
+      "count": 23
+    },
+    {
+      "tag": "Web更新",
       "count": 22
     }
   ],
@@ -152,7 +152,7 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 37
+      "count": 38
     },
     {
       "source": "電ファミニコゲーマー",
@@ -164,11 +164,11 @@
     },
     {
       "source": "Gizmodo Japan",
-      "count": 20
+      "count": 19
     },
     {
       "source": "映画.com",
-      "count": 20
+      "count": 19
     },
     {
       "source": "Lmaga.jp",
@@ -176,7 +176,7 @@
     },
     {
       "source": "ライフハッカー・ジャパン",
-      "count": 15
+      "count": 16
     }
   ],
   "recent_high_importance": [
@@ -216,6 +216,16 @@
       ]
     },
     {
+      "title": "「ジェスは30でも綾瀬はるかは40」SixTONESのジェシーさんと綾瀬はるかさんが結婚を発表し、様々な意見が集まるが、純愛という声も",
+      "link": "https://togetter.com/li/2794243",
+      "source": "Togetter",
+      "published_label": "2027/01/02 20:19",
+      "importance": 4,
+      "tags": [
+        "SNS・ネット"
+      ]
+    },
+    {
       "title": "『メタファー：リファンタジオ』「いらすとや」コラボイラストで描かれたキャラクター相関図が公開。主人公やガリカ、ヒュルケンベルグにルイ、ユトロダイウス5世まで、全21種が登場",
       "link": "https://news.denfaminicogamer.jp/news/270102i",
       "source": "電ファミニコゲーマー",
@@ -233,7 +243,8 @@
       "importance": 4,
       "tags": [
         "テクノロジー",
-        "AI"
+        "AI",
+        "生活・社会"
       ]
     },
     {
@@ -278,18 +289,6 @@
         "読書",
         "グルメ"
       ]
-    },
-    {
-      "title": "【悲報】人類終了。イーロン・マスク、人型ロボットを量産開始wwwwwwwwwwwwwwwwww",
-      "link": "https://alfalfalfa.com/articles/11157761.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2027/01/02 17:30",
-      "importance": 5,
-      "tags": [
-        "テクノロジー",
-        "AI",
-        "スポーツ"
-      ]
     }
   ],
   "cross_tag_counts": [
@@ -322,7 +321,7 @@
       "count": 11
     },
     {
-      "pair": "AI × テクノロジー",
+      "pair": "RVパーク × 防災",
       "count": 9
     }
   ],
@@ -87859,12 +87858,418 @@
         "SNS",
         "発信再開"
       ]
+    },
+    "https://gigazine.net/news/20270102-reject-all-didnt-stop-tracking/": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "Cookie",
+        "プライバシー",
+        "トラッキング",
+        "セキュリティ"
+      ]
+    },
+    "https://news.jp/i/1511911325989749527": {
+      "category": "事件・事故",
+      "importance": 4,
+      "keywords": [
+        "長野県警",
+        "自衛隊",
+        "死亡事件",
+        "松本署",
+        "真相解明"
+      ]
+    },
+    "https://news.yahoo.co.jp/articles/147543f4ed672d96dc01568f8910f95434d01e20": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "JR東日本",
+        "駅そば",
+        "ブランド統合",
+        "飲食事業",
+        "鉄道利用減"
+      ]
+    },
+    "https://posfie.com/@mizunotori/p/WEQXoKd": {
+      "category": "アニメ",
+      "importance": 2,
+      "keywords": [
+        "MMORPG",
+        "ライトノベル",
+        "なろう系",
+        "ソードアート・オンライン"
+      ]
+    },
+    "https://qiita.com/meridian-quantum/items/1a8b6dfe2a01a8e620b5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 4,
+      "keywords": [
+        "P-256",
+        "Ed25519",
+        "Python",
+        "証明書",
+        "SSH鍵"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157803.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "徳光和夫",
+        "長嶋茂雄",
+        "Z世代",
+        "アイドル",
+        "路線バスで寄り道の旅"
+      ]
+    },
+    "https://www.bepal.net/archives/749404": {
+      "category": "アウトドア",
+      "importance": 2,
+      "keywords": [
+        "モンベル",
+        "U.L.エアピロー ワイド",
+        "アウトドア",
+        "キャンプギア"
+      ]
+    },
+    "https://www.gizmodo.jp/article/ado-ai-electric-bicycle-safety/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "AI自転車",
+        "電動アシスト自転車",
+        "ADO",
+        "ガジェット",
+        "スマートモビリティ"
+      ]
+    },
+    "https://www.4gamer.net/games/945/G094545/20261228017/": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "ファイアーエムブレム 万紫千紅",
+        "任天堂",
+        "Nintendo Switch 2",
+        "シミュレーションRPG"
+      ]
+    },
+    "https://eiga.com/news/20270102/10/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "ラストエンペラー",
+        "シネマコンサート",
+        "映画",
+        "オーケストラ",
+        "生演奏"
+      ]
+    },
+    "https://qiita.com/yosuke-suzuki/items/77592796b831651cf624?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "個人開発",
+      "importance": 3,
+      "keywords": [
+        "アマコネ芸人",
+        "個人開発",
+        "Qiita",
+        "AWS",
+        "2026年振り返り"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1133023/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "お年玉プレゼント",
+        "茨城県産",
+        "ほしいも",
+        "詰め合わせセット"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1133611/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "大丸梅田店",
+        "バレンタイン",
+        "ショコラアンサンブル",
+        "全国百貨店共通商品券",
+        "プレゼント"
+      ]
+    },
+    "https://chuka.tokyo/yangrou_haochi": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "羊肉料理",
+        "東京",
+        "中華",
+        "未年",
+        "おすすめ"
+      ]
+    },
+    "https://qiita.com/hiroshi_buildup/items/c9dd0f6e93bca321282d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Vitest",
+        "モック",
+        "React",
+        "テスト",
+        "Supabase"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1132945/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "占い",
+        "しし座",
+        "2027年上半期",
+        "カメリア・マキ",
+        "運勢"
+      ]
+    },
+    "https://qiita.com/ryu0947/items/83ea22a34b6a456d823e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "TypeScript",
+        "Jest",
+        "React Testing Library",
+        "環境構築"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41783.html": {
+      "category": "事件・事故",
+      "importance": 2,
+      "keywords": [
+        "出稼ぎ",
+        "タイ",
+        "売春",
+        "日本人女性",
+        "動画流出"
+      ]
+    },
+    "https://www.po-kaki-to.com/archives/41775.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "ヨガ講師",
+        "不祥事",
+        "アメリカ",
+        "SNS・ネット"
+      ]
+    },
+    "https://wired.jp/article/featuring-the-wired-world-in-2027/": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "The WIRED World",
+        "2027年",
+        "テクノロジー",
+        "トレンド",
+        "未来予測"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157689.html": {
+      "category": "グラビア",
+      "importance": 2,
+      "keywords": [
+        "水着コンテスト",
+        "アメリカ",
+        "優勝者",
+        "話題"
+      ]
+    },
+    "https://qiita.com/vasreno/items/a364ca0e9b1f4eaa2efb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "AIエージェント",
+        "セキュリティ",
+        "脆弱性",
+        "プロンプトインジェクション",
+        "対策"
+      ]
+    },
+    "https://note.com/chuck_abril17/n/nec2a98db147b": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "堺雅人",
+        "紅白歌合戦",
+        "NHK",
+        "テレビ番組"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2701-next-gen-z-startup-boom-hitting-college-towns/": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "Z世代",
+        "スモールビジネス",
+        "起業",
+        "キャリア"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157591.html": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "イオン",
+        "通常営業",
+        "元日営業",
+        "小売業界",
+        "初売り"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-sony-wf-1000xm6-review/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "ソニー",
+        "WF-1000XM6",
+        "完全ワイヤレスイヤホン",
+        "レビュー"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157749.html": {
+      "category": "国際",
+      "importance": 4,
+      "keywords": [
+        "イラン",
+        "最高指導者",
+        "モジタバ・ハメネイ",
+        "トランプ大統領",
+        "国際情勢"
+      ]
+    },
+    "https://news.yahoo.co.jp/expert/articles/258019c35557b45610ceed617897a46867fe6c0c": {
+      "category": "国際",
+      "importance": 3,
+      "keywords": [
+        "ウィーンフィル",
+        "ニューイヤーコンサート",
+        "中継ボイコット",
+        "江川紹子"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2612-amazon-ezscanbizfolder/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "名刺ホルダー",
+        "キングジム",
+        "スキャン",
+        "ライフハッカー",
+        "文房具"
+      ]
+    },
+    "https://www.bepal.net/archives/757783": {
+      "category": "アウトドア",
+      "importance": 2,
+      "keywords": [
+        "アウトドア",
+        "トレイル",
+        "タイ",
+        "ハイキング",
+        "自然"
+      ]
+    },
+    "https://www.bepal.net/archives/753735": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "ジーパックス",
+        "ウルトラライト",
+        "登山装備",
+        "アウトドアブランド",
+        "バックパック"
+      ]
+    },
+    "https://qiita.com/01rabbit/items/7c7e48b517f43945182a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Qiita",
+        "AI",
+        "セキュリティ",
+        "プログラミング",
+        "スキル"
+      ]
+    },
+    "https://wired.jp/article/sz-stewart-brand-whole-earth-catalog-house-petaluma/": {
+      "category": "テクノロジー",
+      "importance": 3,
+      "keywords": [
+        "スチュアート・ブランド",
+        "ホール・アース・カタログ",
+        "シリコンバレー",
+        "DIY",
+        "WIRED"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157466.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "ハッカー",
+        "盗撮",
+        "サイバー攻撃",
+        "サーバー",
+        "事件"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2701-4-things-long-term-thinker-fxk/": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "ジェフ・ベゾス",
+        "長期思考",
+        "Amazon",
+        "ライフハック",
+        "目標達成"
+      ]
+    },
+    "https://www.bepal.net/archives/730462": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "トレッキングポール",
+        "登山",
+        "アウトドア",
+        "初心者向け",
+        "おすすめ"
+      ]
+    },
+    "https://www.sankei.com/article/20270102-FIPWZPFVMVGEJEL3KTAE2KY7JI/?outputType=asynd": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "公明党",
+        "岡本三成",
+        "陸上自衛隊",
+        "事件",
+        "文民統制"
+      ]
+    },
+    "https://eiga.com/news/20270102/13/": {
+      "category": "アニメ",
+      "importance": 3,
+      "keywords": [
+        "劇場版メダリスト",
+        "キタニタツヤ",
+        "アニメ",
+        "主題歌",
+        "映画"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは 話題 で、全体の約15%を占めています。",
-    "エンタメ 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 52 件で、全体の約17%です。",
+    "最も多いテーマは 話題 で、全体の約16%を占めています。",
+    "テクノロジー 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 51 件で、全体の約17%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
