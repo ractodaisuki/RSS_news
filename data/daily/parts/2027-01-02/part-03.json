@@ -2,12 +2,12 @@
   "date": "2027-01-02",
   "part": 3,
   "file": "part-03.json",
-  "sealed": false,
-  "count": 86,
+  "sealed": true,
+  "count": 93,
   "first_published": "2027-01-02T07:20:07Z",
-  "last_published": "2027-01-02T14:00:18Z",
-  "updated_at": "2027-01-02T14:32:13.193850Z",
-  "updated_label": "2027/01/02 23:32",
+  "last_published": "2027-01-02T09:21:07Z",
+  "updated_at": "2027-01-02T19:59:08.957913Z",
+  "updated_label": "2027/01/03 04:59",
   "items": [
     {
       "title": "JR東、主要の「駅そば」統合へ 鉄道利用減、イメージ刷新（共同通信） - Yahoo!ニュース",
@@ -1106,6 +1106,97 @@
         "エンタメ"
       ],
       "importance": 3
+    },
+    {
+      "title": "トランプ氏、イランへの大規模攻撃を発表 報復すれば経済を「壊滅」と警告",
+      "link": "https://www.afpbb.com/articles/-/3669721",
+      "source": "はてなブックマーク",
+      "published": "2027-01-01T23:57:13Z",
+      "published_label": "2027/01/02 08:57",
+      "summary": "【1月2日 AFP】（更新）ドナルド・トランプ米大統領は1日、イランに対する大規模な軍事攻撃を実施したと発表し、イランが中東地域のエネルギー施設などを攻撃すれば、同国のエネルギー施設を含むインフラと経済を「同時に壊滅」させると警告した。 トランプ氏は自身のSNS「トゥルース・ソーシャル」に、「米国はイラン・...",
+      "tags": [
+        "経済",
+        "国際",
+        "政治",
+        "SNS・ネット"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "POST の再試行で二重実行を防ぐ Idempotency-Key の設計",
+      "link": "https://zenn.dev/moridev/articles/6ccb69bca22113",
+      "source": "はてなブックマーク",
+      "published": "2027-01-02T01:38:49Z",
+      "published_label": "2027/01/02 10:38",
+      "summary": "ネットワーク越しの処理では、リクエストを送ったものの結果が分からない、という状態が起きます。たとえば注文作成 API に POST /v1/orders を送り、サーバー側では注文作成に成功したのに、201 Created のレスポンスだけがクライアントへ届かなかったとします。クライアントから見ると、リクエストがサーバーに届いた...",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "無料放置RPG『放置の王座』さっそく大盛況。ガチャはあるけどチケット販売はなし、回したければ冒険あるのみ",
+      "link": "https://automaton-media.com/articles/newsjp/ho32-20270102-488172/",
+      "source": "AUTOMATON",
+      "published": "2027-01-02T06:28:03Z",
+      "published_label": "2027/01/02 15:28",
+      "summary": "『放置の王座』は、デスクトップの一部に小さく表示された画面でプレイする、放置型のRPGだ。",
+      "tags": [
+        "ゲーム"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "高評価・デッキ構築ローグライク『ダンジョンアーティファクト』正式リリース。ループコンボやワンターンキルでボスを蹂躙する、パワー高めの爽快カードゲーム",
+      "link": "https://automaton-media.com/articles/newsjp/ma-20523520/",
+      "source": "AUTOMATON",
+      "published": "2027-01-02T07:40:57Z",
+      "published_label": "2027/01/02 16:40",
+      "summary": "同人ゲーム製作サークルExertionGameは、『ダンジョンアーティファクト』を正式リリースした。Steamでの正式リリースにあわせて、PS4/Nintendo Switch版もリリースされている。",
+      "tags": [
+        "新作ゲーム",
+        "アプリ",
+        "インディーゲーム",
+        "ゲームハード"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "【アゴラ】瀬戸 まどか：「血圧も血糖も下げなくていい」と説いた和田秀樹医師が心不全で入院",
+      "link": "https://agora-web.jp/archives/270102044913.html",
+      "source": "はてなブックマーク",
+      "published": "2027-01-02T08:08:00Z",
+      "published_label": "2027/01/02 17:08",
+      "summary": "12月28日、精神科医の和田秀樹氏が持病の心不全の急性増悪により緊急入院しました。大事には至らなかったものの、10日程度の入院が見込まれています。 和田氏はこれまで『コレステロールは下げるな』をはじめ、「60歳を過ぎたら血圧は下げなくていい」「血糖値は下げなくていい」といった主張を著書や発言で繰り返してき...",
+      "tags": [
+        "SNS・ネット"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "『Skyrim』に『Oblivion』の世界を追加する大型Mod「Skyblivion」、約14年の開発を経て今年3月に公開。Mod界のサグラダファミリアがついに完成へ",
+      "link": "https://automaton-media.com/articles/newsjp/skybiliton-20270102-488189/",
+      "source": "AUTOMATON",
+      "published": "2027-01-02T08:41:29Z",
+      "published_label": "2027/01/02 17:41",
+      "summary": "Mod制作チームTESRenewal modding groupは1月1日、『The Elder Scrolls V: Skyrim』上で『The Elder Scrolls IV: Oblivion』を再現するMod「Skyblivion」について、今年3月20日に公開すると発表した。",
+      "tags": [
+        "テクノロジー"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "AIによる人間同士の価値観の断絶、その先にあるもの - 丁寧な暮らしをしたいブログ",
+      "link": "https://fuyu.hatenablog.com/entry/2027/01/01/003549",
+      "source": "はてなブックマーク",
+      "published": "2027-01-02T09:21:07Z",
+      "published_label": "2027/01/02 18:21",
+      "summary": "2026年。この一年は、ソフトウェアエンジニアとして、AI活用による働き方の変化に苦しみ続けた一年だった。 何が苦しかったか、そして今後どうするかについて、考えをまとめておきたい。 AIによる働き方の変化 4月に転職した私の勤務先は、自社開発のSaaSを売るベンチャー企業だ。生産性の向上をロジカルに妥協なく追求...",
+      "tags": [
+        "テクノロジー",
+        "AI"
+      ],
+      "importance": 4
     }
   ]
 }

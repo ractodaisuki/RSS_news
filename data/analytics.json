@@ -1,49 +1,51 @@
 {
-  "generated_at": "2027-01-02T14:32:13.196132Z",
-  "generated_label": "2027/01/02 23:32",
+  "generated_at": "2027-01-02T19:59:08.964293Z",
+  "generated_label": "2027/01/03 04:59",
   "total_articles": 300,
   "tag_counts": {
+    "テクノロジー": 47,
     "話題": 47,
-    "テクノロジー": 45,
-    "エンタメ": 43,
     "SNS・ネット": 40,
-    "国際": 32,
-    "生活・社会": 30,
+    "エンタメ": 40,
+    "国際": 38,
+    "生活・社会": 29,
     "グラビア": 23,
     "Web更新": 22,
     "RVパーク": 19,
     "アニメ": 19,
+    "グルメ": 19,
+    "ゲーム": 19,
     "リリース": 19,
-    "グルメ": 18,
+    "アプリ": 18,
     "メディア": 18,
-    "事件・事故": 17,
-    "科学・研究": 17,
-    "アプリ": 16,
-    "政治": 16,
-    "ゲーム": 15,
-    "AI": 14,
+    "AI": 16,
+    "事件・事故": 16,
+    "科学・研究": 14,
     "読書": 14,
+    "新作ゲーム": 13,
+    "ガジェット": 12,
+    "政治": 12,
     "アウトドア": 11,
-    "ガジェット": 11,
-    "スポーツ": 11,
-    "新作ゲーム": 11,
     "旅行": 9,
     "経済": 9,
     "防災": 9,
-    "Web開発": 8,
+    "スポーツ": 8,
+    "Web開発": 7,
+    "プログラミング": 6,
+    "健康": 6,
     "車中泊DIY": 6,
-    "金融": 6,
-    "プログラミング": 5,
-    "健康": 5,
+    "金融": 5,
+    "ゲームハード": 4,
     "個人開発": 4,
-    "ゲームハード": 3,
+    "規制・法律": 4,
     "セキュリティ": 3,
     "ビジネス": 3,
-    "芸能": 3,
-    "規制・法律": 3,
     "医療・薬": 2,
     "災害": 2,
+    "芸能": 2,
+    "その他": 1,
     "イベント": 1,
+    "インディーゲーム": 1,
     "ポータブル電源": 1,
     "広報誌": 1,
     "教育": 1,
@@ -55,19 +57,19 @@
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 38,
-    "電ファミニコゲーマー": 23,
+    "はてなブックマーク": 37,
+    "電ファミニコゲーマー": 24,
     "Web監視": 22,
-    "Gizmodo Japan": 19,
     "映画.com": 19,
+    "Gizmodo Japan": 18,
     "Lmaga.jp": 18,
-    "ライフハッカー・ジャパン": 16,
+    "ライフハッカー・ジャパン": 15,
     "Gigazine": 14,
     "Qiita": 14,
     "BE-PAL": 12,
-    "Togetter": 10,
+    "AUTOMATON": 11,
     "ポッカキット": 10,
-    "AUTOMATON": 7,
+    "Togetter": 8,
     "Impress Watch": 6,
     "オモコロ": 6,
     "WIRED Japan": 5,
@@ -80,10 +82,10 @@
   },
   "importance_counts": {
     "1": 6,
-    "2": 68,
+    "2": 64,
     "3": 175,
-    "4": 28,
-    "5": 23
+    "4": 29,
+    "5": 26
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -108,33 +110,34 @@
     "2026-12-24": 1,
     "2026-12-29": 1,
     "2026-12-31": 1,
-    "2027-01-01": 66,
-    "2027-01-02": 212
+    "2027-01-01": 63,
+    "2027-01-02": 193,
+    "2027-01-03": 22
   },
   "top_tags": [
     {
-      "tag": "話題",
+      "tag": "テクノロジー",
       "count": 47
     },
     {
-      "tag": "テクノロジー",
-      "count": 45
-    },
-    {
-      "tag": "エンタメ",
-      "count": 43
+      "tag": "話題",
+      "count": 47
     },
     {
       "tag": "SNS・ネット",
       "count": 40
     },
     {
+      "tag": "エンタメ",
+      "count": 40
+    },
+    {
       "tag": "国際",
-      "count": 32
+      "count": 38
     },
     {
       "tag": "生活・社会",
-      "count": 30
+      "count": 29
     },
     {
       "tag": "グラビア",
@@ -152,23 +155,23 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 38
+      "count": 37
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 23
+      "count": 24
     },
     {
       "source": "Web監視",
       "count": 22
     },
     {
-      "source": "Gizmodo Japan",
+      "source": "映画.com",
       "count": 19
     },
     {
-      "source": "映画.com",
-      "count": 19
+      "source": "Gizmodo Japan",
+      "count": 18
     },
     {
       "source": "Lmaga.jp",
@@ -176,10 +179,20 @@
     },
     {
       "source": "ライフハッカー・ジャパン",
-      "count": 16
+      "count": 15
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "【映像あり】米軍が非核兵器で威力最大と言われる「MOAB」をイランの島に投下、中央軍公式による作戦の一部始終の映像を公開、イスラム革命防衛隊による脅威を無力化と発表",
+      "link": "https://togetter.com/li/2794366",
+      "source": "Togetter",
+      "published_label": "2027/01/03 00:02",
+      "importance": 5,
+      "tags": [
+        "国際"
+      ]
+    },
     {
       "title": "「部屋の中に銃があるだけ」で認知機能に悪影響が及ぶ可能性",
       "link": "https://gigazine.net/news/20270102-gun-in-the-room-cognitive-effect/",
@@ -205,6 +218,18 @@
       ]
     },
     {
+      "title": "『アメリカ横断ウルトラクイズ』ルール変更が生んだ決勝の名解答、櫻井翔に「99点!」の福留功男がウルッと…エンディングの舞台裏 - 『アメリカ横断ウルトラクイズ』総監修・高橋利之氏が語り尽くす(7)",
+      "link": "https://news.mynavi.jp/article/ultraquiz-7/",
+      "source": "はてなブックマーク",
+      "published_label": "2027/01/02 21:26",
+      "importance": 4,
+      "tags": [
+        "国際",
+        "エンタメ",
+        "規制・法律"
+      ]
+    },
+    {
       "title": "アンソロピック、Claudeのチャットタイトルなどを第三者に誤送信",
       "link": "https://www.watch.impress.co.jp/docs/news/2168857.html",
       "source": "Impress Watch",
@@ -213,16 +238,6 @@
       "tags": [
         "AI",
         "国際"
-      ]
-    },
-    {
-      "title": "「ジェスは30でも綾瀬はるかは40」SixTONESのジェシーさんと綾瀬はるかさんが結婚を発表し、様々な意見が集まるが、純愛という声も",
-      "link": "https://togetter.com/li/2794243",
-      "source": "Togetter",
-      "published_label": "2027/01/02 20:19",
-      "importance": 4,
-      "tags": [
-        "SNS・ネット"
       ]
     },
     {
@@ -248,6 +263,18 @@
       ]
     },
     {
+      "title": "AIによる写真の撮影地点特定能力はとんでもないレベルに達しているかもしれない｜sex_gogo",
+      "link": "https://note.com/sex_gogo/n/n36a6a59f0a92",
+      "source": "はてなブックマーク",
+      "published_label": "2027/01/02 19:09",
+      "importance": 4,
+      "tags": [
+        "グラビア",
+        "テクノロジー",
+        "AI"
+      ]
+    },
+    {
       "title": "Claudeのチャットタイトルや位置情報が外部企業に2年以上にわたって誤送信されていたことが判明",
       "link": "https://gigazine.net/news/20270102-anthropic-data-erroneously-shared/",
       "source": "Gigazine",
@@ -265,29 +292,6 @@
       "importance": 4,
       "tags": [
         "話題"
-      ]
-    },
-    {
-      "title": "動画を入力するだけで3Dモデルを作れるAIシステム「SceneAnything」をNVIDIAが発表、Blenderで編集可能で人間や景色や動くものにも対応",
-      "link": "https://gigazine.net/news/20270102-nvidia-3d-sceneanything/",
-      "source": "Gigazine",
-      "published_label": "2027/01/02 18:08",
-      "importance": 5,
-      "tags": [
-        "グラビア",
-        "テクノロジー"
-      ]
-    },
-    {
-      "title": "無料でAmazon S3互換の分散ファイルシステムを構築できる「SeaweedFS」、Dockerでセルフホスト可能",
-      "link": "https://gigazine.net/news/20270102-seaweedfs/",
-      "source": "Gigazine",
-      "published_label": "2027/01/02 18:00",
-      "importance": 4,
-      "tags": [
-        "テクノロジー",
-        "読書",
-        "グルメ"
       ]
     }
   ],
@@ -317,8 +321,8 @@
       "count": 18
     },
     {
-      "pair": "SNS・ネット × エンタメ",
-      "count": 11
+      "pair": "AI × テクノロジー",
+      "count": 10
     },
     {
       "pair": "RVパーク × 防災",
@@ -88264,12 +88268,552 @@
         "主題歌",
         "映画"
       ]
+    },
+    "https://alfalfalfa.com/articles/11157655.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "甲子園",
+        "チアガール",
+        "インタビュアー",
+        "セクハラ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157653.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "漫画家",
+        "サイン会",
+        "話題",
+        "インターネット"
+      ]
+    },
+    "https://automaton-media.com/articles/newsjp/skybiliton-20270102-488189/": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "Skyrim",
+        "Oblivion",
+        "Skyblivion",
+        "Mod",
+        "TESRenewal"
+      ]
+    },
+    "https://togetter.com/li/2794366": {
+      "category": "国際",
+      "importance": 4,
+      "keywords": [
+        "米軍",
+        "MOAB",
+        "イラン",
+        "イスラム革命防衛隊"
+      ]
+    },
+    "https://www.afpbb.com/articles/-/3669721": {
+      "category": "国際",
+      "importance": 5,
+      "keywords": [
+        "トランプ",
+        "イラン",
+        "軍事攻撃",
+        "アメリカ",
+        "中東"
+      ]
+    },
+    "https://fuyu.hatenablog.com/entry/2027/01/01/003549": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "ソフトウェアエンジニア",
+        "働き方",
+        "生産性",
+        "ベンチャー企業"
+      ]
+    },
+    "https://note.com/sex_gogo/n/n36a6a59f0a92": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "AI",
+        "写真撮影地点特定",
+        "ChatGPT",
+        "Codex",
+        "OSINT"
+      ]
+    },
+    "https://news.mynavi.jp/article/ultraquiz-7/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "アメリカ横断ウルトラクイズ",
+        "高橋利之",
+        "福留功男",
+        "櫻井翔",
+        "テレビ番組"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157809.html": {
+      "category": "ビジネス",
+      "importance": 3,
+      "keywords": [
+        "JR東日本",
+        "駅そば",
+        "そばいち",
+        "ブランド統合",
+        "飲食事業"
+      ]
+    },
+    "https://shonenjumpplus.com/episode/14369603304938010944": {
+      "category": "読書",
+      "importance": 3,
+      "keywords": [
+        "少年ジャンプ＋",
+        "ファンタズマリリィ",
+        "マンガ",
+        "沢北下"
+      ]
+    },
+    "https://shonenjumpplus.com/episode/14369603304938010791": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "少年ジャンプ＋",
+        "マンガ",
+        "テセウスのおじさん",
+        "こざ"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/270102h": {
+      "category": "新作ゲーム",
+      "importance": 3,
+      "keywords": [
+        "Undead States of America",
+        "新作ゲーム",
+        "ゾンビ",
+        "Steam",
+        "リアルタイムストラテジー"
+      ]
+    },
+    "https://www.bepal.net/archives/474026": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "ファミリーキャンプ",
+        "6人用テント",
+        "BE-PAL",
+        "スノーピーク",
+        "テントランキング"
+      ]
+    },
+    "https://agora-web.jp/archives/270102044913.html": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "和田秀樹",
+        "心不全",
+        "緊急入院",
+        "血圧",
+        "血糖値"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1134189/": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "カメリア・マキ",
+        "魔女占い",
+        "2027年上半期",
+        "さそり座",
+        "運勢"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157687.html": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "ラーメン",
+        "美人店員",
+        "動画",
+        "グルメ"
+      ]
+    },
+    "https://www.lifehacker.jp/article/2701_psychological_test_communication_matome/": {
+      "category": "生活・社会",
+      "importance": 2,
+      "keywords": [
+        "心理テスト",
+        "人間関係",
+        "人付き合い",
+        "ライフハッカー"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157747.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "M-1",
+        "チャンピオン",
+        "生放送",
+        "アイヌ発言",
+        "炎上"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157783.html": {
+      "category": "事件・事故",
+      "importance": 5,
+      "keywords": [
+        "中学教師",
+        "不同意わいせつ",
+        "住居侵入",
+        "事件",
+        "初公判"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157643.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "バイク",
+        "YouTuber",
+        "単独事故",
+        "切断",
+        "報告"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157793.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "紅白歌合戦",
+        "YouTube",
+        "再生数",
+        "歌手"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157692.html": {
+      "category": "グラビア",
+      "importance": 1,
+      "keywords": [
+        "アイドル",
+        "ネット民",
+        "画像",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157686.html": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "アラフィフ女子会",
+        "美魔女",
+        "女子会",
+        "トレンド"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157796.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "女子中学生",
+        "炎上",
+        "毒親",
+        "事件",
+        "SNS"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157688.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "橋本環奈",
+        "すっぴん",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157561.html": {
+      "category": "ガジェット",
+      "importance": 2,
+      "keywords": [
+        "PC",
+        "水冷クーラー",
+        "冷却",
+        "冷蔵庫"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157800.html": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "紅白歌合戦",
+        "視聴率",
+        "テレビ",
+        "視聴動向",
+        "エンタメ"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157698.html": {
+      "category": "AI",
+      "importance": 3,
+      "keywords": [
+        "中国",
+        "年越し番組",
+        "AI",
+        "テレビ局"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157762.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "偽中国語",
+        "日本語",
+        "ひらがな",
+        "SNS",
+        "話題"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157719.html": {
+      "category": "エンタメ",
+      "importance": 2,
+      "keywords": [
+        "ミセス",
+        "パクリ",
+        "楽曲",
+        "話題",
+        "炎上"
+      ]
+    },
+    "https://www.47news.jp/15463265.html": {
+      "category": "国際",
+      "importance": 5,
+      "keywords": [
+        "イラン",
+        "死者",
+        "負傷者",
+        "米イスラエル",
+        "攻撃"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1134731/": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "コメダ和喫茶 おかげ庵",
+        "お雑煮",
+        "関西",
+        "喫茶店"
+      ]
+    },
+    "https://eiga.com/news/20270102/12/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "蜘蛛女のキス",
+        "ビル・コンドン",
+        "ミュージカル映画",
+        "インタビュー"
+      ]
+    },
+    "https://maguro.dev/blog/speed-up-vitest-config/": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "Vitest",
+        "高速化",
+        "テスト",
+        "JavaScript",
+        "Web開発"
+      ]
+    },
+    "https://president.jp/articles/-/125347": {
+      "category": "健康",
+      "importance": 3,
+      "keywords": [
+        "高齢者",
+        "健康",
+        "たんぱく質",
+        "食事"
+      ]
+    },
+    "https://news.denfaminicogamer.jp/news/270102j": {
+      "category": "インディーゲーム",
+      "importance": 3,
+      "keywords": [
+        "石を蹴れ",
+        "個人開発",
+        "新作ゲーム",
+        "Steam",
+        "Thyme"
+      ]
+    },
+    "https://news.web.nhk/newsweb/na/nd-20270102de00538": {
+      "category": "国際",
+      "importance": 5,
+      "keywords": [
+        "イスラエル軍",
+        "イラン",
+        "ウラン濃縮施設",
+        "大規模攻撃",
+        "国際情勢"
+      ]
+    },
+    "https://www.gizmodo.jp/article/ac-outdoor-unit-gaming-pc-diy/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "ゲーミングPC",
+        "エアコン室外機",
+        "GPU",
+        "DIY",
+        "YouTube"
+      ]
+    },
+    "https://www.nikkei.com/article/DGXZQOGR29CNA0Z20C26A7000000/": {
+      "category": "国際",
+      "importance": 5,
+      "keywords": [
+        "トランプ",
+        "イラン",
+        "モジタバ師",
+        "軍事勝利",
+        "中東情勢"
+      ]
+    },
+    "https://k-tai.watch.impress.co.jp/docs/news/2168063.html": {
+      "category": "スポーツ",
+      "importance": 3,
+      "keywords": [
+        "ドコモ",
+        "箱根駅伝",
+        "通信対策",
+        "5G",
+        "d払い"
+      ]
+    },
+    "https://www.bepal.net/archives/762341": {
+      "category": "アウトドア",
+      "importance": 3,
+      "keywords": [
+        "コウモリ",
+        "コールドスリープ",
+        "冬眠術",
+        "BE-PAL",
+        "野生動物"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157579.html": {
+      "category": "経済",
+      "importance": 4,
+      "keywords": [
+        "中国恒大集団",
+        "恒大地産集団",
+        "破産宣告",
+        "不動産",
+        "中国経済"
+      ]
+    },
+    "https://eiga.com/news/20270102/11/": {
+      "category": "芸能",
+      "importance": 3,
+      "keywords": [
+        "ランス・ヘンリクセン",
+        "エイリアン2",
+        "訃報",
+        "俳優"
+      ]
+    },
+    "https://togetter.com/li/2794258": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "自宅侵入",
+        "強盗",
+        "ナイフメイキング",
+        "鍛冶屋",
+        "事件"
+      ]
+    },
+    "https://mainichi.jp/articles/20261224/k00/00m/010/411000c": {
+      "category": "政治",
+      "importance": 3,
+      "keywords": [
+        "選挙制度",
+        "比例代表制",
+        "衆院選",
+        "自民党",
+        "政治"
+      ]
+    },
+    "https://qiita.com/dotig/items/a3dace00f2fd74cfecc4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "Web開発",
+      "importance": 3,
+      "keywords": [
+        "localhost",
+        "サブドメイン",
+        "Cookie",
+        "ローカル開発",
+        "Qiita"
+      ]
+    },
+    "https://www.gizmodo.jp/article/smart-charging-cable/": {
+      "category": "ガジェット",
+      "importance": 3,
+      "keywords": [
+        "スマートケーブル",
+        "スマホ充電",
+        "バッテリー劣化防止",
+        "Gizmodo"
+      ]
+    },
+    "https://qiita.com/teppei19980914/items/7ac4981ac31b5d3124d0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
+      "category": "個人開発",
+      "importance": 3,
+      "keywords": [
+        "個人開発",
+        "Qiita",
+        "アプリ",
+        "AI",
+        "振り返り"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1134845/": {
+      "category": "金融",
+      "importance": 3,
+      "keywords": [
+        "旧1000円札",
+        "銀行手数料",
+        "古銭商",
+        "金融機関"
+      ]
+    },
+    "https://togetter.com/li/2794266": {
+      "category": "グルメ",
+      "importance": 2,
+      "keywords": [
+        "大晦日",
+        "調理経路",
+        "お寿司",
+        "レシピ",
+        "話題"
+      ]
+    },
+    "https://book.asahi.com/article/17169040": {
+      "category": "読書",
+      "importance": 3,
+      "keywords": [
+        "都甲幸治",
+        "朝日新聞",
+        "文芸時評",
+        "好書好日"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは 話題 で、全体の約16%を占めています。",
-    "テクノロジー 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 51 件で、全体の約17%です。",
+    "最も多いテーマは テクノロジー で、全体の約16%を占めています。",
+    "話題 関連も多く、複数テーマが並行して目立っています。",
+    "重要度4以上の記事は 55 件で、全体の約18%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
