@@ -1,49 +1,48 @@
 {
-  "generated_at": "2027-01-02T11:16:25.299505Z",
-  "generated_label": "2027/01/02 20:16",
+  "generated_at": "2027-01-02T13:26:48.774123Z",
+  "generated_label": "2027/01/02 22:26",
   "total_articles": 300,
   "tag_counts": {
-    "話題": 50,
-    "エンタメ": 45,
-    "テクノロジー": 40,
-    "SNS・ネット": 37,
-    "生活・社会": 32,
-    "国際": 28,
+    "話題": 46,
+    "エンタメ": 43,
+    "テクノロジー": 43,
+    "SNS・ネット": 40,
+    "国際": 33,
+    "生活・社会": 28,
     "Web更新": 22,
-    "グルメ": 20,
+    "グラビア": 22,
     "RVパーク": 19,
-    "グラビア": 19,
+    "グルメ": 19,
     "リリース": 19,
     "メディア": 18,
-    "アプリ": 17,
-    "アニメ": 16,
-    "事件・事故": 16,
-    "政治": 16,
-    "読書": 16,
-    "ゲーム": 15,
-    "科学・研究": 14,
-    "AI": 13,
-    "ガジェット": 13,
+    "アニメ": 17,
+    "事件・事故": 17,
+    "政治": 17,
+    "科学・研究": 17,
+    "アプリ": 16,
+    "AI": 15,
+    "ゲーム": 14,
+    "読書": 14,
     "アウトドア": 12,
-    "スポーツ": 11,
-    "新作ゲーム": 9,
-    "旅行": 9,
-    "経済": 9,
+    "ガジェット": 11,
+    "新作ゲーム": 11,
+    "スポーツ": 10,
+    "経済": 10,
     "防災": 9,
-    "Web開発": 7,
+    "Web開発": 8,
+    "旅行": 8,
+    "車中泊DIY": 6,
     "金融": 6,
     "プログラミング": 5,
     "健康": 5,
-    "車中泊DIY": 5,
-    "医療・薬": 4,
-    "規制・法律": 4,
+    "個人開発": 4,
+    "ゲームハード": 3,
     "ビジネス": 3,
-    "個人開発": 3,
-    "災害": 3,
     "芸能": 3,
-    "ゲームハード": 2,
+    "規制・法律": 3,
     "セキュリティ": 2,
-    "防災・避難": 2,
+    "医療・薬": 2,
+    "災害": 2,
     "イベント": 1,
     "ポータブル電源": 1,
     "広報誌": 1,
@@ -51,29 +50,30 @@
     "文芸": 1,
     "文芸時評": 1,
     "考える": 1,
-    "自動車": 1
+    "自動車": 1,
+    "防災・避難": 1
   },
   "source_counts": {
     "alfalfalfa.com": 50,
-    "はてなブックマーク": 36,
-    "電ファミニコゲーマー": 24,
+    "はてなブックマーク": 37,
+    "電ファミニコゲーマー": 23,
     "Web監視": 22,
+    "Gizmodo Japan": 20,
     "映画.com": 20,
     "Lmaga.jp": 18,
-    "Gizmodo Japan": 17,
     "ライフハッカー・ジャパン": 15,
     "Qiita": 14,
+    "Gigazine": 13,
     "BE-PAL": 12,
-    "Gigazine": 12,
     "ポッカキット": 10,
-    "AUTOMATON": 9,
     "Togetter": 9,
-    "デイリーポータルZ": 7,
+    "AUTOMATON": 8,
     "Impress Watch": 6,
     "オモコロ": 6,
     "WIRED Japan": 5,
-    "ケータイ Watch": 3,
+    "デイリーポータルZ": 5,
     "J-CASTトレンド": 2,
+    "ケータイ Watch": 2,
     "ITmedia NEWS": 1,
     "NHK NEWS WEB": 1,
     "PC Watch": 1
@@ -81,9 +81,9 @@
   "importance_counts": {
     "1": 5,
     "2": 70,
-    "3": 168,
-    "4": 30,
-    "5": 27
+    "3": 173,
+    "4": 28,
+    "5": 24
   },
   "daily_counts": {
     "2026-06-02": 1,
@@ -108,32 +108,32 @@
     "2026-12-24": 1,
     "2026-12-29": 1,
     "2026-12-31": 1,
-    "2027-01-01": 87,
-    "2027-01-02": 191
+    "2027-01-01": 69,
+    "2027-01-02": 209
   },
   "top_tags": [
     {
       "tag": "話題",
-      "count": 50
+      "count": 46
     },
     {
       "tag": "エンタメ",
-      "count": 45
+      "count": 43
     },
     {
       "tag": "テクノロジー",
-      "count": 40
+      "count": 43
     },
     {
       "tag": "SNS・ネット",
-      "count": 37
-    },
-    {
-      "tag": "生活・社会",
-      "count": 32
+      "count": 40
     },
     {
       "tag": "国際",
+      "count": 33
+    },
+    {
+      "tag": "生活・社会",
       "count": 28
     },
     {
@@ -141,8 +141,8 @@
       "count": 22
     },
     {
-      "tag": "グルメ",
-      "count": 20
+      "tag": "グラビア",
+      "count": 22
     }
   ],
   "top_sources": [
@@ -152,15 +152,19 @@
     },
     {
       "source": "はてなブックマーク",
-      "count": 36
+      "count": 37
     },
     {
       "source": "電ファミニコゲーマー",
-      "count": 24
+      "count": 23
     },
     {
       "source": "Web監視",
       "count": 22
+    },
+    {
+      "source": "Gizmodo Japan",
+      "count": 20
     },
     {
       "source": "映画.com",
@@ -171,15 +175,46 @@
       "count": 18
     },
     {
-      "source": "Gizmodo Japan",
-      "count": 17
-    },
-    {
       "source": "ライフハッカー・ジャパン",
       "count": 15
     }
   ],
   "recent_high_importance": [
+    {
+      "title": "「部屋の中に銃があるだけ」で認知機能に悪影響が及ぶ可能性",
+      "link": "https://gigazine.net/news/20270102-gun-in-the-room-cognitive-effect/",
+      "source": "Gigazine",
+      "published_label": "2027/01/02 22:00",
+      "importance": 4,
+      "tags": [
+        "事件・事故",
+        "国際",
+        "科学・研究",
+        "生活・社会"
+      ]
+    },
+    {
+      "title": "ペドロ・アルモドバル最新作、ふたりの映画監督の物語「自己流フィクション」4月9日公開",
+      "link": "https://eiga.com/news/20270102/14/",
+      "source": "映画.com",
+      "published_label": "2027/01/02 22:00",
+      "importance": 5,
+      "tags": [
+        "エンタメ",
+        "国際"
+      ]
+    },
+    {
+      "title": "アンソロピック、Claudeのチャットタイトルなどを第三者に誤送信",
+      "link": "https://www.watch.impress.co.jp/docs/news/2168857.html",
+      "source": "Impress Watch",
+      "published_label": "2027/01/02 20:52",
+      "importance": 5,
+      "tags": [
+        "AI",
+        "国際"
+      ]
+    },
     {
       "title": "『メタファー：リファンタジオ』「いらすとや」コラボイラストで描かれたキャラクター相関図が公開。主人公やガリカ、ヒュルケンベルグにルイ、ユトロダイウス5世まで、全21種が登場",
       "link": "https://news.denfaminicogamer.jp/news/270102i",
@@ -188,6 +223,17 @@
       "importance": 5,
       "tags": [
         "アニメ"
+      ]
+    },
+    {
+      "title": "2027年からエンジニアは不要に対し、一番の当事者（底辺エンジニア）が思うこと｜Maruku",
+      "link": "https://note.com/maruku__init__/n/na81e509748ed",
+      "source": "はてなブックマーク",
+      "published_label": "2027/01/02 19:16",
+      "importance": 4,
+      "tags": [
+        "テクノロジー",
+        "AI"
       ]
     },
     {
@@ -244,53 +290,6 @@
         "AI",
         "スポーツ"
       ]
-    },
-    {
-      "title": "【悲報】老人ほどAIフェイクに引っかかり易いことが判明",
-      "link": "https://alfalfalfa.com/articles/11157757.html",
-      "source": "alfalfalfa.com",
-      "published_label": "2027/01/02 17:05",
-      "importance": 5,
-      "tags": [
-        "科学・研究",
-        "AI",
-        "国際",
-        "生活・社会"
-      ]
-    },
-    {
-      "title": "【閲覧注意】タリバンが支配したアフガニスタン、ヤバい事になってる…（動画あり）",
-      "link": "https://www.po-kaki-to.com/guro/41778.html",
-      "source": "ポッカキット",
-      "published_label": "2027/01/02 17:00",
-      "importance": 4,
-      "tags": [
-        "政治",
-        "規制・法律",
-        "事件・事故"
-      ]
-    },
-    {
-      "title": "「マンガ」スタジオ経営シミュレーションゲーム『Manga Artist Tycoon』発表。完成したマンガは実際に読める",
-      "link": "https://news.denfaminicogamer.jp/news/270102g",
-      "source": "電ファミニコゲーマー",
-      "published_label": "2027/01/02 16:41",
-      "importance": 5,
-      "tags": [
-        "アニメ",
-        "新作ゲーム",
-        "アプリ"
-      ]
-    },
-    {
-      "title": "AIボイスレコーダーのPlaudに不正アクセス、録音データ・文字起こし・AI要約が流出か",
-      "link": "https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations/",
-      "source": "Gigazine",
-      "published_label": "2027/01/02 16:12",
-      "importance": 4,
-      "tags": [
-        "セキュリティ"
-      ]
     }
   ],
   "cross_tag_counts": [
@@ -319,11 +318,11 @@
       "count": 18
     },
     {
-      "pair": "RVパーク × 防災",
-      "count": 9
+      "pair": "SNS・ネット × エンタメ",
+      "count": 11
     },
     {
-      "pair": "SNS・ネット × エンタメ",
+      "pair": "AI × テクノロジー",
       "count": 9
     }
   ],
@@ -87693,12 +87692,179 @@
         "却下",
         "SNS"
       ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1135189/": {
+      "category": "グルメ",
+      "importance": 3,
+      "keywords": [
+        "551蓬莱",
+        "ケイタマルヤマ",
+        "豚饅巾着",
+        "阪急うめだ本店",
+        "受注生産"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41781.html": {
+      "category": "事件・事故",
+      "importance": 3,
+      "keywords": [
+        "児童虐待",
+        "襲撃",
+        "ブラジル",
+        "事件"
+      ]
+    },
+    "https://www.watch.impress.co.jp/docs/news/2168857.html": {
+      "category": "AI",
+      "importance": 4,
+      "keywords": [
+        "アンソロピック",
+        "Claude",
+        "セキュリティ",
+        "プライバシー"
+      ]
+    },
+    "https://eiga.com/news/20270102/14/": {
+      "category": "エンタメ",
+      "importance": 3,
+      "keywords": [
+        "ペドロ・アルモドバル",
+        "映画",
+        "自己流フィクション",
+        "カンヌ国際映画祭"
+      ]
+    },
+    "https://note.com/maruku__init__/n/na81e509748ed": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "エンジニア",
+        "AI",
+        "プログラミング",
+        "キャリア",
+        "IT業界"
+      ]
+    },
+    "https://gigazine.net/news/20270102-gun-in-the-room-cognitive-effect/": {
+      "category": "科学・研究",
+      "importance": 3,
+      "keywords": [
+        "認知機能",
+        "銃",
+        "心理学",
+        "研究"
+      ]
+    },
+    "https://www.po-kaki-to.com/guro/41778.html": {
+      "category": "国際",
+      "importance": 3,
+      "keywords": [
+        "タリバン",
+        "アフガニスタン",
+        "国際情勢"
+      ]
+    },
+    "https://mainichi.jp/articles/20261229/k00/00m/040/282000c": {
+      "category": "医療・薬",
+      "importance": 5,
+      "keywords": [
+        "出産",
+        "能登半島地震",
+        "周産期医療",
+        "医療過疎",
+        "毎日新聞"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1134850/": {
+      "category": "旅行",
+      "importance": 3,
+      "keywords": [
+        "保津川下り",
+        "外国人観光客",
+        "アトラクション",
+        "伝統"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157758.html": {
+      "category": "SNS・ネット",
+      "importance": 2,
+      "keywords": [
+        "AI絵師",
+        "プロンプト",
+        "X民",
+        "話題",
+        "イラスト"
+      ]
+    },
+    "https://github.com/dffydev/dffy": {
+      "category": "プログラミング",
+      "importance": 3,
+      "keywords": [
+        "GitHub",
+        "diff",
+        "code review",
+        "git",
+        "coding agent"
+      ]
+    },
+    "https://www.jal.co.jp/ja-jp/news/general/2027/other/270102.html": {
+      "category": "セキュリティ",
+      "importance": 4,
+      "keywords": [
+        "JAL",
+        "ワンタイムパスワード",
+        "不正アクセス",
+        "セキュリティ",
+        "JMB会員"
+      ]
+    },
+    "https://www.bepal.net/archives/763623": {
+      "category": "アウトドア",
+      "importance": 2,
+      "keywords": [
+        "MAMMUT",
+        "マムート",
+        "ゴアテックス",
+        "コート",
+        "アウトドア"
+      ]
+    },
+    "https://www.bepal.net/archives/749386": {
+      "category": "アウトドア",
+      "importance": 2,
+      "keywords": [
+        "オレゴニアンキャンパー",
+        "キャンプまくらプレミアム",
+        "アウトドア",
+        "キャンプ"
+      ]
+    },
+    "https://www.lmaga.jp/news/2027/01/1130648/": {
+      "category": "話題",
+      "importance": 2,
+      "keywords": [
+        "お年玉プレゼント",
+        "KITTE大阪",
+        "梅田",
+        "商品券",
+        "Lmaga.jp"
+      ]
+    },
+    "https://alfalfalfa.com/articles/11157741.html": {
+      "category": "芸能",
+      "importance": 2,
+      "keywords": [
+        "緒方恵美",
+        "声優",
+        "SNS",
+        "発信再開"
+      ]
     }
   },
   "insights": [
-    "最も多いテーマは 話題 で、全体の約17%を占めています。",
+    "最も多いテーマは 話題 で、全体の約15%を占めています。",
     "エンタメ 関連も多く、複数テーマが並行して目立っています。",
-    "重要度4以上の記事は 57 件で、全体の約19%です。",
+    "重要度4以上の記事は 52 件で、全体の約17%です。",
     "alfalfalfa.com 由来の記事が最も多く、全体の約17%を占めています。"
   ]
 }
